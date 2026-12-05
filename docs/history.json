@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-01",
-      "cat": "guardian-tech",
-      "title": "Anthropic says it has cracked form of advanced data protection encryption"
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "bbc-env",
-      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues"
-    },
-    {
       "date": "2026-12-03",
       "cat": "guardian-science",
       "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way"
@@ -39,6 +29,16 @@
       "date": "2026-12-04",
       "cat": "bbc-world",
       "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder"
+    },
+    {
+      "date": "2026-12-05",
+      "cat": "guardian",
+      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
+    },
+    {
+      "date": "2026-12-05",
+      "cat": "bbc-tech",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
     }
   ]
 }
