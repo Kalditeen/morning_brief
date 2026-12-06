@@ -39,6 +39,16 @@
       "date": "2026-12-05",
       "cat": "bbc-tech",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "guardian-tech",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "bbc-env",
+      "title": "From floods to wildfires, how El Niño is driving severe weather around the world"
     }
   ]
 }
