@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-03",
-      "cat": "guardian-science",
-      "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way"
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "bbc-business",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "guardian-business",
-      "title": "Nearly half of US states failing at child labor protections, report finds"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "bbc-world",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "guardian-business",
-      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "bbc-world",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder"
-    },
-    {
       "date": "2026-12-05",
       "cat": "guardian",
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
@@ -49,6 +19,16 @@
       "date": "2026-12-06",
       "cat": "bbc-env",
       "title": "From floods to wildfires, how El Niño is driving severe weather around the world"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "guardian-tech",
+      "title": "Elon Musk’s Tesla and SpaceX end merger talks"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "bbc-env",
+      "title": "Why are data centres such a big deal in Scotland?"
     }
   ]
 }

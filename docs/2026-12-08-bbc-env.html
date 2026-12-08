@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月08日 周二 · BBC News (环境)">
+<meta property="og:description" content="Why are data centres such a big deal in Scotland?">
+<meta property="og:type" content="article">
+<title>BBC News (环境) | 2026年12月08日 周二</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月08日 周二 · BBC News (环境)</p>
+<a class="back-link" href="2026-12-08.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">BBC News (环境)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en"><button class="vocab-word" type="button" data-word="Why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">Why</button> are <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres <button class="vocab-word" type="button" data-word="such" data-pos="" data-def="a. 如此的, 这样的">such</button> a <button class="vocab-word" type="button" data-word="big" data-pos="" data-def="a. 大的, 重要的
+adv. 大量地">big</button> <button class="vocab-word" type="button" data-word="deal" data-pos="" data-def="n. 交易, 协定, 数量, 买卖, 松木板
+vi. 处理, 应付, 做生意
+vt. 分配, 发牌, 给予
+ 发牌">deal</button> in Scotland?</h2>
+<img class="article-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">A Google <button class="vocab-word" type="button" data-word="Data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">Data</button> Centre in Cheshunt in Hertfordshire
+<button class="vocab-word" type="button" data-word="Every" data-pos="" data-def="a. 每一, 所有的">Every</button> <button class="vocab-word" type="button" data-word="time" data-pos="" data-def="n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间
+vt. 测定...的时间, 记录...的时间, 计时, 定时
+a. 时间的, 记时的, 定时的, 定期的, 分期的
+ DOS内部命令:用于显示或设定系统的时间">time</button> you <button class="vocab-word" type="button" data-word="ask" data-pos="" data-def="vi. 问, 要求
+vt. 问, 要求, 邀请, 需要">ask</button> ChatGPT a <button class="vocab-word" type="button" data-word="question" data-pos="" data-def="n. 问题, 询问
+v. 询问, 审问, 怀疑
+ 询问">question</button>, <button class="vocab-word" type="button" data-word="read" data-pos="" data-def="v. 读, 阅读, 理解
+a. 有学问的
+n. 读取, 阅读
+ 读取">read</button> a Google <button class="vocab-word" type="button" data-word="summary" data-pos="" data-def="n. 摘要, 概要
+a. 摘要的, 简略的
+ 摘要; 概要">summary</button> or <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> an <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button> <button class="vocab-word" type="button" data-word="bank" data-pos="" data-def="n. 银行, 堤, 岸
+ 库">bank</button> payment, a <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre is working <button class="vocab-word" type="button" data-word="behind" data-pos="" data-def="adv. 在后地
+prep. 在...背后">behind</button> the scenes.
+<button class="vocab-word" type="button" data-word="Now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">Now</button> Scotland is <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> of a global <button class="vocab-word" type="button" data-word="race" data-pos="" data-def="n. 种族, 人种, 赛跑, 比赛, 急流, 人类, 同道, 姜根
+vi. 赛跑, 竞赛, 疾走
+vt. 与...赛跑, 使疾走, 使猛转
+ 竞争; 追赶; 欧州高级通信研究开发计划">race</button> to <button class="vocab-word" type="button" data-word="build" data-pos="" data-def="v. 建立, 建筑
+n. 构造, 体格">build</button> <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> of them - on a massive <button class="vocab-word" type="button" data-word="scale" data-pos="" data-def="n. 刻度, 衡量, 比例, 比例尺, 数值范围, 等级, 规模, 天平, 秤, 鳞, 积垢
+vt. 依比例决定, 攀登, 测量, 绘制, 刮鳞, 使生垢, 过秤
+vi. 剥落, 生水垢, 重量为, 攀登, 衡量
+ 刻度">scale</button>.
+The explosion in <button class="vocab-word" type="button" data-word="artificial" data-pos="" data-def="a. 人造的, 假的, 非原地产的
+ 人工的, 人造的, 伟牟">artificial</button> intelligence (AI) over the <button class="vocab-word" type="button" data-word="past" data-pos="" data-def="n. 过去, 昔时, 往事, 早年经历, 过去时
+a. 过去的, 结束的, 卸任的, 过去时的
+prep. 越过, 晚于, 超越, 超出...的可能性(能力、范围等)
+pass的过去分词">past</button> <button class="vocab-word" type="button" data-word="few" data-pos="" data-def="a. 很少的, 不多的, 少数的
+n. 少数">few</button> years has seen tech firms scrambling to <button class="vocab-word" type="button" data-word="build" data-pos="" data-def="v. 建立, 建筑
+n. 构造, 体格">build</button> <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button>  &quot;hyperscale&quot; <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres, including <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> would <button class="vocab-word" type="button" data-word="rank" data-pos="" data-def="n. 等级, 排, 横列, 队伍, 阶级
+a. 茂密丛生的, 恶臭的, 十足的, 粗俗的
+vt. 排列, 归类于, 把...分等
+vi. 列为, 列队
+n. 秩
+ 秩">rank</button> among the biggest in the <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button>.
+Plans are in <button class="vocab-word" type="button" data-word="place" data-pos="" data-def="n. 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位
+vt. 放置, 寄予, 认出, 评定, 任命
+vi. 名次列前">place</button> to <button class="vocab-word" type="button" data-word="build" data-pos="" data-def="v. 建立, 建筑
+n. 构造, 体格">build</button> at <button class="vocab-word" type="button" data-word="least" data-pos="" data-def="n. 最少, 最小, 最小限度
+a. 最少的, 最小的
+adv. 最小, 最少">least</button> 23 <button class="vocab-word" type="button" data-word="giant" data-pos="" data-def="n. 巨人, 大力士, 巨大怪物
+a. 庞大的, 巨大的">giant</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres.
+Supporters <button class="vocab-word" type="button" data-word="say" data-pos="" data-def="vt. 说, 讲, 念, 说明, 指明
+vi. 说, 讲
+n. 意见, 发言权">say</button> they are <button class="vocab-word" type="button" data-word="vital" data-pos="" data-def="a. 生命的, 重要的, 充满活力的, 生死攸关的, 致命的
+ 生命的, 生活的, 生活上必需的, 紧要的">vital</button> for the <button class="vocab-word" type="button" data-word="future" data-pos="" data-def="n. 未来, 将来
+a. 将来的, 未来的">future</button> and could <button class="vocab-word" type="button" data-word="bring" data-pos="" data-def="vt. 带来, 产生, 促使, 提出
+vi. 生产">bring</button> billions of pounds in investment, as <button class="vocab-word" type="button" data-word="well" data-pos="" data-def="n. 井, 泉水, 源泉, 好
+v. 涌出
+a. 健康的, 良好的, 适宜的, 恰当的
+adv. 很好地, 适当地, 好意地, 很, 完全
+interj. 好啦">well</button> as thousands of jobs.
+Opponents <button class="vocab-word" type="button" data-word="fear" data-pos="" data-def="n. 恐怖, 害怕, 担心
+v. 害怕, 恐惧, 为...担心, 敬畏">fear</button> the <button class="vocab-word" type="button" data-word="impact" data-pos="" data-def="n. 冲击, 冲突, 影响, 效果
+vt. 挤入, 撞击, 压紧, 对...发生影响">impact</button> of their <button class="vocab-word" type="button" data-word="size" data-pos="" data-def="n. 大小, 尺寸, 规模, 尺码, 能力, 浆料
+vt. 上浆, 依大小排列
+vi. 可比拟
+a. 一定大小的, 一定尺寸的">size</button> on <button class="vocab-word" type="button" data-word="local" data-pos="" data-def="a. 地方性的, 当地的, 局部的, 乡土的, 本地的
+n. 当地居民, 本地新闻, 局部
+ 本地的; 局部">local</button> communities, the <button class="vocab-word" type="button" data-word="vast" data-pos="" data-def="a. 巨大的, 广大的, 非常的, 大量的">vast</button> amounts of <button class="vocab-word" type="button" data-word="energy" data-pos="" data-def="n. 精力, 精神, 活力, 能量
+ 能; 能量">energy</button> they <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> and <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> the <button class="vocab-word" type="button" data-word="noise" data-pos="" data-def="n. 噪音, 杂音, 响声, 喧闹
+vt. 谣传
+vi. 喧闹
+ 噪声">noise</button> they will <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button>.
+The Scottish government is <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> <button class="vocab-word" type="button" data-word="set" data-pos="" data-def="n. 日落, 同伙, 组合, 集合, 装置
+vt. 放, 安置, 放置, 设定, 使凝结, 点燃, 确定, 点缀, 使就位, 树立, 分配, 调整
+vi. 日落, 凝固, 定型, 搁住, 结果, 适合
+a. 决心的, 规定的, 故意的, 持久的, 固定的, 老套的, 准备好的
+ 设置; DOS内部命令:改变或显示分配给环境变量的值">set</button> to <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> a statement on its <button class="vocab-word" type="button" data-word="framework" data-pos="" data-def="n. 结构, 骨架, 参照标准, 准则, 观点
+ 构架组织">framework</button> for <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres.
+So <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> exactly are <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres, and <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> have they <button class="vocab-word" type="button" data-word="become" data-pos="" data-def="vi. 变成, 变得
+vt. 适合">become</button> <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of Scotland&#x27;s <button class="vocab-word" type="button" data-word="most" data-pos="" data-def="n. 最多, 最大
+a. 大多数的, 几乎全部的, 最多的
+adv. 最, 最多, 极其">most</button> controversial planning battles?
+The <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre proposed at Chapelcross would be <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of the biggest in the <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> if it went <button class="vocab-word" type="button" data-word="ahead" data-pos="" data-def="a. 领先的, 预先的, 向前的
+adv. 领先, 预先, 向前, 胜于, 在前面, 在将来">ahead</button>
+From the <button class="vocab-word" type="button" data-word="outside" data-pos="" data-def="n. 外面, 外表, 外界
+a. 外面的, 外表的, 外界的
+adv. 外面, 外表, 外界">outside</button>, <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres <button class="vocab-word" type="button" data-word="look" data-pos="" data-def="n. 一看, 神色, 样子, 面容
+vi. 看, 注意, 朝着, 显得
+vt. 打量, 看上去与...一样, 以眼色(或脸色)显示, 期待">look</button> <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> a <button class="vocab-word" type="button" data-word="factory" data-pos="" data-def="n. 工厂, 产生地, 代理店
+ 工厂, 代理店, 商行在国外的代理处">factory</button> or a <button class="vocab-word" type="button" data-word="warehouse" data-pos="" data-def="n. 仓库, 货栈, 大商店
+vt. 储入仓库">warehouse</button>.
+On the <button class="vocab-word" type="button" data-word="inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">inside</button>, thousands of flashing lights <button class="vocab-word" type="button" data-word="blink" data-pos="" data-def="vi. 眨眼, 闪亮
+vt. 眨眼, 使闪亮
+n. 眨眼, 瞬间, 闪光, 闪烁
+ 闪烁">blink</button> and fans whirr as rows of computer servers <button class="vocab-word" type="button" data-word="power" data-pos="" data-def="n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率
+vt. 使...有力量, 供以动力, 激励
+ 乘幂; DOS外部命令:能控制许多电池电源计算机上的电源管理特性">power</button> AI.
+<button class="vocab-word" type="button" data-word="While" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">While</button> <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> are built by tech giants <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> Amazon, <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> developers <button class="vocab-word" type="button" data-word="claim" data-pos="" data-def="n. 要求, 要求权, 断言, 权利
+vt. 要求, 认领, 主张
+vi. 提出要求, 主张, 断言">claim</button> commercial sensitivities <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> asked <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> they are actually powering.
+Scotland&#x27;s centres are currently <button class="vocab-word" type="button" data-word="quite" data-pos="" data-def="adv. 相当, 完全, 十分">quite</button> <button class="vocab-word" type="button" data-word="small" data-pos="" data-def="a. 小的, 少的, 小型的, 低微的, 小气的, 细微的
+adv. 些微地
+n. 狭小部分">small</button>, but <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of proposals for the hyperscale versions are <button class="vocab-word" type="button" data-word="immense" data-pos="" data-def="a. 极广大的, 无边的, 非常好的">immense</button>.
+<button class="vocab-word" type="button" data-word="One" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">One</button> of the biggest is at Auchtertool in Fife .
+The <button class="vocab-word" type="button" data-word="site" data-pos="" data-def="n. 位置, 场所, 地点
+vt. 给...择址">site</button> would <button class="vocab-word" type="button" data-word="span" data-pos="" data-def="n. 指距, 全长, 跨距, 一段时间, 小范围
+vt. 以手指测量, 跨越, 架设, 持续">span</button> 60 hectares (150 acres) - <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the <button class="vocab-word" type="button" data-word="size" data-pos="" data-def="n. 大小, 尺寸, 规模, 尺码, 能力, 浆料
+vt. 上浆, 依大小排列
+vi. 可比拟
+a. 一定大小的, 一定尺寸的">size</button> of 84 <button class="vocab-word" type="button" data-word="football" data-pos="" data-def="n. 足球, 橄榄球">football</button> pitches.
+<button class="vocab-word" type="button" data-word="There" data-pos="" data-def="adv. 在那里">There</button> have been a <button class="vocab-word" type="button" data-word="number" data-pos="" data-def="n. 数, 数字, 数目, 号码
+vt. 数, 计算, 共计
+vi. 计算, 报数
+ 数字">number</button> of protests against <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres
+AI is seen by <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> as the <button class="vocab-word" type="button" data-word="most" data-pos="" data-def="n. 最多, 最大
+a. 大多数的, 几乎全部的, 最多的
+adv. 最, 最多, 极其">most</button> transformative <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> <button class="vocab-word" type="button" data-word="ever" data-pos="" data-def="adv. 曾经, 究竟, 永远">ever</button> made but others have warned <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> is <button class="vocab-word" type="button" data-word="chance" data-pos="" data-def="n. 机会, 意外, 可能性
+vi. 偶然发生
+vt. 冒险">chance</button> that if the frightening <button class="vocab-word" type="button" data-word="pace" data-pos="" data-def="n. 速度, 步调, 步法
+vi. 踱步, 缓慢走
+vt. 用步测, 踱步于">pace</button> of development continues  it &quot;could <button class="vocab-word" type="button" data-word="kill" data-pos="" data-def="n. 杀, 杀戮, 小河
+vt. 杀, 破坏, 消灭, 使终止, 抵消, 否决
+vi. 杀死
+ 删除">kill</button> <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> humans&quot; within the <button class="vocab-word" type="button" data-word="next" data-pos="" data-def="n. 下一个
+a. 下一个的, 其次的, 贴近的
+adv. 然后, 下次, 次于
+ 近邻干扰">next</button> <button class="vocab-word" type="button" data-word="decade" data-pos="" data-def="n. 十年, 十">decade</button>.
+But Scotland&#x27;s <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre <button class="vocab-word" type="button" data-word="debate" data-pos="" data-def="n. 辩论, 讨论
+v. 争论, 辩论">debate</button> is <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> really <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> <button class="vocab-word" type="button" data-word="inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">inside</button> the building - it&#x27;s <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the <button class="vocab-word" type="button" data-word="scale" data-pos="" data-def="n. 刻度, 衡量, 比例, 比例尺, 数值范围, 等级, 规模, 天平, 秤, 鳞, 积垢
+vt. 依比例决定, 攀登, 测量, 绘制, 刮鳞, 使生垢, 过秤
+vi. 剥落, 生水垢, 重量为, 攀登, 衡量
+ 刻度">scale</button> and <button class="vocab-word" type="button" data-word="impact" data-pos="" data-def="n. 冲击, 冲突, 影响, 效果
+vt. 挤入, 撞击, 压紧, 对...发生影响">impact</button> of the centres themselves.
+At the <button class="vocab-word" type="button" data-word="moment" data-pos="" data-def="n. 片刻, 瞬间, 重要, 阶段, 力矩
+ 片刻, 瞬间, 时机, 因素, 矩">moment</button>, the biggest <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre in Scotland is <button class="vocab-word" type="button" data-word="thought" data-pos="" data-def="n. 想法, 思想, 思维, 关心, 挂念
+think的过去式和过去分词">thought</button> to be DataVita&#x27;s <button class="vocab-word" type="button" data-word="site" data-pos="" data-def="n. 位置, 场所, 地点
+vt. 给...择址">site</button> in Airdrie , <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> has a <button class="vocab-word" type="button" data-word="capacity" data-pos="" data-def="n. 容量, 能力, 才能, 资格
+ 容量">capacity</button> for 12MW.
+The <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres being proposed are a <button class="vocab-word" type="button" data-word="whole" data-pos="" data-def="n. 全部, 全体, 整体, 完全之体系
+a. 所有的, 完整的, 完全的, 纯粹的">whole</button> <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="level" data-pos="" data-def="n. 水平, 水准, 平地
+a. 同高的, 平坦的, 齐平的, 水平的
+vt. 弄平, 夷平, 使同等, 瞄准, 对准
+vi. 变平, 拉平
+ 级别">level</button>.
+If <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> planned for Chapelcross in Dumfries and Galloway goes <button class="vocab-word" type="button" data-word="ahead" data-pos="" data-def="a. 领先的, 预先的, 向前的
+adv. 领先, 预先, 向前, 胜于, 在前面, 在将来">ahead</button>, it will have a <button class="vocab-word" type="button" data-word="capacity" data-pos="" data-def="n. 容量, 能力, 才能, 资格
+ 容量">capacity</button> of 1,000MW - making it <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of the largest <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres in the <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button>.
+At Auchtertool, the planned 600MW <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre would be the <button class="vocab-word" type="button" data-word="same" data-pos="" data-def="a. 相同的, 同样的
+pron. 相同的人(或事物)
+adv. 同样地">same</button> <button class="vocab-word" type="button" data-word="size" data-pos="" data-def="n. 大小, 尺寸, 规模, 尺码, 能力, 浆料
+vt. 上浆, 依大小排列
+vi. 可比拟
+a. 一定大小的, 一定尺寸的">size</button> as the neighbouring <button class="vocab-word" type="button" data-word="village" data-pos="" data-def="n. 村庄
+a. 乡村的, 村庄的">village</button>.
+<button class="vocab-word" type="button" data-word="Other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">Other</button> concerns <button class="vocab-word" type="button" data-word="focus" data-pos="" data-def="n. 焦点, 焦距
+vi. 聚焦, 注视
+vt. 使聚焦, 调焦, 集中
+ 焦点">focus</button> on:
+their <button class="vocab-word" type="button" data-word="size" data-pos="" data-def="n. 大小, 尺寸, 规模, 尺码, 能力, 浆料
+vt. 上浆, 依大小排列
+vi. 可比拟
+a. 一定大小的, 一定尺寸的">size</button> and <button class="vocab-word" type="button" data-word="impact" data-pos="" data-def="n. 冲击, 冲突, 影响, 效果
+vt. 挤入, 撞击, 压紧, 对...发生影响">impact</button> on the <button class="vocab-word" type="button" data-word="landscape" data-pos="" data-def="n. 风景, 山水, 风景画
+vi. 从事景观美化
+vt. 美化...景观
+ 横向">landscape</button>
+the <button class="vocab-word" type="button" data-word="amount" data-pos="" data-def="n. 总数, 总额
+vi. 总计, 等同">amount</button> of <button class="vocab-word" type="button" data-word="electricity" data-pos="" data-def="n. 电, 电流, 电学, 热情, 电力供应
+ 电学; 电">electricity</button> they <button class="vocab-word" type="button" data-word="require" data-pos="" data-def="vt. 需要, 命令, 要求
+ 需要, 要求, 命令">require</button>
+the <button class="vocab-word" type="button" data-word="water" data-pos="" data-def="n. 水, 雨水, 海水, 水位, 水面, 流水
+vt. 给...浇水, 供以水, 注入水, 使湿
+vi. 流泪, 流口水, 加水
+a. 水的, 水上的, 水生的, 含水的">water</button> needed to <button class="vocab-word" type="button" data-word="cool" data-pos="" data-def="n. 凉爽, 凉爽的空气
+a. 凉爽的, 冷淡的, 冷静的
+vi. 冷却, 平息
+vt. 使冷却, 使平静">cool</button> equipment
+<button class="vocab-word" type="button" data-word="noise" data-pos="" data-def="n. 噪音, 杂音, 响声, 喧闹
+vt. 谣传
+vi. 喧闹
+ 噪声">noise</button> generated by thousands of servers and cooling systems
+The Scottish Greens and <button class="vocab-word" type="button" data-word="campaign" data-pos="" data-def="n. 战役, 运动, 竞选运动
+vi. 参加运动, 作战">campaign</button> groups have called for a moratorium on <button class="vocab-word" type="button" data-word="large" data-pos="" data-def="a. 大的, 大量的, 宽大的, 广博的
+adv. 大大地, 夸大地">large</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres, arguing they could <button class="vocab-word" type="button" data-word="undermine" data-pos="" data-def="vt. 在...下面挖, 渐渐破坏, 暗地里破坏
+ 暗中破坏, 以阴谋中伤伤害">undermine</button> <button class="vocab-word" type="button" data-word="climate" data-pos="" data-def="n. 气候, 社会趋势, 气候区
+ 气候">climate</button> targets and <button class="vocab-word" type="button" data-word="place" data-pos="" data-def="n. 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位
+vt. 放置, 寄予, 认出, 评定, 任命
+vi. 名次列前">place</button> additional pressure on renewable <button class="vocab-word" type="button" data-word="energy" data-pos="" data-def="n. 精力, 精神, 活力, 能量
+ 能; 能量">energy</button> supplies.
+The Scottish government has so <button class="vocab-word" type="button" data-word="far" data-pos="" data-def="a. 远的, 久远的, 遥远的
+adv. 甚远地, 很, 到很深的程度, 到很远的距离">far</button> refused to <button class="vocab-word" type="button" data-word="impose" data-pos="" data-def="vt. 征(税), 把...强加于, 以...欺骗
+vi. 利用, 欺骗, 施加影响">impose</button> a moratorium.
+<button class="vocab-word" type="button" data-word="One" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">One</button> of Scotland&#x27;s biggest selling points for <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre developers is its <button class="vocab-word" type="button" data-word="strong" data-pos="" data-def="a. 强壮的, 坚固的, 坚强的, 强烈的, 有力的, 优良的
+adv. 强劲地, 有力地, 猛烈地">strong</button> renewable <button class="vocab-word" type="button" data-word="energy" data-pos="" data-def="n. 精力, 精神, 活力, 能量
+ 能; 能量">energy</button> <button class="vocab-word" type="button" data-word="sector" data-pos="" data-def="n. 扇形, 部门, 部分, 函数尺, 象限仪, 段, 区段
+vt. 把...分成扇形
+ 扇面; 扇区; 段; 区段">sector</button>.
+Scotland generates <button class="vocab-word" type="button" data-word="huge" data-pos="" data-def="a. 极大的, 巨大的, 无限的">huge</button> amounts of <button class="vocab-word" type="button" data-word="electricity" data-pos="" data-def="n. 电, 电流, 电学, 热情, 电力供应
+ 电学; 电">electricity</button> from <button class="vocab-word" type="button" data-word="wind" data-pos="" data-def="n. 风, 气息, 气味, 呼吸, 风声, 趋势, 空谈, 卷绕, 弯曲
+vt. 使通风, 嗅出, 使喘气, 吹号角, 上发条, 缠绕, 包, 绞起, 吊起, 使弯曲, 使迂回
+vi. 嗅出猎物, 吹响号角, 卷曲, 蜿蜒, 迂回, 缠绕">wind</button>, and <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of that <button class="vocab-word" type="button" data-word="power" data-pos="" data-def="n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率
+vt. 使...有力量, 供以动力, 激励
+ 乘幂; DOS外部命令:能控制许多电池电源计算机上的电源管理特性">power</button> is currently wasted <button class="vocab-word" type="button" data-word="because" data-pos="" data-def="conj. 因为">because</button> the <button class="vocab-word" type="button" data-word="grid" data-pos="" data-def="n. 格子, 栅格
+ 网格">grid</button> does <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> have <button class="vocab-word" type="button" data-word="enough" data-pos="" data-def="n. 充足, 够, 很多
+a. 充足的, 足够
+adv. 足够
+interj. 够了">enough</button> <button class="vocab-word" type="button" data-word="capacity" data-pos="" data-def="n. 容量, 能力, 才能, 资格
+ 容量">capacity</button> to <button class="vocab-word" type="button" data-word="move" data-pos="" data-def="n. 移动, 迁居, 步骤
+vt. 移动, 开动, 感动, 搬(家)
+vi. 移动, 离开, 运行, 迁移, 摇动, 搬家, 交往, 进展, 脱手
+ 移动; 传送; DOS外部命令:移动文件, 它可将文件移动到指定的地方">move</button> it from <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> it is produced to <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> it is needed.
+<button class="vocab-word" type="button" data-word="However" data-pos="" data-def="adv. 然而, 无论如何, 究竟怎样
+conj. 然而, 可是">However</button>, experts <button class="vocab-word" type="button" data-word="caution" data-pos="" data-def="n. 小心, 慎重, 警示
+vt. 警告
+ 警告">caution</button> that this does <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="mean" data-pos="" data-def="a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的, 中间的, 普通的
+vt. 意谓, 想要, 意欲, 预定
+vi. 用意, 有意义
+n. 平均数, 中间, 中庸">mean</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres would <button class="vocab-word" type="button" data-word="run" data-pos="" data-def="n. 跑, 赛跑, 奔跑, 奔跑的路程, 趋向, 流出, 运转时间, 连续
+vi. 跑, 奔跑, 跑步, 赛跑, 竞赛, 行驶, 运转, 进行, 蔓延
+vt. 使跑, 参赛, 追究, 驾驶, 开动, 管理, 经营, 使流出, 运行
+a. 熔化的, 融化的, 浇铸的
+run的过去式和过去分词
+ 运行">run</button> entirely on renewable <button class="vocab-word" type="button" data-word="energy" data-pos="" data-def="n. 精力, 精神, 活力, 能量
+ 能; 能量">energy</button> .
+<button class="vocab-word" type="button" data-word="During" data-pos="" data-def="prep. 在...的时候">During</button> periods of <button class="vocab-word" type="button" data-word="low" data-pos="" data-def="n. 低点, 低价, 低, 牛叫声
+a. 低的, 消沉的, 低等的, 浅的, 卑贱的
+adv. 低下地, 谦卑地, 低
+vi. 牛叫">low</button> <button class="vocab-word" type="button" data-word="wind" data-pos="" data-def="n. 风, 气息, 气味, 呼吸, 风声, 趋势, 空谈, 卷绕, 弯曲
+vt. 使通风, 嗅出, 使喘气, 吹号角, 上发条, 缠绕, 包, 绞起, 吊起, 使弯曲, 使迂回
+vi. 嗅出猎物, 吹响号角, 卷曲, 蜿蜒, 迂回, 缠绕">wind</button> or <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> clouds are blocking the <button class="vocab-word" type="button" data-word="sun" data-pos="" data-def="n. 太阳, 日, 日光, 阳光
+vt. 晒
+vi. 晒太阳">sun</button>, it may <button class="vocab-word" type="button" data-word="mean" data-pos="" data-def="a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的, 中间的, 普通的
+vt. 意谓, 想要, 意欲, 预定
+vi. 用意, 有意义
+n. 平均数, 中间, 中庸">mean</button> having to <button class="vocab-word" type="button" data-word="fire" data-pos="" data-def="n. 火, 炉火, 电炉, 火灾, 闪光体, 炮火, 热情
+vt. 点燃, 烧制, 使发光, 激动, 放枪, 解雇
+vi. 着火, 烧火, 开枪, 射击, 激动">fire</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> <button class="vocab-word" type="button" data-word="fossil" data-pos="" data-def="n. 化石, 古物
+a. 化石的, 陈腐的, 守旧的">fossil</button> <button class="vocab-word" type="button" data-word="fuel" data-pos="" data-def="n. 燃料, 木炭
+vt. 加燃料, 供燃料
+vi. 得到燃料">fuel</button> <button class="vocab-word" type="button" data-word="power" data-pos="" data-def="n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率
+vt. 使...有力量, 供以动力, 激励
+ 乘幂; DOS外部命令:能控制许多电池电源计算机上的电源管理特性">power</button> stations to <button class="vocab-word" type="button" data-word="provide" data-pos="" data-def="vt. 提供, 供应, 规定, 预备
+vi. 作准备, 抚养, 规定">provide</button> the <button class="vocab-word" type="button" data-word="energy" data-pos="" data-def="n. 精力, 精神, 活力, 能量
+ 能; 能量">energy</button> required to <button class="vocab-word" type="button" data-word="keep" data-pos="" data-def="n. 生计, 维持, 保持
+vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐
+vi. 保持, 继续不断">keep</button> the servers blinking.
+The <button class="vocab-word" type="button" data-word="scene" data-pos="" data-def="n. 场, 情景, 镜头, 发生地点, 道具, 布景, 景色
+ 现场">scene</button> <button class="vocab-word" type="button" data-word="inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">inside</button> a Meta <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre in <button class="vocab-word" type="button" data-word="Temple" data-pos="" data-def="n. 圣堂, 庙宇, 教堂, 礼拜堂, 太阳穴, 鬓角
+ 颞颥, 颞部">Temple</button>, Texas.
+As <button class="vocab-word" type="button" data-word="well" data-pos="" data-def="n. 井, 泉水, 源泉, 好
+v. 涌出
+a. 健康的, 良好的, 适宜的, 恰当的
+adv. 很好地, 适当地, 好意地, 很, 完全
+interj. 好啦">well</button> as using <button class="vocab-word" type="button" data-word="huge" data-pos="" data-def="a. 极大的, 巨大的, 无限的">huge</button> amounts of <button class="vocab-word" type="button" data-word="electricity" data-pos="" data-def="n. 电, 电流, 电学, 热情, 电力供应
+ 电学; 电">electricity</button>, the <button class="vocab-word" type="button" data-word="giant" data-pos="" data-def="n. 巨人, 大力士, 巨大怪物
+a. 庞大的, 巨大的">giant</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres can <button class="vocab-word" type="button" data-word="require" data-pos="" data-def="vt. 需要, 命令, 要求
+ 需要, 要求, 命令">require</button> <button class="vocab-word" type="button" data-word="large" data-pos="" data-def="a. 大的, 大量的, 宽大的, 广博的
+adv. 大大地, 夸大地">large</button> quantities of <button class="vocab-word" type="button" data-word="water" data-pos="" data-def="n. 水, 雨水, 海水, 水位, 水面, 流水
+vt. 给...浇水, 供以水, 注入水, 使湿
+vi. 流泪, 流口水, 加水
+a. 水的, 水上的, 水生的, 含水的">water</button> to <button class="vocab-word" type="button" data-word="prevent" data-pos="" data-def="v. 预防, 防止, 阻止, 妨碍">prevent</button> them from overheating.
+<button class="vocab-word" type="button" data-word="While" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">While</button> the tech <button class="vocab-word" type="button" data-word="industry" data-pos="" data-def="n. 勤劳, 工业, 企业, 产业, 有组织的劳动
+ 工业, 实业">industry</button> says it is developing <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> <button class="vocab-word" type="button" data-word="efficient" data-pos="" data-def="a. 有效率的, 能干的">efficient</button> cooling systems, <button class="vocab-word" type="button" data-word="industry" data-pos="" data-def="n. 勤劳, 工业, 企业, 产业, 有组织的劳动
+ 工业, 实业">industry</button> sources told the BBC <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">year</button> the UK government&#x27;s <button class="vocab-word" type="button" data-word="plan" data-pos="" data-def="n. 计划, 方案, 策略, 方法, 进度表, 程序表, 平面图, 设计图, 轮廓, 示意图
+vt. 计划, 设计, 意欲
+vi. 订计划">plan</button> to <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> the UK a &quot;<button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> leader&quot; in AI could <button class="vocab-word" type="button" data-word="put" data-pos="" data-def="vt. 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, 使从事, 使受到, 驱使, 赋予
+vi. 出发, 航行, 发芽
+n. 掷, 股票出售权, 笨蛋
+a. 固定不动的
+ 发送文件">put</button> <button class="vocab-word" type="button" data-word="already" data-pos="" data-def="adv. 已经, 早已">already</button> stretched supplies of drinking <button class="vocab-word" type="button" data-word="water" data-pos="" data-def="n. 水, 雨水, 海水, 水位, 水面, 流水
+vt. 给...浇水, 供以水, 注入水, 使湿
+vi. 流泪, 流口水, 加水
+a. 水的, 水上的, 水生的, 含水的">water</button> under <button class="vocab-word" type="button" data-word="strain" data-pos="" data-def="n. 紧张, 拉紧, 张力, 过劳, 扭伤, 血缘, 种, 族, 气质, 曲调, 旋律, 口吻
+vt. 使劳累, 拉紧, 过分使用, 扭伤, 滥用, 曲解, 滤
+vi. 尽力, 努力, 紧拉, 弯曲, 被滤出">strain</button>.
+An <button class="vocab-word" type="button" data-word="expert" data-pos="" data-def="n. 专家, 行家
+a. 老练的, 内行的, 专门的
+ 高级">expert</button> recently claimed that Scotland&#x27;s <button class="vocab-word" type="button" data-word="current" data-pos="" data-def="n. 涌流, 趋势, 流
+a. 流通的, 现在的, 当前的, 流行的
+ 当前的">current</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> <button class="vocab-word" type="button" data-word="less" data-pos="" data-def="n. 较少, 较小
+a. 少的, 小的
+adv. 较少, 较小, 较差
+ 最低成本估算与调度法">less</button> <button class="vocab-word" type="button" data-word="water" data-pos="" data-def="n. 水, 雨水, 海水, 水位, 水面, 流水
+vt. 给...浇水, 供以水, 注入水, 使湿
+vi. 流泪, 流口水, 加水
+a. 水的, 水上的, 水生的, 含水的">water</button> <button class="vocab-word" type="button" data-word="each" data-pos="" data-def="a. 每个, 每一
+adv. 每个
+pron. 每个, 个人, 各自">each</button> <button class="vocab-word" type="button" data-word="day" data-pos="" data-def="n. 天, 日子, 白天, 工作日
+ 日(一昼夜), 昼, 白天">day</button> than its libraries, but <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> are <button class="vocab-word" type="button" data-word="significant" data-pos="" data-def="a. 重要的, 有效的, 有含义的, 暗示的, 值得注意的">significant</button> concerns over <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> the <button class="vocab-word" type="button" data-word="water" data-pos="" data-def="n. 水, 雨水, 海水, 水位, 水面, 流水
+vt. 给...浇水, 供以水, 注入水, 使湿
+vi. 流泪, 流口水, 加水
+a. 水的, 水上的, 水生的, 含水的">water</button> consumption could be if <button class="vocab-word" type="button" data-word="any" data-pos="" data-def="a. 任何的
+pron. 任何">any</button> of the hyperscale centres were <button class="vocab-word" type="button" data-word="given" data-pos="" data-def="a. 赠予的, 沉溺的, 约定的
+give的过去分词">given</button> the go-ahead.
+And <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the <button class="vocab-word" type="button" data-word="hum" data-pos="" data-def="n. 嗡嗡声, 哼声, 杂声
+vi. 发低哼声
+vt. 哼, 用哼声表示
+interj. 哼, 嗯">hum</button>?
+<button class="vocab-word" type="button" data-word="Data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">Data</button> centres have <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> fans cooling <button class="vocab-word" type="button" data-word="down" data-pos="" data-def="a. 向下的
+adv. 下, 下去, 降下
+prep. 往下, 沿着
+n. 丘陵, 软毛, 开阔的高地
+ 向下, 退下命令">down</button> the servers <button class="vocab-word" type="button" data-word="inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">inside</button> and <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button> in the US <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> <button class="vocab-word" type="button" data-word="live" data-pos="" data-def="a. 活的, 生动的, 精力充沛的, 实况转播的
+vi. 活, 生存, 居住
+vt. 过着, 度过, 经历
+adv. 实况地">live</button> <button class="vocab-word" type="button" data-word="near" data-pos="" data-def="a. 近的, 近亲的, 近似的
+adv. 接近, 亲近
+prep. 靠近, 近似于
+v. 接近, 走近">near</button> them have reported hearing a <button class="vocab-word" type="button" data-word="constant" data-pos="" data-def="n. 常数, 恒量
+a. 不变的, 一定的, 时常的
+ 常量; 常数; 恒值">constant</button> <button class="vocab-word" type="button" data-word="noise" data-pos="" data-def="n. 噪音, 杂音, 响声, 喧闹
+vt. 谣传
+vi. 喧闹
+ 噪声">noise</button>, with concerns it has <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> driven <button class="vocab-word" type="button" data-word="away" data-pos="" data-def="adv. 离去">away</button> <button class="vocab-word" type="button" data-word="wildlife" data-pos="" data-def="n. 野生动植物">wildlife</button>.
+<button class="vocab-word" type="button" data-word="Many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">Many</button> of the proposed <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres are in Scotland&#x27;s central <button class="vocab-word" type="button" data-word="belt" data-pos="" data-def="n. 带子, 地带
+ 带, 腰带, 束带, 地带, 区">belt</button> - including an expansion of the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> DataVita&#x27;s <button class="vocab-word" type="button" data-word="site" data-pos="" data-def="n. 位置, 场所, 地点
+vt. 给...择址">site</button> in <button class="vocab-word" type="button" data-word="North" data-pos="" data-def="n. 北方, 北
+a. 北的, 北方的
+adv. 向北方, 在北方">North</button> Lanarkshire
+As <button class="vocab-word" type="button" data-word="well" data-pos="" data-def="n. 井, 泉水, 源泉, 好
+v. 涌出
+a. 健康的, 良好的, 适宜的, 恰当的
+adv. 很好地, 适当地, 好意地, 很, 完全
+interj. 好啦">well</button> as having a <button class="vocab-word" type="button" data-word="stake" data-pos="" data-def="n. 桩, 炮烙刑, 木柱, 赌注, 奖金
+vt. 打桩, 用桩撑, 下赌注, 资助
+vi. 打赌">stake</button> in a <button class="vocab-word" type="button" data-word="key" data-pos="" data-def="n. 钥匙, 键, 解答, 关键, 要害, 基调, 线索, 答案, 暗礁
+vt. 调音, 锁上, 提供线索
+vi. 使用钥匙
+ 键, 密钥">key</button> <button class="vocab-word" type="button" data-word="future" data-pos="" data-def="n. 未来, 将来
+a. 将来的, 未来的">future</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button>, those <button class="vocab-word" type="button" data-word="behind" data-pos="" data-def="adv. 在后地
+prep. 在...背后">behind</button> AI <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres <button class="vocab-word" type="button" data-word="say" data-pos="" data-def="vt. 说, 讲, 念, 说明, 指明
+vi. 说, 讲
+n. 意见, 发言权">say</button> they will <button class="vocab-word" type="button" data-word="create" data-pos="" data-def="vt. 创造, 建造, 引起, 任命">create</button> jobs.
+Lanarkshire has been designated an AI growth <button class="vocab-word" type="button" data-word="zone" data-pos="" data-def="n. 地带, 带, 地区
+vt. 环绕, 使分成地带
+vi. 分成区
+ 卡片顶部的三行区; 区; 区域">zone</button> by the UK government, with <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centres at its <button class="vocab-word" type="button" data-word="heart" data-pos="" data-def="n. 心, 心脏, 中心, 内心, 感情, 精神, 心情, 宝贝儿
+vt. 鼓励">heart</button>.
+<button class="vocab-word" type="button" data-word="When" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">When</button> it was announced in <button class="vocab-word" type="button" data-word="January" data-pos="" data-def="n. 一月">January</button> , <button class="vocab-word" type="button" data-word="external" data-pos="" data-def="n. 外部, 外面
+a. 外部的, 客观的, 表面的">external</button> , £8bn of investment and 3,400 jobs were promised.
+The <button class="vocab-word" type="button" data-word="type" data-pos="" data-def="n. 类型, 样式, 典型, 榜样, 标志, 符号, 型, 式
+vi. 打字
+vt. 作为代表, 测定类型, 用打字机打
+ 类型; 键入; DOS内部命令:在屏幕上显示指定文件的内容">type</button> of jobs a <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre creates has <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> been debated.
+<button class="vocab-word" type="button" data-word="About" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">About</button> 800 are expected to be in AI, with 50 apprenticeships. The <button class="vocab-word" type="button" data-word="rest" data-pos="" data-def="n. 休息, 睡眠, 安息, 稍息, 静止, 支架, 休息处, 其余者, 剩余部分
+vi. 休息, 睡, 长眠, 安心, 静止, 停止, 安置, 依赖
+vt. 使休息, 使支撑, 把...寄托于">rest</button> are in construction.
+Apatura - the developer <button class="vocab-word" type="button" data-word="behind" data-pos="" data-def="adv. 在后地
+prep. 在...背后">behind</button> 10 of the hyperscale <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> centre proposals in Scotland - highlights its <button class="vocab-word" type="button" data-word="green" data-pos="" data-def="n. 绿色, 绿色颜料
+a. 绿色的, 未成熟的, 新鲜的, 青春的, 无经验的, 脸色发青的">green</button> credentials with its <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button> to renewable <button class="vocab-word" type="button" data-word="energy" data-pos="" data-def="n. 精力, 精神, 活力, 能量
+ 能; 能量">energy</button> and <button class="vocab-word" type="button" data-word="battery" data-pos="" data-def="n. 电池, 殴打
+ 蓄电池">battery</button> storage.
+With <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> and the US hoping to <button class="vocab-word" type="button" data-word="win" data-pos="" data-def="vt. 赢得, 打胜, 成功
+vi. 获胜, 达到, 影响
+n. 胜利, 赢, 收益">win</button> the AI <button class="vocab-word" type="button" data-word="race" data-pos="" data-def="n. 种族, 人种, 赛跑, 比赛, 急流, 人类, 同道, 姜根
+vi. 赛跑, 竞赛, 疾走
+vt. 与...赛跑, 使疾走, 使猛转
+ 竞争; 追赶; 欧州高级通信研究开发计划">race</button>, the UK government does <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="want" data-pos="" data-def="n. 需要的东西, 缺乏, 贫困, 需要
+vt. 要, 希望, 应该, 缺少
+vi. 生活困苦, 需要, 缺少">want</button> to be <button class="vocab-word" type="button" data-word="left" data-pos="" data-def="a. 左边的, 左倾的, 左侧的, 左派的
+adv. 在左面
+n. 左, 左面, 左派
+leave的过去式和过去分词">left</button> <button class="vocab-word" type="button" data-word="behind" data-pos="" data-def="adv. 在后地
+prep. 在...背后">behind</button>.
+The Scottish government <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> supports the investment in the AI growth <button class="vocab-word" type="button" data-word="zone" data-pos="" data-def="n. 地带, 带, 地区
+vt. 环绕, 使分成地带
+vi. 分成区
+ 卡片顶部的三行区; 区; 区域">zone</button>.
+In <button class="vocab-word" type="button" data-word="August" data-pos="" data-def="n. 八月
+a. 威严的, 令人敬畏的">August</button>, it announced that ministers would have to be notified of proposed centres over 50MW in <button class="vocab-word" type="button" data-word="capacity" data-pos="" data-def="n. 容量, 能力, 才能, 资格
+ 容量">capacity</button>.</div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+
+
+
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+
+
+
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-08 15:33</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>
