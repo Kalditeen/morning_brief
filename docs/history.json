@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-05",
-      "cat": "guardian",
-      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "bbc-tech",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
-    },
-    {
       "date": "2026-12-06",
       "cat": "guardian-tech",
       "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
@@ -29,6 +19,16 @@
       "date": "2026-12-08",
       "cat": "bbc-env",
       "title": "Why are data centres such a big deal in Scotland?"
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "guardian-env",
+      "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast"
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "bbc-science",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn"
     }
   ]
 }
