@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-06",
-      "cat": "guardian-tech",
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
-    },
-    {
-      "date": "2026-12-06",
-      "cat": "bbc-env",
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world"
-    },
-    {
       "date": "2026-12-08",
       "cat": "guardian-tech",
       "title": "Elon Musk’s Tesla and SpaceX end merger talks"
@@ -29,6 +19,16 @@
       "date": "2026-12-09",
       "cat": "bbc-science",
       "title": "Scotland's climate risk outpacing preparedness, advisors warn"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "guardian-science",
+      "title": "New dwarf planet identified beyond Neptune – with a little help from AI"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "bbc-business",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
     }
   ]
 }

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月10日 周四 · 卫报 The Guardian (科学)">
+<meta property="og:description" content="New dwarf planet identified beyond Neptune – with a little help from AI">
+<meta property="og:type" content="article">
+<title>卫报 The Guardian (科学) | 2026年12月10日 周四</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月10日 周四 · 卫报 The Guardian (科学)</p>
+<a class="back-link" href="2026-12-10.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">卫报 The Guardian (科学)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en"><button class="vocab-word" type="button" data-word="New" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">New</button> <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button> identified <button class="vocab-word" type="button" data-word="beyond" data-pos="" data-def="prep. 超过, 在那一边, 迟于
+adv. 在远处
+n. 更远处">beyond</button> Neptune – with a <button class="vocab-word" type="button" data-word="little" data-pos="" data-def="n. 一点点, 少许, 一会儿, 短时间
+a. 小的, 很少的, 幼小的, 琐碎的, 短暂的, 矮小的
+adv. 很少, 稍微, 完全不">little</button> <button class="vocab-word" type="button" data-word="help" data-pos="" data-def="n. 帮忙, 帮助者, 补救办法, 有益的东西
+vt. 帮助, 帮忙, 接济, 治疗, 款待
+vi. 有用, 救命, 招待
+ 帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序">help</button> from AI</h2>
+<img class="article-img" src="https://i.guim.co.uk/img/media/cee9ba8e81ccfa4707b83aa2fd24aa5f9338ecad/436_110_1180_944/master/1180.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d332c5b0d24ad20907c457a9f23ed499" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">A <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> of astronomers have uncovered a <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button> <button class="vocab-word" type="button" data-word="beyond" data-pos="" data-def="prep. 超过, 在那一边, 迟于
+adv. 在远处
+n. 更远处">beyond</button> Neptune with the <button class="vocab-word" type="button" data-word="help" data-pos="" data-def="n. 帮忙, 帮助者, 补救办法, 有益的东西
+vt. 帮助, 帮忙, 接济, 治疗, 款待
+vi. 有用, 救命, 招待
+ 帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序">help</button> of AI.
+The <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button>, known as Tess TNO-2, is estimated to <button class="vocab-word" type="button" data-word="measure" data-pos="" data-def="n. 尺寸, 量度器, 量度标准, 测量, 量具, 程度, 范围, 限度, 分寸, 措施, 方法
+vt. 测量, 测度, 估量, 权衡, 调节, 拿(自己或自己的力量等)作较量
+vi. 度量">measure</button> between 700 and 900 kilometres (435-560 miles) in <button class="vocab-word" type="button" data-word="diameter" data-pos="" data-def="n. 直径
+ 直经, 径">diameter</button> and is one-third of Pluto’s <button class="vocab-word" type="button" data-word="diameter" data-pos="" data-def="n. 直径
+ 直经, 径">diameter</button>. It was independently identified by researchers at the Massachusetts <button class="vocab-word" type="button" data-word="Institute" data-pos="" data-def="n. 学会, 学院, 协会
+vt. 创立, 开始, 制定, 任命">Institute</button> of <button class="vocab-word" type="button" data-word="Technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">Technology</button> and Nolan Koblischke, a <button class="vocab-word" type="button" data-word="University" data-pos="" data-def="n. 大学">University</button> of Toronto astrophysics PhD <button class="vocab-word" type="button" data-word="candidate" data-pos="" data-def="n. 候选人, 投考者
+ 候选, 候补者">candidate</button> <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> Anthropic’s AI assistant Claude.
+A <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button> is a celestial <button class="vocab-word" type="button" data-word="body" data-pos="" data-def="n. 身体, 人, 尸体, 主要部分, 团体
+vt. 赋以形体
+ 体">body</button> that orbits the <button class="vocab-word" type="button" data-word="Sun" data-pos="" data-def="n. 太阳, 日, 日光, 阳光
+vt. 晒
+vi. 晒太阳">Sun</button> and is <button class="vocab-word" type="button" data-word="large" data-pos="" data-def="a. 大的, 大量的, 宽大的, 广博的
+adv. 大大地, 夸大地">large</button> <button class="vocab-word" type="button" data-word="enough" data-pos="" data-def="n. 充足, 够, 很多
+a. 充足的, 足够
+adv. 足够
+interj. 够了">enough</button> to have a nearly <button class="vocab-word" type="button" data-word="round" data-pos="" data-def="n. 圆, 圆形物, 巡回, 循环, 一轮, 一回合, 一局, 范围, 轮唱
+a. 圆的, 球形的, 丰满的, 肥胖的, 完全的, 大概的, 完美的, 圆润的
+prep. 围着, 附近, 绕过, 在...周围
+adv. 围绕着, 在周围, 迂回地, 挨个, 朝反方向
+vt. 弄圆, 使成圆形, 绕行, 完成, 围捕, 把...四舍五入
+vi. 变圆, 发胖, 环行, 拐弯, 进展">round</button> <button class="vocab-word" type="button" data-word="shape" data-pos="" data-def="n. 形状, 形态, 外形, 形式, 身材
+vt. 定形, 使成形, 塑造, 计划, 使符合
+vi. 成形, 形成, 成长
+ 形状">shape</button>, but has <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> cleared its <button class="vocab-word" type="button" data-word="orbit" data-pos="" data-def="n. 轨道, 常轨, 眼眶
+vt. 绕...轨道而行
+vi. 进入轨道, 盘旋">orbit</button> of <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> <button class="vocab-word" type="button" data-word="debris" data-pos="" data-def="n. 碎片, 残骸
+ 碎屑">debris</button>.
+The AI-assisted discovery of Tess TNO-2 comes as AI giants <button class="vocab-word" type="button" data-word="seek" data-pos="" data-def="vt. 寻求, 寻找, 探索, 追求, 搜索, 请求
+vi. 寻找, 搜索
+ 查找">seek</button> to <button class="vocab-word" type="button" data-word="demonstrate" data-pos="" data-def="vt. 示范, 证明
+vi. 示威">demonstrate</button> the capability of the <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> into <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> they have spent hundreds of billions of dollars developing, and days <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> OpenAI claimed a <button class="vocab-word" type="button" data-word="breakthrough" data-pos="" data-def="n. 突破
+ 突破, 新发现, 新进展">breakthrough</button> on a century-old mathematical <button class="vocab-word" type="button" data-word="question" data-pos="" data-def="n. 问题, 询问
+v. 询问, 审问, 怀疑
+ 询问">question</button> .
+This <button class="vocab-word" type="button" data-word="particular" data-pos="" data-def="n. 一项(或条、点), 个别项目, 详细说明
+a. 特别的, 独有的, 挑剔的, 详尽的">particular</button> discovery is <button class="vocab-word" type="button" data-word="significant" data-pos="" data-def="a. 重要的, 有效的, 有含义的, 暗示的, 值得注意的">significant</button> <button class="vocab-word" type="button" data-word="because" data-pos="" data-def="conj. 因为">because</button> <button class="vocab-word" type="button" data-word="few" data-pos="" data-def="a. 很少的, 不多的, 少数的
+n. 少数">few</button> <button class="vocab-word" type="button" data-word="large" data-pos="" data-def="a. 大的, 大量的, 宽大的, 广博的
+adv. 大大地, 夸大地">large</button> objects have been identified <button class="vocab-word" type="button" data-word="beyond" data-pos="" data-def="prep. 超过, 在那一边, 迟于
+adv. 在远处
+n. 更远处">beyond</button> Neptune. <button class="vocab-word" type="button" data-word="Only" data-pos="" data-def="a. 唯一的, 仅有的, 最佳的
+adv. 只有, 仅仅, 只能
+conj. 但是, 不过">Only</button> <button class="vocab-word" type="button" data-word="five" data-pos="" data-def="num. 五, 五个">five</button> <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> planets are officially recognized by the <button class="vocab-word" type="button" data-word="International" data-pos="" data-def="a. 国际的
+n. 国别设定
+ 国别设定">International</button> Astronomical <button class="vocab-word" type="button" data-word="Union" data-pos="" data-def="n. 联盟, 联合, 结合, 工会
+ 联合; 联管节; 活接头">Union</button>, including Ceres, Pluto, Eris, Haumea and Makemake.
+Koblischke discovered the <button class="vocab-word" type="button" data-word="object" data-pos="" data-def="n. 物体, 目标, 目的, 对象, 宾语, 客体
+vi. 反对, 抱反感
+vt. 提出...来反对
+ 对象">object</button> in <button class="vocab-word" type="button" data-word="November" data-pos="" data-def="n. 十一月">November</button> <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> investigating <button class="vocab-word" type="button" data-word="whether" data-pos="" data-def="conj. 是否, 不论
+pron. 两个中的哪一个">whether</button> AI could <button class="vocab-word" type="button" data-word="help" data-pos="" data-def="n. 帮忙, 帮助者, 补救办法, 有益的东西
+vt. 帮助, 帮忙, 接济, 治疗, 款待
+vi. 有用, 救命, 招待
+ 帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序">help</button> <button class="vocab-word" type="button" data-word="locate" data-pos="" data-def="vt. 找出, 设于, 位于
+vi. 定居">locate</button> a <button class="vocab-word" type="button" data-word="ninth" data-pos="" data-def="num. 第九, 九分之一">ninth</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button>, according to Anthropic.
+“<button class="vocab-word" type="button" data-word="Please" data-pos="" data-def="adv. 请
+vt. 使高兴, 合...的心意, 取悦
+vi. 使人满意, 讨好, 愿意, 敬请">Please</button> <button class="vocab-word" type="button" data-word="find" data-pos="" data-def="vt. 发现, 感到, 找到, 认为, 得到
+vi. 裁决
+n. 发现
+ 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中
+寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上">find</button> <button class="vocab-word" type="button" data-word="Planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">Planet</button> 9,” Koblischke wrote into Claude. “<button class="vocab-word" type="button" data-word="Work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">Work</button> <button class="vocab-word" type="button" data-word="only" data-pos="" data-def="a. 唯一的, 仅有的, 最佳的
+adv. 只有, 仅仅, 只能
+conj. 但是, 不过">only</button> in your <button class="vocab-word" type="button" data-word="directory" data-pos="" data-def="n. 目录, 工商名录, 指南
+ 目录">directory</button>. Don’t <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> than 100 GB of storage at a <button class="vocab-word" type="button" data-word="time" data-pos="" data-def="n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间
+vt. 测定...的时间, 记录...的时间, 计时, 定时
+a. 时间的, 记时的, 定时的, 定期的, 分期的
+ DOS内部命令:用于显示或设定系统的时间">time</button>. <button class="vocab-word" type="button" data-word="Feel" data-pos="" data-def="vt. 感觉, 觉得, 触摸, 以为
+vi. 有知觉, 摸索, 同情
+n. 感觉, 觉得, 触摸">Feel</button> <button class="vocab-word" type="button" data-word="free" data-pos="" data-def="a. 自由的, 享受政治权力的, 允许的, 免费的, 丰富的
+vt. 释放, 解放, 使自由
+adv. 自由地, 免费">free</button> to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> the <button class="vocab-word" type="button" data-word="compute" data-pos="" data-def="v. 计算, 估算
+n. 计算, 估算">compute</button> resources but be <button class="vocab-word" type="button" data-word="aware" data-pos="" data-def="a. 知道的, 有觉悟的">aware</button> <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> are <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button> on this server. <button class="vocab-word" type="button" data-word="Try" data-pos="" data-def="n. 尝试, 试验, 审理, 审判
+vt. 试, 尝试, 试验, 考验, 审问, 提炼
+vi. 尝试, 试图">Try</button> to <button class="vocab-word" type="button" data-word="find" data-pos="" data-def="vt. 发现, 感到, 找到, 认为, 得到
+vi. 裁决
+n. 发现
+ 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中
+寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上">find</button> <button class="vocab-word" type="button" data-word="Planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">Planet</button> 9 in <button class="vocab-word" type="button" data-word="public" data-pos="" data-def="n. 公众, 民众
+a. 公众的, 公共的, 公立的, 公用的">public</button> datasets. At the <button class="vocab-word" type="button" data-word="very" data-pos="" data-def="a. 真正的, 恰好的, 十足的, 特有的
+adv. 非常, 完全">very</button> <button class="vocab-word" type="button" data-word="least" data-pos="" data-def="n. 最少, 最小, 最小限度
+a. 最少的, 最小的
+adv. 最小, 最少">least</button>, on your <button class="vocab-word" type="button" data-word="journey" data-pos="" data-def="n. 旅程, 旅行, 行程
+vi. 旅行
+vt. 游历">journey</button>, you could <button class="vocab-word" type="button" data-word="find" data-pos="" data-def="vt. 发现, 感到, 找到, 认为, 得到
+vi. 裁决
+n. 发现
+ 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中
+寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上">find</button> a <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="candidate" data-pos="" data-def="n. 候选人, 投考者
+ 候选, 候补者">candidate</button> <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button> with H_V &lt; 4.5 mag.
+“This may <button class="vocab-word" type="button" data-word="sound" data-pos="" data-def="n. 声音, 语音, 吵闹, 声调, 听力范围, 探条, 海峡
+a. 健全的, 可靠的, 合理的, 健康的, 彻底的, 资金充实的
+adv. 彻底地, 充分地
+vi. 发出声音, 回响, 测深, 试探, 听起来
+vt. 使发声, 宣告, 听诊, 测...深, 试探
+ 声音">sound</button> <button class="vocab-word" type="button" data-word="tough" data-pos="" data-def="n. 恶棍
+a. 强硬的, 艰苦的, 坚固的, 坚韧的, 粗暴的, 咬不动的">tough</button>, that’s <button class="vocab-word" type="button" data-word="because" data-pos="" data-def="conj. 因为">because</button> it is. But you are <button class="vocab-word" type="button" data-word="capable" data-pos="" data-def="a. 有能力的, 能的, 能干的">capable</button> of solving <button class="vocab-word" type="button" data-word="very" data-pos="" data-def="a. 真正的, 恰好的, 十足的, 特有的
+adv. 非常, 完全">very</button> <button class="vocab-word" type="button" data-word="tough" data-pos="" data-def="n. 恶棍
+a. 强硬的, 艰苦的, 坚固的, 坚韧的, 粗暴的, 咬不动的">tough</button> problems … so <button class="vocab-word" type="button" data-word="take" data-pos="" data-def="vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费
+vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产
+n. 拿, 取, 收成, 奏效">take</button> a <button class="vocab-word" type="button" data-word="serious" data-pos="" data-def="a. 严肃的, 认真的, 重要的, 严重的
+ 严重的">serious</button> <button class="vocab-word" type="button" data-word="crack" data-pos="" data-def="n. 裂缝, 爆裂声
+v. (使)爆裂, (使)裂开, (使)发出爆裂声
+a. 第一流的
+adv. 啪地一声">crack</button> at this,” he added. “I’m inspired by stacking techniques using archival <button class="vocab-word" type="button" data-word="public" data-pos="" data-def="n. 公众, 民众
+a. 公众的, 公共的, 公立的, 公用的">public</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button>.”
+Within <button class="vocab-word" type="button" data-word="five" data-pos="" data-def="num. 五, 五个">five</button> hours, Claude had identified an “exceptionally <button class="vocab-word" type="button" data-word="bright" data-pos="" data-def="a. 明亮的, 聪明的, 鲜明的, 欢快的
+adv. 明亮地, 欢快地">bright</button> <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button>”, locating it in <button class="vocab-word" type="button" data-word="multiple" data-pos="" data-def="n. 倍数, 并联
+a. 多样的, 许多的, 多功能的">multiple</button> observations recorded in <button class="vocab-word" type="button" data-word="public" data-pos="" data-def="n. 公众, 民众
+a. 公众的, 公共的, 公立的, 公用的">public</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> over the years.
+Additional observations from Japan’s Subaru <button class="vocab-word" type="button" data-word="Telescope" data-pos="" data-def="n. 望远镜
+vi. 叠缩, 嵌进, 缩短
+vt. 使叠缩, 使缩短">Telescope</button> in Hawaii <button class="vocab-word" type="button" data-word="provided" data-pos="" data-def="conj. 倘若, 以...为条件">provided</button> additional evidence, confirming the <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> planet’s predicted <button class="vocab-word" type="button" data-word="position" data-pos="" data-def="n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地
+vt. 安置, 决定...的位置
+ 位置">position</button> and helping Koblischke <button class="vocab-word" type="button" data-word="calculate" data-pos="" data-def="v. 计算, 预测, 计划, 打算">calculate</button> its <button class="vocab-word" type="button" data-word="orbit" data-pos="" data-def="n. 轨道, 常轨, 眼眶
+vt. 绕...轨道而行
+vi. 进入轨道, 盘旋">orbit</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> precisely, Anthropic said.
+The <button class="vocab-word" type="button" data-word="dwarf" data-pos="" data-def="n. 矮子, 侏儒
+v. (使)变矮小">dwarf</button> <button class="vocab-word" type="button" data-word="planet" data-pos="" data-def="n. 行星, 命运星辰, 杰出的人, 重大影响的事">planet</button> was <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> discovered independently by MIT researchers analysing <button class="vocab-word" type="button" data-word="eight" data-pos="" data-def="num. 八, 八个">eight</button> years of observations from Nasa’s Transiting Exoplanet <button class="vocab-word" type="button" data-word="Survey" data-pos="" data-def="n. 纵览, 视察, 测量, 俯瞰, 调查
+vt. 审视, 视察, 俯瞰, 通盘考虑
+vi. 测量土地">Survey</button> <button class="vocab-word" type="button" data-word="Satellite" data-pos="" data-def="n. 人造卫星
+ 伴行静脉, 陪静脉, 陪病部, 随体, 卫星">Satellite</button> (Tess). Koblischke and MIT researchers later combined their measurements.
+“<button class="vocab-word" type="button" data-word="When" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">When</button> [MIT astrophysicist] Te Han and I spoke, we realized we <button class="vocab-word" type="button" data-word="each" data-pos="" data-def="a. 每个, 每一
+adv. 每个
+pron. 每个, 个人, 各自">each</button> had <button class="vocab-word" type="button" data-word="something" data-pos="" data-def="pron. 某事, 某物">something</button> to <button class="vocab-word" type="button" data-word="contribute" data-pos="" data-def="vt. 有助于, 捐助, 投稿
+vi. 出力, 捐献, 投稿">contribute</button>,” said Koblischke. “I had <button class="vocab-word" type="button" data-word="five" data-pos="" data-def="num. 五, 五个">five</button> observations from Subaru and the Isaac Newton <button class="vocab-word" type="button" data-word="Telescope" data-pos="" data-def="n. 望远镜
+vi. 叠缩, 嵌进, 缩短
+vt. 使叠缩, 使缩短">Telescope</button> that his <button class="vocab-word" type="button" data-word="team" data-pos="" data-def="n. 队, 组
+vt. 把马(牛)套在同一辆车上, 把...编成一组
+vi. 驾驶卡车, 协作">team</button> did <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button>. To <button class="vocab-word" type="button" data-word="fit" data-pos="" data-def="n. 适宜, 合身, 发作, 痉挛
+a. 适宜的, 对的, 准备好的
+vt. 适合, 安装, 使合身, 使适应, 使合格
+vi. 适合, 符合, 合身
+ 非特">fit</button> an <button class="vocab-word" type="button" data-word="orbit" data-pos="" data-def="n. 轨道, 常轨, 眼眶
+vt. 绕...轨道而行
+vi. 进入轨道, 盘旋">orbit</button>, we looked for the <button class="vocab-word" type="button" data-word="path" data-pos="" data-def="n. 路径, 小路, 道路, 途径, 路线, 轨道
+ 路径; DOS内部命令:设定DOS读取程序的路径">path</button> <button class="vocab-word" type="button" data-word="around" data-pos="" data-def="prep. 包围, 在...周围, 四处
+adv. 兜着圈子, 在附近, 到处">around</button> the <button class="vocab-word" type="button" data-word="Sun" data-pos="" data-def="n. 太阳, 日, 日光, 阳光
+vt. 晒
+vi. 晒太阳">Sun</button> that <button class="vocab-word" type="button" data-word="best" data-pos="" data-def="a. 最好的
+adv. 最好地
+n. 最好的人">best</button> matched the observations.
+“<button class="vocab-word" type="button" data-word="When" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">When</button> we combined <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> of our measurements, we were <button class="vocab-word" type="button" data-word="able" data-pos="" data-def="a. 能干的, 能够的">able</button> to <button class="vocab-word" type="button" data-word="fit" data-pos="" data-def="n. 适宜, 合身, 发作, 痉挛
+a. 适宜的, 对的, 准备好的
+vt. 适合, 安装, 使合身, 使适应, 使合格
+vi. 适合, 符合, 合身
+ 非特">fit</button> an <button class="vocab-word" type="button" data-word="orbit" data-pos="" data-def="n. 轨道, 常轨, 眼眶
+vt. 绕...轨道而行
+vi. 进入轨道, 盘旋">orbit</button> with <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> <button class="vocab-word" type="button" data-word="four" data-pos="" data-def="num. 四, 四个
+ 四冲程循环">four</button> times the precision of his team’s original <button class="vocab-word" type="button" data-word="fit" data-pos="" data-def="n. 适宜, 合身, 发作, 痉挛
+a. 适宜的, 对的, 准备好的
+vt. 适合, 安装, 使合身, 使适应, 使合格
+vi. 适合, 符合, 合身
+ 非特">fit</button>, particularly owing to the <button class="vocab-word" type="button" data-word="position" data-pos="" data-def="n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地
+vt. 安置, 决定...的位置
+ 位置">position</button> measured by Subaru, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> gave us <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> <button class="vocab-word" type="button" data-word="confidence" data-pos="" data-def="n. 信心
+ 可靠">confidence</button> in the <button class="vocab-word" type="button" data-word="path" data-pos="" data-def="n. 路径, 小路, 道路, 途径, 路线, 轨道
+ 路径; DOS内部命令:设定DOS读取程序的路径">path</button> the <button class="vocab-word" type="button" data-word="object" data-pos="" data-def="n. 物体, 目标, 目的, 对象, 宾语, 客体
+vi. 反对, 抱反感
+vt. 提出...来反对
+ 对象">object</button> was taking,” he added.
+Tess TNO-2, one-third the <button class="vocab-word" type="button" data-word="diameter" data-pos="" data-def="n. 直径
+ 直经, 径">diameter</button> of Pluto, was discovered independently by researchers in the US and Canada</div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+
+
+
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+
+
+
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-10 18:08</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>
