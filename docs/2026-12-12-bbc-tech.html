@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月12日 周六 · BBC News (科技)">
+<meta property="og:description" content="Ryanair and Jet2 hit by data breach on 575,000 passengers">
+<meta property="og:type" content="article">
+<title>BBC News (科技) | 2026年12月12日 周六</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月12日 周六 · BBC News (科技)</p>
+<a class="back-link" href="2026-12-12.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">BBC News (科技)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">Ryanair and <button class="vocab-word" type="button" data-word="Jet" data-pos="" data-def="n. 喷射流, 喷嘴, 煤玉
+v. 射出, 迸出, 喷射
+a. 黑而发亮的, 墨黑的">Jet</button>2 <button class="vocab-word" type="button" data-word="hit" data-pos="" data-def="n. 打击, 打, 冲撞, 讽刺
+vt. 打, 打击, 碰撞, 打中, 袭击, 偶然碰上
+vi. 打, 打中, 打击, 碰撞, 偶然碰上
+ 击中; 找到; 瞬时打扰">hit</button> by <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> <button class="vocab-word" type="button" data-word="breach" data-pos="" data-def="n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+vt. 攻破, 突破
+vi. 跳出水面">breach</button> on 575,000 passengers</h2>
+<img class="article-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">Ryanair and <button class="vocab-word" type="button" data-word="Jet" data-pos="" data-def="n. 喷射流, 喷嘴, 煤玉
+v. 射出, 迸出, 喷射
+a. 黑而发亮的, 墨黑的">Jet</button>2 are among the latest companies to have been <button class="vocab-word" type="button" data-word="hit" data-pos="" data-def="n. 打击, 打, 冲撞, 讽刺
+vt. 打, 打击, 碰撞, 打中, 袭击, 偶然碰上
+vi. 打, 打中, 打击, 碰撞, 偶然碰上
+ 击中; 找到; 瞬时打扰">hit</button> a cyber-security <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> <button class="vocab-word" type="button" data-word="customer" data-pos="" data-def="n. 消费者
+ 顾客">customer</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> has been compromised.
+Ryanair said on <button class="vocab-word" type="button" data-word="Friday" data-pos="" data-def="n. 星期五">Friday</button> a <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> <button class="vocab-word" type="button" data-word="breach" data-pos="" data-def="n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+vt. 攻破, 突破
+vi. 跳出水面">breach</button> at third-party payment service Apexx had affected the personal information of <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> 500,000 passengers, but <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> payment information had been accessed. <button class="vocab-word" type="button" data-word="Virgin" data-pos="" data-def="n. 处女
+a. 处女的, 贞洁的, 纯洁的, 初始的, 纯的">Virgin</button> Atlantic had <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> 100 customers affected.
+<button class="vocab-word" type="button" data-word="Jet" data-pos="" data-def="n. 喷射流, 喷嘴, 煤玉
+v. 射出, 迸出, 喷射
+a. 黑而发亮的, 墨黑的">Jet</button>2 said 75,000 customers had their &quot;limited personal <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button>&quot; impacted, <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> 23 customers - <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> have <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> been contacted - had payment details accessed.
+Apexx confirmed to the BBC it had identified a &quot;security <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button>&quot; that had affected Ryanair and <button class="vocab-word" type="button" data-word="Jet" data-pos="" data-def="n. 喷射流, 喷嘴, 煤玉
+v. 射出, 迸出, 喷射
+a. 黑而发亮的, 墨黑的">Jet</button>2 customers, but said it was &quot;quickly contained&quot;.
+UK sales <button class="vocab-word" type="button" data-word="platform" data-pos="" data-def="n. 站台, 月台, 讲台, 论坛, 平台
+ 平台">platform</button> Gumtree <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> reported a &quot;cyber-security <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button>&quot; on <button class="vocab-word" type="button" data-word="Friday" data-pos="" data-def="n. 星期五">Friday</button> affecting <button class="vocab-word" type="button" data-word="private" data-pos="" data-def="a. 私人的, 秘密的, 私立的, 隐蔽的
+n. 士兵, 隐士, 阴部
+ 私人的">private</button> <button class="vocab-word" type="button" data-word="customer" data-pos="" data-def="n. 消费者
+ 顾客">customer</button> information.
+<button class="vocab-word" type="button" data-word="Premier" data-pos="" data-def="n. 总理, 首相
+a. 首位的, 最初的">Premier</button> <button class="vocab-word" type="button" data-word="Inn" data-pos="" data-def="n. 旅馆, 客栈
+vi. 住旅馆">Inn</button> reported on <button class="vocab-word" type="button" data-word="Friday" data-pos="" data-def="n. 星期五">Friday</button> <button class="vocab-word" type="button" data-word="evening" data-pos="" data-def="n. 傍晚, 晚间, 末期">evening</button> it was investigating a security <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> involving &quot;unauthorised <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button>&quot; to customers booking information, but <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> payment info was accessed - adding this was <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> related to the Apexx <button class="vocab-word" type="button" data-word="breach" data-pos="" data-def="n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+vt. 攻破, 突破
+vi. 跳出水面">breach</button>.
+The breaches <button class="vocab-word" type="button" data-word="follow" data-pos="" data-def="vt. 跟随, 沿行, 遵循, 追求
+vi. 跟随, 接着
+n. 跟随, 追随">follow</button> <button class="vocab-word" type="button" data-word="multiple" data-pos="" data-def="n. 倍数, 并联
+a. 多样的, 许多的, 多功能的">multiple</button> <button class="vocab-word" type="button" data-word="similar" data-pos="" data-def="a. 相似的, 类似的
+n. 相似的东西">similar</button> problems, including <button class="vocab-word" type="button" data-word="several" data-pos="" data-def="a. 几个的, 一些的, 各自的
+pron. 几个">several</button> days of disruption at the <button class="vocab-word" type="button" data-word="Department" data-pos="" data-def="n. 部门, 系, 机关
+ 部, 科">Department</button> for <button class="vocab-word" type="button" data-word="Work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">Work</button> and Pensions <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="month" data-pos="" data-def="n. 月
+ 月">month</button>, and a <button class="vocab-word" type="button" data-word="string" data-pos="" data-def="n. 线, 细绳, 一串, 字符串
+vt. 串起, 成串, 收紧, 缚, 扎
+vi. 成一串
+ 字符串, 串">string</button> of <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> events in the UK and <button class="vocab-word" type="button" data-word="worldwide" data-pos="" data-def="a. 全世界的">worldwide</button> <button class="vocab-word" type="button" data-word="since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">since</button>.
+This <button class="vocab-word" type="button" data-word="week" data-pos="" data-def="n. 星期, 周">week</button> <button class="vocab-word" type="button" data-word="alone" data-pos="" data-def="a. 孤独的, 单独的, 独自的
+adv. 独自地">alone</button> Woolworths in Australia and Australia <button class="vocab-word" type="button" data-word="Post" data-pos="" data-def="n. 柱, 杆, 准星, 邮件, 邮政, 标竿, 职位, 岗位, 哨所, 兵营
+vt. 张帖, 邮递, 公布, 登入帐, 使熟悉, 布置
+vi. 快速行进
+adv. 急速地
+ 记入; 登记, 上电自检">Post</button> experienced cyber-attacks affecting millions of customers.
+Changi <button class="vocab-word" type="button" data-word="airport" data-pos="" data-def="n. 飞机场
+ 航空站, 机场">airport</button> in Singapore said the personal <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> of <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> 1.7 <button class="vocab-word" type="button" data-word="million" data-pos="" data-def="n. 百万, 无数
+num. 百万">million</button> passengers had been stolen.
+Hungarian low-cost <button class="vocab-word" type="button" data-word="airline" data-pos="" data-def="n. 航线, 航线的设备, 航空公司">airline</button> Wizz <button class="vocab-word" type="button" data-word="Air" data-pos="" data-def="n. 空气, 旋律, 态度
+vt. 晾, 使通风, 夸耀">Air</button> has confirmed <button class="vocab-word" type="button" data-word="several" data-pos="" data-def="a. 几个的, 一些的, 各自的
+pron. 几个">several</button> <button class="vocab-word" type="button" data-word="customer" data-pos="" data-def="n. 消费者
+ 顾客">customer</button> accounts were affected in a security <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> on <button class="vocab-word" type="button" data-word="Thursday" data-pos="" data-def="n. 星期四">Thursday</button>.
+<button class="vocab-word" type="button" data-word="Food" data-pos="" data-def="n. 食物, 养料
+ 食物, 食品">Food</button> manufacturer Nestle <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> confirmed on <button class="vocab-word" type="button" data-word="Thursday" data-pos="" data-def="n. 星期四">Thursday</button> that hackers had accessed <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of its <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button>, including information <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> <button class="vocab-word" type="button" data-word="staff" data-pos="" data-def="n. 全体人员, 工作班子, 棍棒, 杆, 拐杖, 支柱, 权杖
+a. 职员的, 雇员的, 参谋的
+vt. 为...配备人员">staff</button> and customers.
+In the UK <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> have been <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> breaches at the investment <button class="vocab-word" type="button" data-word="platform" data-pos="" data-def="n. 站台, 月台, 讲台, 论坛, 平台
+ 平台">platform</button> Hargreaves Lansdow and, builders <button class="vocab-word" type="button" data-word="merchant" data-pos="" data-def="n. 商人, 店主
+a. 商业的, 商人的">merchant</button> Travis Perkins. On <button class="vocab-word" type="button" data-word="Thursday" data-pos="" data-def="n. 星期四">Thursday</button> <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> customers of Tesco&#x27;s Whoosh service were told a third-party delivery <button class="vocab-word" type="button" data-word="partner" data-pos="" data-def="n. 合伙人, 股东, 伙伴, 伴侣
+vt. 与...合伙, 组成一对
+vi. 做伙伴, 当助手">partner</button> had experienced a <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> <button class="vocab-word" type="button" data-word="breach" data-pos="" data-def="n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+vt. 攻破, 突破
+vi. 跳出水面">breach</button> affecting personal information but <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> payment details or passwords.
+<button class="vocab-word" type="button" data-word="Retail" data-pos="" data-def="n. 零售
+a. 零售的
+vt. 零售, 详述, 传播
+vi. 零售">Retail</button> <button class="vocab-word" type="button" data-word="giant" data-pos="" data-def="n. 巨人, 大力士, 巨大怪物
+a. 庞大的, 巨大的">giant</button> Woolworths and Australia <button class="vocab-word" type="button" data-word="Post" data-pos="" data-def="n. 柱, 杆, 准星, 邮件, 邮政, 标竿, 职位, 岗位, 哨所, 兵营
+vt. 张帖, 邮递, 公布, 登入帐, 使熟悉, 布置
+vi. 快速行进
+adv. 急速地
+ 记入; 登记, 上电自检">Post</button> <button class="vocab-word" type="button" data-word="hit" data-pos="" data-def="n. 打击, 打, 冲撞, 讽刺
+vt. 打, 打击, 碰撞, 打中, 袭击, 偶然碰上
+vi. 打, 打中, 打击, 碰撞, 偶然碰上
+ 击中; 找到; 瞬时打扰">hit</button> by suspected cyber-attacks
+<button class="vocab-word" type="button" data-word="Data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">Data</button> of 1.7 <button class="vocab-word" type="button" data-word="million" data-pos="" data-def="n. 百万, 无数
+num. 百万">million</button> passengers stolen in Singapore Changi <button class="vocab-word" type="button" data-word="airport" data-pos="" data-def="n. 飞机场
+ 航空站, 机场">airport</button> <button class="vocab-word" type="button" data-word="hack" data-pos="" data-def="n. 劈, 砍, 砍痕, 出租车, 干咳, 晒架, 鹤嘴锄
+vt. 劈, 砍, 出租, 用旧
+vi. 劈, 砍, 干咳, 驾驶出租车
+a. 出租的">hack</button>
+Builders <button class="vocab-word" type="button" data-word="merchant" data-pos="" data-def="n. 商人, 店主
+a. 商业的, 商人的">merchant</button> Travis Perkins <button class="vocab-word" type="button" data-word="hit" data-pos="" data-def="n. 打击, 打, 冲撞, 讽刺
+vt. 打, 打击, 碰撞, 打中, 袭击, 偶然碰上
+vi. 打, 打中, 打击, 碰撞, 偶然碰上
+ 击中; 找到; 瞬时打扰">hit</button> by cyber-attack
+NI numbers and <button class="vocab-word" type="button" data-word="account" data-pos="" data-def="n. 报告, 解释, 估价, 理由, 利润, 算账, 帐目
+vi. 报帐, 解释, 导致, 报偿, 占, 杀死
+vt. 认为
+ 帐户, 帐号">account</button> information stolen in Hargreaves Lansdown cyber-attack
+In a statement to the BBC, <button class="vocab-word" type="button" data-word="Jet" data-pos="" data-def="n. 喷射流, 喷嘴, 煤玉
+v. 射出, 迸出, 喷射
+a. 黑而发亮的, 墨黑的">Jet</button>2 said the <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> <button class="vocab-word" type="button" data-word="breach" data-pos="" data-def="n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+vt. 攻破, 突破
+vi. 跳出水面">breach</button> at Apexx &quot;involved limited personal <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> relating to approximately 75,000 of our customers&quot;.
+&quot;We can <button class="vocab-word" type="button" data-word="confirm" data-pos="" data-def="vt. 证实, 确定, 批准, 使巩固
+ 确认">confirm</button> that 23 customers had their payment details accessed, and we have contacted <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> of them,&quot; it added.
+A spokesperson for <button class="vocab-word" type="button" data-word="Virgin" data-pos="" data-def="n. 处女
+a. 处女的, 贞洁的, 纯洁的, 初始的, 纯的">Virgin</button> Atlantic said <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> 100 customers were affected but <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> payment information had been compromised, adding that Apexx processes <button class="vocab-word" type="button" data-word="less" data-pos="" data-def="n. 较少, 较小
+a. 少的, 小的
+adv. 较少, 较小, 较差
+ 最低成本估算与调度法">less</button> than 1% of its transactions.
+On <button class="vocab-word" type="button" data-word="Friday" data-pos="" data-def="n. 星期五">Friday</button> Ryanair said the <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> had taken <button class="vocab-word" type="button" data-word="place" data-pos="" data-def="n. 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位
+vt. 放置, 寄予, 认出, 评定, 任命
+vi. 名次列前">place</button> within the third-party payment <button class="vocab-word" type="button" data-word="platform" data-pos="" data-def="n. 站台, 月台, 讲台, 论坛, 平台
+ 平台">platform</button>, Apexx, and it had <button class="vocab-word" type="button" data-word="put" data-pos="" data-def="vt. 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, 使从事, 使受到, 驱使, 赋予
+vi. 出发, 航行, 发芽
+n. 掷, 股票出售权, 笨蛋
+a. 固定不动的
+ 发送文件">put</button> a <button class="vocab-word" type="button" data-word="halt" data-pos="" data-def="n. 停止, 立定, 休息
+vt. 使停止, 使立定
+vi. 立定, 停止, 蹒跚, 踌躇, 有缺点
+ 停止">halt</button> to the processing of payments &quot;<button class="vocab-word" type="button" data-word="pending" data-pos="" data-def="a. 未决定的, 待决的, 行将发生的, 向外伸出的
+prep. 在等待...之际, 直到...时为止, 在...期间, 在...过程中">pending</button> a <button class="vocab-word" type="button" data-word="full" data-pos="" data-def="n. 全部, 完整
+a. 充满的, 完全的, 丰富的, 完美的, 丰满的, 详尽的
+adv. 完全地, 整整, 十分
+vt. 把(衣服等)缝得宽松, 漂洗
+ 完整">full</button> resolution&quot;.
+The compromised <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> includes names, <button class="vocab-word" type="button" data-word="contact" data-pos="" data-def="n. 联系, 交际, 熟人, 接触
+vi. 接触, 联系
+vt. 使接触">contact</button> details, and booking reference numbers but <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> payment details and had <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> affected Ryanair&#x27;s IT systems, the <button class="vocab-word" type="button" data-word="airline" data-pos="" data-def="n. 航线, 航线的设备, 航空公司">airline</button> said.
+&quot;We are notifying <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> affected customers and implementing measures to <button class="vocab-word" type="button" data-word="protect" data-pos="" data-def="vt. 防卫, 保护, 警戒
+ 庇护, 保护, 警戒">protect</button> these bookings from unauthorised interference,&quot; the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> said.
+In its statement to the BBC, Apexx said it had &quot;recently identified a security <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> affecting <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> of our systems&quot;.
+&quot;We acted immediately to <button class="vocab-word" type="button" data-word="commence" data-pos="" data-def="v. (使)开始, 得学位">commence</button> our <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> response procedures and the <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> was quickly contained. Our services <button class="vocab-word" type="button" data-word="continue" data-pos="" data-def="vi. 继续, 延续, 延长
+vt. 使继续, 使延长">continue</button> to <button class="vocab-word" type="button" data-word="operate" data-pos="" data-def="v. 操作, 运转, 动手术, 活动">operate</button> as <button class="vocab-word" type="button" data-word="normal" data-pos="" data-def="n. 常态, 标准, 正常, 普通
+a. 正常的, 正规的, 标准的, 师范的, 正态的
+ 标准, 普通">normal</button>,&quot; it said.
+Gumtree said &quot;<button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> was copied&quot; including <button class="vocab-word" type="button" data-word="contact" data-pos="" data-def="n. 联系, 交际, 熟人, 接触
+vi. 接触, 联系
+vt. 使接触">contact</button> details and <button class="vocab-word" type="button" data-word="account" data-pos="" data-def="n. 报告, 解释, 估价, 理由, 利润, 算账, 帐目
+vi. 报帐, 解释, 导致, 报偿, 占, 杀死
+vt. 认为
+ 帐户, 帐号">account</button> passwords in a protected <button class="vocab-word" type="button" data-word="format" data-pos="" data-def="n. 开本, 版式, 形式, 格式
+vt. 格式化
+ 格式; DOS外部命令:对磁盘进行格式化">format</button>, but <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> financial or payment information.
+Gumtree said it advised customers to <button class="vocab-word" type="button" data-word="change" data-pos="" data-def="n. 变化, 找回的零钱, 找头, 更换
+vt. 改变, 更换, 兑换">change</button> their passwords &quot;as a <button class="vocab-word" type="button" data-word="precaution" data-pos="" data-def="n. 预防, 留心, 警戒
+vt. 预先警告">precaution</button>&quot;.
+Wizz <button class="vocab-word" type="button" data-word="Air" data-pos="" data-def="n. 空气, 旋律, 态度
+vt. 晾, 使通风, 夸耀">Air</button>, <button class="vocab-word" type="button" data-word="another" data-pos="" data-def="a. 另外的, 再一的, 不同的
+pron. 又一个, 另一个, 类似的另一个">another</button> <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of Europe&#x27;s biggest <button class="vocab-word" type="button" data-word="budget" data-pos="" data-def="n. 预算
+vi. 编预算
+vt. 编入预算, 安排
+a. 廉价的">budget</button> airlines, said an &quot;unauthorised <button class="vocab-word" type="button" data-word="third" data-pos="" data-def="num. 第三, 三分之一
+ 第三; 第三的">third</button> <button class="vocab-word" type="button" data-word="party" data-pos="" data-def="n. 宴会, 党, 政党, 团体, 当事人, 聚会
+v. 举办聚会">party</button> had accessed the <button class="vocab-word" type="button" data-word="email" data-pos="" data-def="n. 电子信函">email</button> addresses&quot; linked to wizzair.com <button class="vocab-word" type="button" data-word="customer" data-pos="" data-def="n. 消费者
+ 顾客">customer</button> accounts.
+The <button class="vocab-word" type="button" data-word="airline" data-pos="" data-def="n. 航线, 航线的设备, 航空公司">airline</button> said it &quot;acted immediately to <button class="vocab-word" type="button" data-word="secure" data-pos="" data-def="a. 无虑的, 安心的, 安全的, 可靠的, 保险的
+vt. 固定, 获得, 保证, 使安全, 掩护, 招致
+vi. 停止操作, 船抛锚">secure</button> the affected <button class="vocab-word" type="button" data-word="system" data-pos="" data-def="n. 系统, 体系, 制度, 方式, 秩序, 分类原则
+ 系统; 体制; 体系">system</button> and <button class="vocab-word" type="button" data-word="stop" data-pos="" data-def="n. 停止, 车站, 逗留, 填塞, 障碍, (风琴的)音栓
+vi. 停止, 被塞住
+vt. 塞住, 堵塞, 阻止, 击落, 停止, 终止, 断绝">stop</button> the unauthorised <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button>&quot;.
+It has asked customers affected to <button class="vocab-word" type="button" data-word="change" data-pos="" data-def="n. 变化, 找回的零钱, 找头, 更换
+vt. 改变, 更换, 兑换">change</button> their <button class="vocab-word" type="button" data-word="account" data-pos="" data-def="n. 报告, 解释, 估价, 理由, 利润, 算账, 帐目
+vi. 报帐, 解释, 导致, 报偿, 占, 杀死
+vt. 认为
+ 帐户, 帐号">account</button> passwords and to be <button class="vocab-word" type="button" data-word="aware" data-pos="" data-def="a. 知道的, 有觉悟的">aware</button> of &quot;<button class="vocab-word" type="button" data-word="any" data-pos="" data-def="a. 任何的
+pron. 任何">any</button> unexpected emails, calls or <button class="vocab-word" type="button" data-word="text" data-pos="" data-def="n. 文本, 正文, 课文, 主题, 圣经文句, 乐谱
+ 电文; 文本; 正文">text</button> messages claiming to be from Wizz <button class="vocab-word" type="button" data-word="Air" data-pos="" data-def="n. 空气, 旋律, 态度
+vt. 晾, 使通风, 夸耀">Air</button>&quot;.
+A growing reliance on digital <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> <button class="vocab-word" type="button" data-word="means" data-pos="" data-def="n. 方法, 手段, 工具, 财产, 收入
+ 方法, 手段, 工具; 意谓">means</button> <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> are <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> opportunities for hackers to <button class="vocab-word" type="button" data-word="exploit" data-pos="" data-def="n. 功绩, 勋绩
+vt. 开发, 利用, 开拓, 剥削">exploit</button>, potentially made <button class="vocab-word" type="button" data-word="worse" data-pos="" data-def="n. 更坏的事, 更恶劣的事, 败局
+a. 更坏的, 更恶劣的
+adv. 更坏地, 更恶劣地">worse</button> by failures to <button class="vocab-word" type="button" data-word="maintain" data-pos="" data-def="vt. 维持, 维修, 保持, 坚持, 供养, 主张
+ 维修">maintain</button> security <button class="vocab-word" type="button" data-word="infrastructure" data-pos="" data-def="n. 基础结构, 基础设施
+ 基础设施">infrastructure</button>. <button class="vocab-word" type="button" data-word="Many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">Many</button> observers are <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> pointing to the <button class="vocab-word" type="button" data-word="rise" data-pos="" data-def="n. 上升, 增加, 上涨, 高地, 升高, 出现
+vi. 升起, 起身, 起立, 上升, 上涨, 增长, 高耸, 起义, 浮现
+vt. 使飞起">rise</button> of <button class="vocab-word" type="button" data-word="artificial" data-pos="" data-def="a. 人造的, 假的, 非原地产的
+ 人工的, 人造的, 伟牟">artificial</button> intelligence (AI), <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> can increasingly <button class="vocab-word" type="button" data-word="help" data-pos="" data-def="n. 帮忙, 帮助者, 补救办法, 有益的东西
+vt. 帮助, 帮忙, 接济, 治疗, 款待
+vi. 有用, 救命, 招待
+ 帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序">help</button> to <button class="vocab-word" type="button" data-word="identify" data-pos="" data-def="vt. 识别, 认为...等同于, 确定, 使参与
+vi. 一致, 认同">identify</button> weaknesses in organisations&#x27; systems.
+<button class="vocab-word" type="button" data-word="However" data-pos="" data-def="adv. 然而, 无论如何, 究竟怎样
+conj. 然而, 可是">However</button>, an &quot;ethical hacker&quot; <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> grabbed headlines on <button class="vocab-word" type="button" data-word="Friday" data-pos="" data-def="n. 星期五">Friday</button> by showing he had gained copies of the passports of members of the UK <button class="vocab-word" type="button" data-word="royal" data-pos="" data-def="n. 王室, 皇族
+a. 王室的, 皇家的, 盛大的, 庄严的">royal</button> <button class="vocab-word" type="button" data-word="family" data-pos="" data-def="n. 家庭, 家人, 族
+a. 家庭的">family</button> and <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> <button class="vocab-word" type="button" data-word="high" data-pos="" data-def="n. 高度, 高处
+a. 高的, 高级的, 主要的, 高尚的, 高原的, 高音的, 昂贵的, 傲慢的
+adv. 高度地, 奢侈地">high</button> <button class="vocab-word" type="button" data-word="profile" data-pos="" data-def="n. 侧面, 轮廓, 传略
+vt. 描绘...轮廓, 写...的传略
+ 提问档; 剖面图法; 剖面法">profile</button> individuals, said he had <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> needed to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> AI to <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button> the <button class="vocab-word" type="button" data-word="private" data-pos="" data-def="a. 私人的, 秘密的, 私立的, 隐蔽的
+n. 士兵, 隐士, 阴部
+ 私人的">private</button> documents.
+The <button class="vocab-word" type="button" data-word="flood" data-pos="" data-def="n. 洪水, 大量之水, 涨潮
+vt. 淹没, 使泛滥, 注满
+vi. 被淹, 溢出, 涌进">flood</button> of <button class="vocab-word" type="button" data-word="recent" data-pos="" data-def="a. 最近的, 近代的, 最新的
+ 最近的, 新进的">recent</button> incidents has illustrated <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> <button class="vocab-word" type="button" data-word="vulnerable" data-pos="" data-def="a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的
+ 易损的">vulnerable</button> <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> organisations are.
+David Knott, the <button class="vocab-word" type="button" data-word="chief" data-pos="" data-def="n. 领袖, 酋长, 长官, 主要部分
+a. 主要的, 首位的">chief</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> <button class="vocab-word" type="button" data-word="officer" data-pos="" data-def="n. 军官, 主管, 官员, 公务员
+vt. 指挥">officer</button> for the government <button class="vocab-word" type="button" data-word="until" data-pos="" data-def="prep. 直到, 在...以前
+conj. 直到...时, 在...以前">until</button> <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">year</button>, told the BBC that <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> if passwords or payment details are <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> compromised, breaches can <button class="vocab-word" type="button" data-word="still" data-pos="" data-def="n. 蒸馏室, 寂静, 剧照
+v. 蒸馏, (使)平静, (使)静止
+a. 静止的, 不动的, 静寂的, 不起泡的, 静物摄影的
+adv. 仍然, 更, 静止地
+conj. 然而, 但是">still</button> <button class="vocab-word" type="button" data-word="increase" data-pos="" data-def="n. 增加, 增进, 利益
+vt. 增加, 加大
+vi. 增加, 繁殖">increase</button> risks for customers.
+He said con-artists could <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> relatively <button class="vocab-word" type="button" data-word="trivial" data-pos="" data-def="a. 琐碎的, 不重要的, 轻微的, 平常的">trivial</button> information, <button class="vocab-word" type="button" data-word="such" data-pos="" data-def="a. 如此的, 这样的">such</button> as <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> your <button class="vocab-word" type="button" data-word="cycle" data-pos="" data-def="n. 周期, 循环, 自行车, 一段时间, 整套
+vi. 循环, 轮转, 骑自行车
+vt. 使循环, 使轮转
+ 环路; 周期; 循环">cycle</button> rides, hobbies or <button class="vocab-word" type="button" data-word="family" data-pos="" data-def="n. 家庭, 家人, 族
+a. 家庭的">family</button>, to <button class="vocab-word" type="button" data-word="construct" data-pos="" data-def="vt. 构造, 建造, 对...进行构思, 作图
+n. 构成物">construct</button> scams.
+&quot;Sadly we <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> <button class="vocab-word" type="button" data-word="live" data-pos="" data-def="a. 活的, 生动的, 精力充沛的, 实况转播的
+vi. 活, 生存, 居住
+vt. 过着, 度过, 经历
+adv. 实况地">live</button> in a <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> that information does <button class="vocab-word" type="button" data-word="matter" data-pos="" data-def="n. 事件, 物质, 原因, 素材, 实体, 重要
+vi. 有关系">matter</button>,&quot; he said.
+&quot;<button class="vocab-word" type="button" data-word="There" data-pos="" data-def="adv. 在那里">There</button> has been a really <button class="vocab-word" type="button" data-word="rapid" data-pos="" data-def="a. 迅速的, 飞快的, 急促的, 陡的
+n. 急流">rapid</button> <button class="vocab-word" type="button" data-word="rise" data-pos="" data-def="n. 上升, 增加, 上涨, 高地, 升高, 出现
+vi. 升起, 起身, 起立, 上升, 上涨, 增长, 高耸, 起义, 浮现
+vt. 使飞起">rise</button> in <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button> scams, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> impersonate <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button>,&quot; he told the BBC&#x27;s PM <button class="vocab-word" type="button" data-word="programme" data-pos="" data-def="n. 节目, 节目单, 程序, 纲要, 大纲, 计划
+vt. 规划, 拟...计划
+vi. 安排节目, 编程序">programme</button>.
+The personal details could be <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> to <button class="vocab-word" type="button" data-word="build" data-pos="" data-def="v. 建立, 建筑
+n. 构造, 体格">build</button> a &quot;<button class="vocab-word" type="button" data-word="very" data-pos="" data-def="a. 真正的, 恰好的, 十足的, 特有的
+adv. 非常, 完全">very</button>, <button class="vocab-word" type="button" data-word="very" data-pos="" data-def="a. 真正的, 恰好的, 十足的, 特有的
+adv. 非常, 完全">very</button> convincing&quot; imposter, he said.
+&quot;You might <button class="vocab-word" type="button" data-word="get" data-pos="" data-def="vt. 得到, 获得, 变成, 使得, 收获, 接通, 抓住, 染上
+vi. 到达, 成为, 变得
+n. (网球等)救球, 生殖, 幼兽
+ 取得指令, 获取文件">get</button> a phone <button class="vocab-word" type="button" data-word="call" data-pos="" data-def="n. 呼叫, 访问, 打电话, 号召, 召集, 要求
+vt. 呼叫, 召集, 打电话
+vi. 叫喊, 访问, 叫牌
+ 调用; 呼叫; DOS内部命令:在批处理文件中调用另一个批处理文件">call</button>, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> sounds <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> you, appears to have <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> personal details <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> you, that is made to a loved <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button>, <button class="vocab-word" type="button" data-word="relative" data-pos="" data-def="n. 亲戚, 关系词
+a. 有关系的, 相对的, 比较的">relative</button> or a <button class="vocab-word" type="button" data-word="friend" data-pos="" data-def="n. 朋友, 支持者, 赞助者
+ 朋友, 友人, 赞助者">friend</button>, telling them that you&#x27;re in <button class="vocab-word" type="button" data-word="distress" data-pos="" data-def="n. 苦恼, 贫困, 痛苦
+vt. 使苦恼
+a. 亏本出售的">distress</button> and you desperately <button class="vocab-word" type="button" data-word="need" data-pos="" data-def="n. 需要, 必须, 缺乏
+vt. 需要, 必需
+vi. 贫困, 有必要
+aux. 需要">need</button> a payment.&quot;
+&quot;The <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> an attacker has <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> you, the <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> convincing they can <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> that <button class="vocab-word" type="button" data-word="kind" data-pos="" data-def="n. 种类, 性质, 方式
+a. 亲切的, 仁慈的, 和蔼的">kind</button> of <button class="vocab-word" type="button" data-word="attack" data-pos="" data-def="n. 攻击, 抨击
+vt. 攻击, 抨击, 动手干
+vi. 攻击">attack</button>,&quot; he said.
+Additional reporting by Greg McKenzie, <button class="vocab-word" type="button" data-word="news" data-pos="" data-def="n. 新闻, 消息, 报导
+ 新闻, 消息, 新闻报导">news</button> correspondent.</div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+<h3 class="article-title-zh">57.5万名乘客数据</h3>
+<div class="article-content-zh">瑞安航空（Ryanair）和捷特二航空（Jet2）成为最新遭受网络安全事件波及的公司，其客户数据已遭到泄露。
+瑞安航空周五表示，第三方支付服务机构 Apexx 发生的数据泄露事件影响了约 50 万名乘客的个人信息，但未有支付信息被访问。维珍航空（Virgin Atlantic）约有 100 名客户受到影响。
+捷特二航空表示，有 7.5 万名客户的“有限个人数据”受到影响，而有 23 名客户的支付信息被访问——目前已与这些客户全部取得联系。
+Apexx 向 BBC 证实，已发现一起影响瑞安航空和捷特二航空客户的“安全事件”，但表示该事件已“迅速得到控制”。
+英国二手交易平台 Gumtree 也在周五报告了一起影响客户私人信息的“网络安全事件”。
+普瑞米尔酒店（Premier Inn）周五晚间报告称，正在调查一起涉及客户预订信息遭“未经授权访问”的安全事件，但未有支付信息被访问——并补充称这与 Apexx 的数据泄露无关。
+在此次泄露事件发生之前，已发生过多起类似问题，包括上个月英国就业与养老金部（Department for Work and Pensions）遭遇的数日运营中断，以及此后在英国和全球范围内发生的一连串其他事件。
+仅本周，澳大利亚的伍尔沃斯（Woolworths）和澳大利亚邮政（Australia Post）就遭遇了影响数百万客户的网络攻击。
+新加坡樟宜机场表示，约 170 万名乘客的个人数据遭到窃取。
+匈牙利廉价航空公司维兹航空（Wizz Air）已证实，在周四发生的一起安全事件中，有数个客户账户受到影响。
+食品制造商雀巢（Nestle）周四也证实，黑客访问了其部分数据，包括员工和客户的信息。
+在英国，投资平台哈格里夫斯-兰斯当（Hargreaves Lansdown）和建材商特拉维斯帕金斯（Travis Perkins）发生了数据泄露。周四，乐购（Tesco）旗下Whoosh服务的部分客户被告知，一家第三方配送合作伙伴遭遇了数据泄露，波及个人信息，但未涉及支付详情或密码。
+零售巨头伍尔沃斯（Woolworths）和澳大利亚邮政疑似遭遇网络攻击
+新加坡樟宜机场遭黑客攻击，170万名旅客数据被盗
+建材商特拉维斯帕金斯遭遇网络攻击
+哈格里夫斯-兰斯当网络攻击事件中国民保险号和账户信息被盗
+捷特二航空（Jet2）在给英国广播公司（BBC）的一份声明中表示，Apexx发生的数据泄露“涉及与我们约7.5万名客户相关的有限个人数据”。
+“我们可以确认有23名客户的支付详情被访问，并且我们已经联系了所有这些人，”该公司补充道。
+维珍航空（Virgin Atlantic）的一位发言人表示，约有100名客户受到影响，但没有任何支付信息泄露，并补充说Apexx处理的交易不到其交易总量的1%。
+周五，瑞安航空（Ryanair）表示，该事件发生在第三方支付平台Apexx内部，在“得到全面解决之前”，该公司已暂停付款处理。
+该航空公司表示，受泄露的数据包括姓名、联系方式和预订参考号，但不包括付款信息，且并未影响瑞安航空（Ryanair）的IT系统。
+“我们正在通知所有受影响的客户，并采取措施防止这些预订受到未经授权的干扰，”该公司表示。
+Apexx在发给英国广播公司（BBC）的声明中表示，该公司“最近发现了一起影响我们部分系统的安全事件”。
+该公司表示：“我们立即采取行动启动了事件响应程序，该事件已迅速得到控制。我们的服务继续正常运行。”
+Gumtree表示，“部分数据被复制”，包括联系方式和受保护格式的账户密码，但没有财务或付款信息。
+Gumtree表示，已建议客户更改密码，“作为预防措施”。
+欧洲另一家大型廉价航空公司威兹航空（Wizz Air）表示，有“未经授权的第三方访问了与wizzair.com客户账户关联的电子邮件地址”。
+该航空公司表示，其“立即采取行动保护受影响的系统并阻止未经授权的访问”。
+该公司已要求受影响的客户更改账户密码，并警惕“任何自称来自威兹航空的意外电子邮件、电话或短信”。
+对数字技术日益增长的依赖意味着黑客有更多可趁之机，而未能维护好安全基础设施可能会让情况进一步恶化。许多观察人士还指出了人工智能（AI）的兴起，它能越来越有效地帮助找出各机构系统中的漏洞。
+然而，一名在周五因展示自己获取了英国王室成员及其他知名人士护照副本而登上新闻头条的“道德黑客”表示，他无需使用人工智能即可获取这些私人文件。
+近期接连发生的事件表明，许多机构是多么不堪一击。
+截至去年一直担任政府首席技术官的大卫·诺特（David Knott）在接受BBC采访时表示，即便密码或支付信息并未泄露，数据泄露事件仍会增加客户面临的风险。
+他表示，诈骗分子可以利用相对琐碎的信息（例如你的骑行路线、兴趣爱好或家庭情况）来精心设计骗局。
+“遗憾的是，我们如今生活的世界里，这些信息确实至关重要，”他说。
+“冒充他人的网络诈骗正以极快的速度激增，”他在接受BBC《PM》节目采访时表示。
+他指出，这些个人信息可用于塑造出“非常、非常逼真”的冒充者形象。
+“可能会有人给你的挚爱、亲属或朋友打电话，声音听起来就像你，似乎也掌握了一些关于你的个人信息，告诉他们你身处困境，急需一笔钱。”
+“攻击者掌握的关于你的数据越多，他们发起的此类攻击就越有说服力，”他说。
+新闻记者格雷格·麦肯齐（Greg McKenzie）补充报道。</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">compromise — v. 妥协；损害，危及</span>
+<span class="vocab-item">investigate — v</span></div></div>
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+<h3 class="article-title-zh">57.5万名乘客数据</h3>
+<div class="article-content-zh">瑞安航空（Ryanair）和捷特二航空（Jet2）成为最新遭受网络安全事件波及的公司，其客户数据已遭到泄露。
+瑞安航空周五表示，第三方支付服务机构 Apexx 发生的数据泄露事件影响了约 50 万名乘客的个人信息，但未有支付信息被访问。维珍航空（Virgin Atlantic）约有 100 名客户受到影响。
+捷特二航空表示，有 7.5 万名客户的“有限个人数据”受到影响，而有 23 名客户的支付信息被访问——目前已与这些客户全部取得联系。
+Apexx 向 BBC 证实，已发现一起影响瑞安航空和捷特二航空客户的“安全事件”，但表示该事件已“迅速得到控制”。
+英国二手交易平台 Gumtree 也在周五报告了一起影响客户私人信息的“网络安全事件”。
+普瑞米尔酒店（Premier Inn）周五晚间报告称，正在调查一起涉及客户预订信息遭“未经授权访问”的安全事件，但未有支付信息被访问——并补充称这与 Apexx 的数据泄露无关。
+在此次泄露事件发生之前，已发生过多起类似问题，包括上个月英国就业与养老金部（Department for Work and Pensions）遭遇的数日运营中断，以及此后在英国和全球范围内发生的一连串其他事件。
+仅本周，澳大利亚的伍尔沃斯（Woolworths）和澳大利亚邮政（Australia Post）就遭遇了影响数百万客户的网络攻击。
+新加坡樟宜机场表示，约 170 万名乘客的个人数据遭到窃取。
+匈牙利廉价航空公司维兹航空（Wizz Air）已证实，在周四发生的一起安全事件中，有数个客户账户受到影响。
+食品制造商雀巢（Nestle）周四也证实，黑客访问了其部分数据，包括员工和客户的信息。
+在英国，投资平台哈格里夫斯-兰斯当（Hargreaves Lansdown）和建材商特拉维斯帕金斯（Travis Perkins）发生了数据泄露。周四，乐购（Tesco）旗下Whoosh服务的部分客户被告知，一家第三方配送合作伙伴遭遇了数据泄露，波及个人信息，但未涉及支付详情或密码。
+零售巨头伍尔沃斯（Woolworths）和澳大利亚邮政疑似遭遇网络攻击
+新加坡樟宜机场遭黑客攻击，170万名旅客数据被盗
+建材商特拉维斯帕金斯遭遇网络攻击
+哈格里夫斯-兰斯当网络攻击事件中国民保险号和账户信息被盗
+捷特二航空（Jet2）在给英国广播公司（BBC）的一份声明中表示，Apexx发生的数据泄露“涉及与我们约7.5万名客户相关的有限个人数据”。
+“我们可以确认有23名客户的支付详情被访问，并且我们已经联系了所有这些人，”该公司补充道。
+维珍航空（Virgin Atlantic）的一位发言人表示，约有100名客户受到影响，但没有任何支付信息泄露，并补充说Apexx处理的交易不到其交易总量的1%。
+周五，瑞安航空（Ryanair）表示，该事件发生在第三方支付平台Apexx内部，在“得到全面解决之前”，该公司已暂停付款处理。
+该航空公司表示，受泄露的数据包括姓名、联系方式和预订参考号，但不包括付款信息，且并未影响瑞安航空（Ryanair）的IT系统。
+“我们正在通知所有受影响的客户，并采取措施防止这些预订受到未经授权的干扰，”该公司表示。
+Apexx在发给英国广播公司（BBC）的声明中表示，该公司“最近发现了一起影响我们部分系统的安全事件”。
+该公司表示：“我们立即采取行动启动了事件响应程序，该事件已迅速得到控制。我们的服务继续正常运行。”
+Gumtree表示，“部分数据被复制”，包括联系方式和受保护格式的账户密码，但没有财务或付款信息。
+Gumtree表示，已建议客户更改密码，“作为预防措施”。
+欧洲另一家大型廉价航空公司威兹航空（Wizz Air）表示，有“未经授权的第三方访问了与wizzair.com客户账户关联的电子邮件地址”。
+该航空公司表示，其“立即采取行动保护受影响的系统并阻止未经授权的访问”。
+该公司已要求受影响的客户更改账户密码，并警惕“任何自称来自威兹航空的意外电子邮件、电话或短信”。
+对数字技术日益增长的依赖意味着黑客有更多可趁之机，而未能维护好安全基础设施可能会让情况进一步恶化。许多观察人士还指出了人工智能（AI）的兴起，它能越来越有效地帮助找出各机构系统中的漏洞。
+然而，一名在周五因展示自己获取了英国王室成员及其他知名人士护照副本而登上新闻头条的“道德黑客”表示，他无需使用人工智能即可获取这些私人文件。
+近期接连发生的事件表明，许多机构是多么不堪一击。
+截至去年一直担任政府首席技术官的大卫·诺特（David Knott）在接受BBC采访时表示，即便密码或支付信息并未泄露，数据泄露事件仍会增加客户面临的风险。
+他表示，诈骗分子可以利用相对琐碎的信息（例如你的骑行路线、兴趣爱好或家庭情况）来精心设计骗局。
+“遗憾的是，我们如今生活的世界里，这些信息确实至关重要，”他说。
+“冒充他人的网络诈骗正以极快的速度激增，”他在接受BBC《PM》节目采访时表示。
+他指出，这些个人信息可用于塑造出“非常、非常逼真”的冒充者形象。
+“可能会有人给你的挚爱、亲属或朋友打电话，声音听起来就像你，似乎也掌握了一些关于你的个人信息，告诉他们你身处困境，急需一笔钱。”
+“攻击者掌握的关于你的数据越多，他们发起的此类攻击就越有说服力，”他说。
+新闻记者格雷格·麦肯齐（Greg McKenzie）补充报道。</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">compromise — v. 妥协；损害，危及</span>
+<span class="vocab-item">investigate — v</span></div></div>
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-12 19:49</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>

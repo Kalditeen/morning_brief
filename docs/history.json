@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-08",
-      "cat": "guardian-tech",
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "bbc-env",
-      "title": "Why are data centres such a big deal in Scotland?"
-    },
-    {
       "date": "2026-12-09",
       "cat": "guardian-env",
       "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast"
@@ -39,6 +29,16 @@
       "date": "2026-12-11",
       "cat": "bbc-world",
       "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef"
+    },
+    {
+      "date": "2026-12-12",
+      "cat": "guardian",
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister"
+    },
+    {
+      "date": "2026-12-12",
+      "cat": "bbc-tech",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers"
     }
   ]
 }
