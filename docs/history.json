@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-09",
-      "cat": "guardian-env",
-      "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast"
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "bbc-science",
-      "title": "Scotland's climate risk outpacing preparedness, advisors warn"
-    },
-    {
       "date": "2026-12-10",
       "cat": "guardian-science",
       "title": "New dwarf planet identified beyond Neptune – with a little help from AI"
@@ -39,6 +29,16 @@
       "date": "2026-12-12",
       "cat": "bbc-tech",
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers"
+    },
+    {
+      "date": "2026-12-13",
+      "cat": "guardian-tech",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers"
+    },
+    {
+      "date": "2026-12-13",
+      "cat": "bbc-env",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London"
     }
   ]
 }
