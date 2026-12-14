@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月14日 周一 · BBC News (科技)">
+<meta property="og:description" content="Anthropic boss says &#x27;we don&#x27;t know how&#x27; AI models work">
+<meta property="og:type" content="article">
+<title>BBC News (科技) | 2026年12月14日 周一</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月14日 周一 · BBC News (科技)</p>
+<a class="back-link" href="2026-12-14.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">BBC News (科技)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">Anthropic <button class="vocab-word" type="button" data-word="boss" data-pos="" data-def="n. 老板, 上司, 岩瘤, 浮雕, 母牛
+vt. 指挥, 控制, 浮雕">boss</button> says &#x27;we don&#x27;t <button class="vocab-word" type="button" data-word="know" data-pos="" data-def="v. 知道, 了解, 认识, 确信">know</button> <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button>&#x27; AI models <button class="vocab-word" type="button" data-word="work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">work</button></h2>
+<img class="article-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">Amodei met Australian PM Anthony Albanese (<button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> pictured) on the sidelines of the G20 <button class="vocab-word" type="button" data-word="summit" data-pos="" data-def="n. 顶点, 最高阶层, 最高级会议
+a. 政府首脑的, 最高级的">summit</button> on <button class="vocab-word" type="button" data-word="Sunday" data-pos="" data-def="n. 星期日
+a. 星期日的, 业余的
+vi. 度星期日">Sunday</button>
+Anthropic <button class="vocab-word" type="button" data-word="boss" data-pos="" data-def="n. 老板, 上司, 岩瘤, 浮雕, 母牛
+vt. 指挥, 控制, 浮雕">boss</button> Dario Amodei has said the <button class="vocab-word" type="button" data-word="artificial" data-pos="" data-def="a. 人造的, 假的, 非原地产的
+ 人工的, 人造的, 伟牟">artificial</button> intelligence <button class="vocab-word" type="button" data-word="giant" data-pos="" data-def="n. 巨人, 大力士, 巨大怪物
+a. 庞大的, 巨大的">giant</button> and <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> firms do <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="know" data-pos="" data-def="v. 知道, 了解, 认识, 确信">know</button> <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> happens <button class="vocab-word" type="button" data-word="inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">inside</button> AI models.
+&quot;A <button class="vocab-word" type="button" data-word="lot" data-pos="" data-def="n. 运气, 签, 抽签, 份额, 许多, 一堆
+vt. 划分
+vi. 抽签, 抓阄">lot</button> of <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> is thrown into these AI models, and they <button class="vocab-word" type="button" data-word="sort" data-pos="" data-def="n. 种类, 方式, 品质, 态度, 举止
+vt. 分类, 排序, 挑选
+vi. 交往, 协调
+ 排序; DOS外部命令:从标准输入设备接收数据, 整个数据输入完后
+对它以行为单位进行排序, 然后在标准输出设备上输出">sort</button> of <button class="vocab-word" type="button" data-word="learn" data-pos="" data-def="vt. 学习；认识到；得知">learn</button> in this self-organising <button class="vocab-word" type="button" data-word="way" data-pos="" data-def="n. 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面
+adv. 远远地, 非常">way</button>, we don&#x27;t <button class="vocab-word" type="button" data-word="know" data-pos="" data-def="v. 知道, 了解, 认识, 确信">know</button> <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> they <button class="vocab-word" type="button" data-word="work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">work</button>, <button class="vocab-word" type="button" data-word="right" data-pos="" data-def="n. 权利, 右边, 正义, 右派, 公正
+a. 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的
+adv. 正确地, 以有利结果, 一直, 直接, 向右
+vt. 扶直, 整理, 纠正, 伸冤, 使昭雪
+vi. 恢复平衡
+ 右, 权利">right</button>?&quot; he told the BBC&#x27;s US <button class="vocab-word" type="button" data-word="news" data-pos="" data-def="n. 新闻, 消息, 报导
+ 新闻, 消息, 新闻报导">news</button> <button class="vocab-word" type="button" data-word="partner" data-pos="" data-def="n. 合伙人, 股东, 伙伴, 伴侣
+vt. 与...合伙, 组成一对
+vi. 做伙伴, 当助手">partner</button> CBS.
+&quot;It&#x27;s a <button class="vocab-word" type="button" data-word="little" data-pos="" data-def="n. 一点点, 少许, 一会儿, 短时间
+a. 小的, 很少的, 幼小的, 琐碎的, 短暂的, 矮小的
+adv. 很少, 稍微, 完全不">little</button> <button class="vocab-word" type="button" data-word="bit" data-pos="" data-def="n. 少量, 马嚼子, 辅币
+vt. 给马上嚼子, 控制
+bite的过去式和过去分词
+ 比特, 二进制数位, 机内测试">bit</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> growing a <button class="vocab-word" type="button" data-word="plant" data-pos="" data-def="n. 植物, 作物, 工厂, 树枝, 生长, 设施, 成套设备
+vt. 种植, 栽培, 播种, 培养, 安置, 殖民于, 使位于
+vi. 种植">plant</button> than it is <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> designing a <button class="vocab-word" type="button" data-word="bridge" data-pos="" data-def="n. 桥, 舰桥, 桥梁, 桥牌
+vt. 架桥于, 跨越
+ 桥, 网桥, 桥接器">bridge</button>,&quot; Amodei said in an <button class="vocab-word" type="button" data-word="interview" data-pos="" data-def="n. 面谈, 访问, 接见, 面试
+vt. 接见, 对...进行面谈(试)">interview</button> <button class="vocab-word" type="button" data-word="broadcast" data-pos="" data-def="n. 广播, 传播
+a. 广播的
+v. 广播
+adv. 经广播, 四散地
+ 广播命令, 广播">broadcast</button> on the 60 Minutes <button class="vocab-word" type="button" data-word="programme" data-pos="" data-def="n. 节目, 节目单, 程序, 纲要, 大纲, 计划
+vt. 规划, 拟...计划
+vi. 安排节目, 编程序">programme</button> on <button class="vocab-word" type="button" data-word="Sunday" data-pos="" data-def="n. 星期日
+a. 星期日的, 业余的
+vi. 度星期日">Sunday</button>.
+His comments <button class="vocab-word" type="button" data-word="come" data-pos="" data-def="vi. 过来, 来, 到达, 出现, 开始
+interj. 喂">come</button> as concerns <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the development of AI <button class="vocab-word" type="button" data-word="escalate" data-pos="" data-def="vi. 逐步扩大, 逐步升高, 逐步增强
+vt. 使逐步上升">escalate</button>, with fears that it could <button class="vocab-word" type="button" data-word="break" data-pos="" data-def="n. 休息, 中断, 破裂处, 绝交, 破晓, 突变
+vt. 打破, 弄破, 弄坏, 破坏, 违反, 打断, 削弱, 放弃
+vi. 破碎, 决裂, 破晓, 突变, 变弱, 暂停
+n. 分隔符
+ 分隔符; 中断; DOS内部命令:设定扫描中断按键的时机">break</button> the encryption that protects <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button>, <button class="vocab-word" type="button" data-word="fuel" data-pos="" data-def="n. 燃料, 木炭
+vt. 加燃料, 供燃料
+vi. 得到燃料">fuel</button> a <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="wave" data-pos="" data-def="n. 波, 波浪, 波动, 起伏, 高潮, 潮涌, 挥手致意, (气压)突变
+vi. 波动, 飘动, 挥手示意, 起伏
+vt. 使波动, 使飘扬, 挥舞, 使成波浪形">wave</button> of damaging cyber-attacks or <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> <button class="vocab-word" type="button" data-word="end" data-pos="" data-def="n. 结束, 终点, 目标, 末端, 梢, 死亡, 残余
+v. 结束, 终结, 终止
+ 端; 结束">end</button> humanity itself.
+Amodei, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> <button class="vocab-word" type="button" data-word="often" data-pos="" data-def="adv. 时常, 常常">often</button> speaks <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the <button class="vocab-word" type="button" data-word="potential" data-pos="" data-def="n. 潜在性, 可能性, 潜力, 潜能, 势, 位
+a. 有潜力的, 可能的, 潜在的">potential</button> dangers of AI, <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> said he felt the <button class="vocab-word" type="button" data-word="risk" data-pos="" data-def="n. 冒险, 危险, 保险额
+vt. 冒...的危险, 冒险干">risk</button> of AI wiping <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> humanity is &quot;<button class="vocab-word" type="button" data-word="much" data-pos="" data-def="n. 大量, 许多, 重要的事
+a. 很多的, 重要的
+adv. 多, 甚, 几乎">much</button> lower&quot; than 10%, in reference to a <button class="vocab-word" type="button" data-word="figure" data-pos="" data-def="n. 数字, 价格, 图形, 形状
+vt. 描绘, 表示, 演算, 认为
+vi. 计算, 出现, 估计">figure</button> cited by an Anthropic researcher earlier this <button class="vocab-word" type="button" data-word="year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">year</button>.
+&quot;My <button class="vocab-word" type="button" data-word="view" data-pos="" data-def="n. 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象
+vt. 看, 考虑, 视察, 查看, 估量
+ 视图">view</button> is the <button class="vocab-word" type="button" data-word="chance" data-pos="" data-def="n. 机会, 意外, 可能性
+vi. 偶然发生
+vt. 冒险">chance</button> is <button class="vocab-word" type="button" data-word="much" data-pos="" data-def="n. 大量, 许多, 重要的事
+a. 很多的, 重要的
+adv. 多, 甚, 几乎">much</button> lower than that. And, <button class="vocab-word" type="button" data-word="two" data-pos="" data-def="num. 二, 二个">two</button>, I don&#x27;t <button class="vocab-word" type="button" data-word="think" data-pos="" data-def="vt. 想, 考虑, 想起, 想像, 打算, 认为
+vi. 思考, 料想
+n. 想法
+a. 思想的">think</button> probabilities are the <button class="vocab-word" type="button" data-word="right" data-pos="" data-def="n. 权利, 右边, 正义, 右派, 公正
+a. 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的
+adv. 正确地, 以有利结果, 一直, 直接, 向右
+vt. 扶直, 整理, 纠正, 伸冤, 使昭雪
+vi. 恢复平衡
+ 右, 权利">right</button> <button class="vocab-word" type="button" data-word="way" data-pos="" data-def="n. 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面
+adv. 远远地, 非常">way</button> to <button class="vocab-word" type="button" data-word="think" data-pos="" data-def="vt. 想, 考虑, 想起, 想像, 打算, 认为
+vi. 思考, 料想
+n. 想法
+a. 思想的">think</button> <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> this,&quot; Amodei said.
+Evan Hubinger, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> is a <button class="vocab-word" type="button" data-word="top" data-pos="" data-def="n. 顶部, 顶端, 极点, 上面, 上部, 顶篷, 最高地位, 首位, 陀螺
+a. 最高的, 顶上的, 头等的
+vt. 盖, 加以顶, 高达, 超越
+vi. 结束, 达到顶点, 高出
+ TOP协议">top</button> researcher at Anthropic, warned in <button class="vocab-word" type="button" data-word="September" data-pos="" data-def="n. 九月">September</button> that AI was advancing so quickly he believed <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> was a greater than 10% <button class="vocab-word" type="button" data-word="chance" data-pos="" data-def="n. 机会, 意外, 可能性
+vi. 偶然发生
+vt. 冒险">chance</button> it could &quot;<button class="vocab-word" type="button" data-word="kill" data-pos="" data-def="n. 杀, 杀戮, 小河
+vt. 杀, 破坏, 消灭, 使终止, 抵消, 否决
+vi. 杀死
+ 删除">kill</button> <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> humans&quot; within the <button class="vocab-word" type="button" data-word="next" data-pos="" data-def="n. 下一个
+a. 下一个的, 其次的, 贴近的
+adv. 然后, 下次, 次于
+ 近邻干扰">next</button> <button class="vocab-word" type="button" data-word="decade" data-pos="" data-def="n. 十年, 十">decade</button>.
+<button class="vocab-word" type="button" data-word="When" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">When</button> asked if the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> considers <button class="vocab-word" type="button" data-word="any" data-pos="" data-def="a. 任何的
+pron. 任何">any</button> of its AI models to be <button class="vocab-word" type="button" data-word="too" data-pos="" data-def="adv. 也, 非常, 太">too</button> dangerous or unpredictable to <button class="vocab-word" type="button" data-word="release" data-pos="" data-def="n. 释放, 发泄, 豁免, 发行, 释放证书
+vt. 释放, 解除, 放松, 豁免, 免除, 发布, 放弃, 让与
+n. 发布
+ 版本, 发布">release</button>, Amodei said &quot;<button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button>&quot;.
+Amodei was <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of the leading tech executives, <button class="vocab-word" type="button" data-word="alongside" data-pos="" data-def="adv. 在旁边, 靠拢着
+prep. 在...旁边, 与...在一起">alongside</button> OpenAI&#x27;s Sam Altman and Alphabet&#x27;s Sundar Pichai, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> met Australian <button class="vocab-word" type="button" data-word="Prime" data-pos="" data-def="n. 最佳部分, 初期, 全盛期
+a. 主要的, 最初的, 根本的
+v. 加油启动, 灌注, 填装">Prime</button> <button class="vocab-word" type="button" data-word="Minister" data-pos="" data-def="n. 部长, 牧师, 公使
+vi. 服侍, 救助, 主持宗教仪式">Minister</button> Anthony Albanese on the sidelines of the G20 <button class="vocab-word" type="button" data-word="summit" data-pos="" data-def="n. 顶点, 最高阶层, 最高级会议
+a. 政府首脑的, 最高级的">summit</button> in Florida on <button class="vocab-word" type="button" data-word="Sunday" data-pos="" data-def="n. 星期日
+a. 星期日的, 业余的
+vi. 度星期日">Sunday</button>.
+It came <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> a <button class="vocab-word" type="button" data-word="wave" data-pos="" data-def="n. 波, 波浪, 波动, 起伏, 高潮, 潮涌, 挥手致意, (气压)突变
+vi. 波动, 飘动, 挥手示意, 起伏
+vt. 使波动, 使飘扬, 挥舞, 使成波浪形">wave</button> of cyber-attacks targeted <button class="vocab-word" type="button" data-word="major" data-pos="" data-def="n. 主修课, 成年人, 陆军少校
+a. 主要的, 较多的, 大部分的, 成年的, 严重的
+vi. 主修
+ 主要, 主要刻度">major</button> Australian companies .
+&quot;Humans must <button class="vocab-word" type="button" data-word="remain" data-pos="" data-def="vi. 保持, 逗留, 剩余
+ 停留, 居住, 继续">remain</button> in <button class="vocab-word" type="button" data-word="control" data-pos="" data-def="n. 控制, 管理, 克制, 控制器, 操纵装置
+vt. 控制, 操纵, 抑制
+ 控制; 控制器">control</button> of this <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button>. The <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> faces <button class="vocab-word" type="button" data-word="great" data-pos="" data-def="a. 大的, 非常的, 主要的, 重大的, 崇高的, 伟大的
+adv. 顺利地, 得意地
+n. 全部, 大人物, 大师">great</button> uncertainty and challenges <button class="vocab-word" type="button" data-word="right" data-pos="" data-def="n. 权利, 右边, 正义, 右派, 公正
+a. 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的
+adv. 正确地, 以有利结果, 一直, 直接, 向右
+vt. 扶直, 整理, 纠正, 伸冤, 使昭雪
+vi. 恢复平衡
+ 右, 权利">right</button> <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button>. This is <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of them,&quot; Albanese told reporters.
+Amodei was <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="week" data-pos="" data-def="n. 星期, 周">week</button> named <button class="vocab-word" type="button" data-word="Time" data-pos="" data-def="n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间
+vt. 测定...的时间, 记录...的时间, 计时, 定时
+a. 时间的, 记时的, 定时的, 定期的, 分期的
+ DOS内部命令:用于显示或设定系统的时间">Time</button> magazine&#x27;s 2026 <button class="vocab-word" type="button" data-word="Person" data-pos="" data-def="n. 人, 人身, 人称
+ 人, 法人, 人身">Person</button> Of the <button class="vocab-word" type="button" data-word="Year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">Year</button>.
+&quot;<button class="vocab-word" type="button" data-word="More" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">More</button> than <button class="vocab-word" type="button" data-word="anyone" data-pos="" data-def="pron. 任何人">anyone</button> <button class="vocab-word" type="button" data-word="else" data-pos="" data-def="a. 别的, 其他的
+adv. 另外, 否则, 不然">else</button>, Amodei is the <button class="vocab-word" type="button" data-word="author" data-pos="" data-def="n. 作家, 作家的著作, 创始人
+ 作者, 著作人, 本人">author</button> of this dizzying <button class="vocab-word" type="button" data-word="moment" data-pos="" data-def="n. 片刻, 瞬间, 重要, 阶段, 力矩
+ 片刻, 瞬间, 时机, 因素, 矩">moment</button>&quot;, in the rapidly expanding capabilities of AI, the publication said.
+<button class="vocab-word" type="button" data-word="Also" data-pos="" data-def="adv. 也, 并且, 同样地">Also</button> <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="week" data-pos="" data-def="n. 星期, 周">week</button>, Anthropic raised its assessment of catastrophic risks from automated AI <button class="vocab-word" type="button" data-word="research" data-pos="" data-def="n. 研究, 调查, 考察
+vi. 研究, 调查">research</button> from &quot;<button class="vocab-word" type="button" data-word="low" data-pos="" data-def="n. 低点, 低价, 低, 牛叫声
+a. 低的, 消沉的, 低等的, 浅的, 卑贱的
+adv. 低下地, 谦卑地, 低
+vi. 牛叫">low</button>&quot; to &quot;<button class="vocab-word" type="button" data-word="uncertain" data-pos="" data-def="a. 不确定的, 无常的, 不确信的, 不可预测的
+ 不确定的, 未定的, 不确信的">uncertain</button>&quot;.
+The <button class="vocab-word" type="button" data-word="firm" data-pos="" data-def="n. 公司, 商号
+a. 坚定的, 坚强的, 牢固的, 结实的, 坚硬的, 坚挺的, 严格的, 确定的
+vt. 使牢固, 使坚定
+vi. 变稳固, 变坚实
+adv. 稳固地">firm</button> added that the <button class="vocab-word" type="button" data-word="risk" data-pos="" data-def="n. 冒险, 危险, 保险额
+vt. 冒...的危险, 冒险干">risk</button> of catastrophic <button class="vocab-word" type="button" data-word="harm" data-pos="" data-def="n. 伤害, 害处
+vt. 伤害, 损害">harm</button> from AI systems acting against <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> intentions has increased <button class="vocab-word" type="button" data-word="since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">since</button> a <button class="vocab-word" type="button" data-word="previous" data-pos="" data-def="a. 早先的, 前面的, 过急的
+ 以前的, 生前的, 前述的">previous</button> assessment in <button class="vocab-word" type="button" data-word="August" data-pos="" data-def="n. 八月
+a. 威严的, 令人敬畏的">August</button>, <button class="vocab-word" type="button" data-word="although" data-pos="" data-def="conj. 虽然, 尽管">although</button> it <button class="vocab-word" type="button" data-word="still" data-pos="" data-def="n. 蒸馏室, 寂静, 剧照
+v. 蒸馏, (使)平静, (使)静止
+a. 静止的, 不动的, 静寂的, 不起泡的, 静物摄影的
+adv. 仍然, 更, 静止地
+conj. 然而, 但是">still</button> classifies that <button class="vocab-word" type="button" data-word="risk" data-pos="" data-def="n. 冒险, 危险, 保险额
+vt. 冒...的危险, 冒险干">risk</button> as &quot;<button class="vocab-word" type="button" data-word="low" data-pos="" data-def="n. 低点, 低价, 低, 牛叫声
+a. 低的, 消沉的, 低等的, 浅的, 卑贱的
+adv. 低下地, 谦卑地, 低
+vi. 牛叫">low</button>.&quot;
+In <button class="vocab-word" type="button" data-word="November" data-pos="" data-def="n. 十一月">November</button>, Anthropic became <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of the <button class="vocab-word" type="button" data-word="most" data-pos="" data-def="n. 最多, 最大
+a. 大多数的, 几乎全部的, 最多的
+adv. 最, 最多, 极其">most</button> valuable <button class="vocab-word" type="button" data-word="public" data-pos="" data-def="n. 公众, 民众
+a. 公众的, 公共的, 公立的, 公用的">public</button> companies in the <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> its shares began trading on the <button class="vocab-word" type="button" data-word="stock" data-pos="" data-def="n. 树干, 祖先, 血统, 原料, 备料, 库存, 牲畜, 股票, 股份, 保留剧目
+a. 存货的, 常备的, 平凡的, 普通的, 股票的, 保留剧目的, 繁殖用的
+vt. 装把手于, 进货, 备有, 放牧
+vi. 出新芽, 备货, 囤积">stock</button> <button class="vocab-word" type="button" data-word="market" data-pos="" data-def="n. 市场, 交易, 集市, 推销地区, 行情, 市面, 销路
+vt. 在市场上交易, 使上市, 销售
+vi. 在市场上买卖">market</button>.
+<button class="vocab-word" type="button" data-word="Despite" data-pos="" data-def="n. 轻视, 憎恨
+prep. 虽然, 尽管">Despite</button> swinging sharply <button class="vocab-word" type="button" data-word="since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">since</button> then, the company&#x27;s <button class="vocab-word" type="button" data-word="share" data-pos="" data-def="n. 部分, 参与, 一份, 参股, 份额
+vt. 均分, 分担, 分享, 分配, 共有
+vi. 分享
+ 共享; DOS外部命令:在网络或多工系统中提供文件共享
+文件锁定及检测磁盘更动和对超过32MB硬盘分区的支持">share</button> <button class="vocab-word" type="button" data-word="price" data-pos="" data-def="n. 价格, 代价, 价值
+vt. 定...的价格">price</button> is currently <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> than 40% higher than at their <button class="vocab-word" type="button" data-word="initial" data-pos="" data-def="n. 字首, 首字母
+a. 开始的, 最初的, 字首的
+vt. 用姓名的首字母签名">initial</button> <button class="vocab-word" type="button" data-word="public" data-pos="" data-def="n. 公众, 民众
+a. 公众的, 公共的, 公立的, 公用的">public</button> offering (IPO), giving the <button class="vocab-word" type="button" data-word="firm" data-pos="" data-def="n. 公司, 商号
+a. 坚定的, 坚强的, 牢固的, 结实的, 坚硬的, 坚挺的, 严格的, 确定的
+vt. 使牢固, 使坚定
+vi. 变稳固, 变坚实
+adv. 稳固地">firm</button> a <button class="vocab-word" type="button" data-word="stock" data-pos="" data-def="n. 树干, 祖先, 血统, 原料, 备料, 库存, 牲畜, 股票, 股份, 保留剧目
+a. 存货的, 常备的, 平凡的, 普通的, 股票的, 保留剧目的, 繁殖用的
+vt. 装把手于, 进货, 备有, 放牧
+vi. 出新芽, 备货, 囤积">stock</button> <button class="vocab-word" type="button" data-word="market" data-pos="" data-def="n. 市场, 交易, 集市, 推销地区, 行情, 市面, 销路
+vt. 在市场上交易, 使上市, 销售
+vi. 在市场上买卖">market</button> <button class="vocab-word" type="button" data-word="value" data-pos="" data-def="n. 价值, 价格, 购买力, 评价, 估价, 计算结果
+vt. 评价, 估价, 重视
+ 计算结果">value</button> of <button class="vocab-word" type="button" data-word="almost" data-pos="" data-def="adv. 几乎, 差不多">almost</button> $1.6tn (£1.24tn).
+<button class="vocab-word" type="button" data-word="Get" data-pos="" data-def="vt. 得到, 获得, 变成, 使得, 收获, 接通, 抓住, 染上
+vi. 到达, 成为, 变得
+n. (网球等)救球, 生殖, 幼兽
+ 取得指令, 获取文件">Get</button> our flagship newsletter with <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> the headlines you <button class="vocab-word" type="button" data-word="need" data-pos="" data-def="n. 需要, 必须, 缺乏
+vt. 需要, 必需
+vi. 贫困, 有必要
+aux. 需要">need</button> to <button class="vocab-word" type="button" data-word="start" data-pos="" data-def="n. 惊起, 出发, 开端, 起点, 吃惊, 有利条件
+vi. 开始, 出发, 启动, 跳起, 吃惊, 出现, 松动, 脱落, 起价, 参赛
+vt. 使惊起, 开动, 发动, 启动, 开始, 创办, 提议, 使松动, 使脱落, 起用
+ 起始">start</button> the <button class="vocab-word" type="button" data-word="day" data-pos="" data-def="n. 天, 日子, 白天, 工作日
+ 日(一昼夜), 昼, 白天">day</button>. <button class="vocab-word" type="button" data-word="Sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">Sign</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> <button class="vocab-word" type="button" data-word="here" data-pos="" data-def="adv. 在这里, 此时, 这里
+n. 这里">here</button> .
+Anthropic becomes <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of world&#x27;s <button class="vocab-word" type="button" data-word="most" data-pos="" data-def="n. 最多, 最大
+a. 大多数的, 几乎全部的, 最多的
+adv. 最, 最多, 极其">most</button> valuable <button class="vocab-word" type="button" data-word="public" data-pos="" data-def="n. 公众, 民众
+a. 公众的, 公共的, 公立的, 公用的">public</button> companies in <button class="vocab-word" type="button" data-word="stock" data-pos="" data-def="n. 树干, 祖先, 血统, 原料, 备料, 库存, 牲畜, 股票, 股份, 保留剧目
+a. 存货的, 常备的, 平凡的, 普通的, 股票的, 保留剧目的, 繁殖用的
+vt. 装把手于, 进货, 备有, 放牧
+vi. 出新芽, 备货, 囤积">stock</button> <button class="vocab-word" type="button" data-word="market" data-pos="" data-def="n. 市场, 交易, 集市, 推销地区, 行情, 市面, 销路
+vt. 在市场上交易, 使上市, 销售
+vi. 在市场上买卖">market</button> <button class="vocab-word" type="button" data-word="debut" data-pos="" data-def="n. 初次登台, 开张
+v. 初次登台">debut</button>
+Anthropic researcher believes <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> than 10% <button class="vocab-word" type="button" data-word="chance" data-pos="" data-def="n. 机会, 意外, 可能性
+vi. 偶然发生
+vt. 冒险">chance</button> AI &#x27;could <button class="vocab-word" type="button" data-word="kill" data-pos="" data-def="n. 杀, 杀戮, 小河
+vt. 杀, 破坏, 消灭, 使终止, 抵消, 否决
+vi. 杀死
+ 删除">kill</button> <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> humans&#x27;
+<button class="vocab-word" type="button" data-word="Why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">Why</button> <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> experts increasingly <button class="vocab-word" type="button" data-word="fear" data-pos="" data-def="n. 恐怖, 害怕, 担心
+v. 害怕, 恐惧, 为...担心, 敬畏">fear</button> AI will <button class="vocab-word" type="button" data-word="take" data-pos="" data-def="vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费
+vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产
+n. 拿, 取, 收成, 奏效">take</button> over</div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+<h3 class="article-title-zh">Anthropic掌门人称“我们</h3>
+<div class="article-content-zh">周日，阿莫代在二十国集团（G20）峰会间隙会见了澳大利亚总理安东尼·阿尔巴尼斯（未在图中）。
+人工智能巨头Anthropic的掌门人达里奥·阿莫代表示，这家人工智能巨头和其他科技公司并不清楚AI模型内部究竟发生了什么。
+他在接受BBC的美国新闻合作伙伴哥伦比亚广播公司（CBS）采访时表示：“大量数据被投入这些AI模型中，它们在某种程度上以这种自组织的方式进行学习，我们并不知道它们是如何运作的，对吧？”
+“这有点更像是培育植物，而不是设计桥梁，”阿莫代在周日播出的《60分钟》（60 Minutes）节目采访中说道。
+在他发表上述言论之际，人们对人工智能发展的担忧正日益加剧，外界担心它可能会攻破保护网络数据的加密体系、引发新一轮具有破坏性的网络攻击，甚至终结人类自身。
+经常就人工智能潜在危险发声的阿莫代还表示，他认为AI毁灭人类的风险“远低于”10%，这是针对Anthropic一名研究人员今年早些时候引用的一个数据所作的回应。
+阿莫代表示：“我的看法是，这种概率要低得多。其次，我认为用概率来思考这个问题并不是正确的方式。”
+Anthropic的顶尖研究员埃文·休宾格（Evan Hubinger）曾在9月警告称，人工智能的发展速度如此之快，他认为未来十年内它有超过10%的可能会“杀死所有人类”。
+当被问及该公司是否认为其任何AI模型过于危险或不可预测以至于不能发布时，阿莫代表示“没有”。
+阿莫代是周日在佛罗里达州二十国集团（G20）峰会期间会见澳大利亚总理安东尼·阿尔巴尼斯的多位知名科技高管之一，与他一同出席的还有OpenAI的萨姆·奥尔特曼和Alphabet的桑达尔·皮查伊。
+此前，澳大利亚多家大型企业遭遇了一连串网络攻击。
+“人类必须保持对这项新技术的掌控。当今世界正面临巨大的不确定性和挑战。这就是其中之一，”阿尔巴尼斯对记者表示。
+阿莫代上周被《时代》杂志评选为2026年度风云人物。
+该刊物称，在人工智能能力迅猛扩展的进程中，“比任何人都更能缔造这一令人眩目时刻的，正是阿莫代”。
+同样在上周，Anthropic将其对自动化人工智能研究带来的灾难性风险评估从“低”上调为“不确定”。
+该机构补充称，自8月份的上一次评估以来，人工智能系统违背人类意图行事并造成灾难性危害的风险有所上升，不过其仍将该风险归类为“低”。
+11月，在股票开始上市交易后，Anthropic成为了全球市值最高的上市公司之一。
+尽管自那以后股价大幅震荡，但该公司目前的股价仍比首次公开募股（IPO）时高出40%以上，使其股票市值接近1.6万亿美元（1.24万亿英镑）。
+获取我们的旗舰简报，掌握开启新一天所需的所有头条新闻。在此注册。
+Anthropic 在股市首秀中成为全球最具价值的上市公司之一
+Anthropic 研究人员认为人工智能“可能会毁灭所有人类”的几率超过 10%
+为什么一些专家越来越担心人工智能会接管一切</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">escalate — v. (使)加剧，(使)逐步升级</span>
+<span class="vocab-item">potential — adj</span></div></div>
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+<h3 class="article-title-zh">Anthropic掌门人称“我们</h3>
+<div class="article-content-zh">周日，阿莫代在二十国集团（G20）峰会间隙会见了澳大利亚总理安东尼·阿尔巴尼斯（未在图中）。
+人工智能巨头Anthropic的掌门人达里奥·阿莫代表示，这家人工智能巨头和其他科技公司并不清楚AI模型内部究竟发生了什么。
+他在接受BBC的美国新闻合作伙伴哥伦比亚广播公司（CBS）采访时表示：“大量数据被投入这些AI模型中，它们在某种程度上以这种自组织的方式进行学习，我们并不知道它们是如何运作的，对吧？”
+“这有点更像是培育植物，而不是设计桥梁，”阿莫代在周日播出的《60分钟》（60 Minutes）节目采访中说道。
+在他发表上述言论之际，人们对人工智能发展的担忧正日益加剧，外界担心它可能会攻破保护网络数据的加密体系、引发新一轮具有破坏性的网络攻击，甚至终结人类自身。
+经常就人工智能潜在危险发声的阿莫代还表示，他认为AI毁灭人类的风险“远低于”10%，这是针对Anthropic一名研究人员今年早些时候引用的一个数据所作的回应。
+阿莫代表示：“我的看法是，这种概率要低得多。其次，我认为用概率来思考这个问题并不是正确的方式。”
+Anthropic的顶尖研究员埃文·休宾格（Evan Hubinger）曾在9月警告称，人工智能的发展速度如此之快，他认为未来十年内它有超过10%的可能会“杀死所有人类”。
+当被问及该公司是否认为其任何AI模型过于危险或不可预测以至于不能发布时，阿莫代表示“没有”。
+阿莫代是周日在佛罗里达州二十国集团（G20）峰会期间会见澳大利亚总理安东尼·阿尔巴尼斯的多位知名科技高管之一，与他一同出席的还有OpenAI的萨姆·奥尔特曼和Alphabet的桑达尔·皮查伊。
+此前，澳大利亚多家大型企业遭遇了一连串网络攻击。
+“人类必须保持对这项新技术的掌控。当今世界正面临巨大的不确定性和挑战。这就是其中之一，”阿尔巴尼斯对记者表示。
+阿莫代上周被《时代》杂志评选为2026年度风云人物。
+该刊物称，在人工智能能力迅猛扩展的进程中，“比任何人都更能缔造这一令人眩目时刻的，正是阿莫代”。
+同样在上周，Anthropic将其对自动化人工智能研究带来的灾难性风险评估从“低”上调为“不确定”。
+该机构补充称，自8月份的上一次评估以来，人工智能系统违背人类意图行事并造成灾难性危害的风险有所上升，不过其仍将该风险归类为“低”。
+11月，在股票开始上市交易后，Anthropic成为了全球市值最高的上市公司之一。
+尽管自那以后股价大幅震荡，但该公司目前的股价仍比首次公开募股（IPO）时高出40%以上，使其股票市值接近1.6万亿美元（1.24万亿英镑）。
+获取我们的旗舰简报，掌握开启新一天所需的所有头条新闻。在此注册。
+Anthropic 在股市首秀中成为全球最具价值的上市公司之一
+Anthropic 研究人员认为人工智能“可能会毁灭所有人类”的几率超过 10%
+为什么一些专家越来越担心人工智能会接管一切</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">escalate — v. (使)加剧，(使)逐步升级</span>
+<span class="vocab-item">potential — adj</span></div></div>
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-14 18:08</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>

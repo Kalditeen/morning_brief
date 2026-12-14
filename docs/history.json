@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-10",
-      "cat": "guardian-science",
-      "title": "New dwarf planet identified beyond Neptune – with a little help from AI"
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "bbc-business",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
-    },
-    {
       "date": "2026-12-11",
       "cat": "guardian-business",
       "title": "US stocks tumble amid fears over AI overspending and higher interest rates"
@@ -39,6 +29,16 @@
       "date": "2026-12-13",
       "cat": "bbc-env",
       "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London"
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "guardian",
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told"
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "bbc-tech",
+      "title": "Anthropic boss says 'we don't know how' AI models work"
     }
   ]
 }
