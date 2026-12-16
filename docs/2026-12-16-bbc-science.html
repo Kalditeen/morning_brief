@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月16日 周三 · BBC News (科学)">
+<meta property="og:description" content="&#x27;Deepfake&#x27; among 100 new AI terms developed for BSL users">
+<meta property="og:type" content="article">
+<title>BBC News (科学) | 2026年12月16日 周三</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月16日 周三 · BBC News (科学)</p>
+<a class="back-link" href="2026-12-16.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">BBC News (科学)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">&#x27;Deepfake&#x27; among 100 <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> AI terms developed for BSL users</h2>
+<img class="article-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">This <button class="vocab-word" type="button" data-word="video" data-pos="" data-def="n. 影像, 电视
+a. 图像的, 电视的">video</button> can <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> be played
+A <button class="vocab-word" type="button" data-word="video" data-pos="" data-def="n. 影像, 电视
+a. 图像的, 电视的">video</button> <button class="vocab-word" type="button" data-word="glossary" data-pos="" data-def="n. 专业词典, 术语集, 词表
+ 图文集">glossary</button> has been created demonstrating <button class="vocab-word" type="button" data-word="each" data-pos="" data-def="a. 每个, 每一
+adv. 每个
+pron. 每个, 个人, 各自">each</button> of the <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> signs
+&quot;AI slop&quot;, &quot;deepfakes&quot; and &quot;<button class="vocab-word" type="button" data-word="machine" data-pos="" data-def="n. 机器, 机械装置, 机构, 自动售货机, 机械般工作的人
+vt. 以机器制造">machine</button> learning&quot; are among 100 <button class="vocab-word" type="button" data-word="artificial" data-pos="" data-def="a. 人造的, 假的, 非原地产的
+ 人工的, 人造的, 伟牟">artificial</button> intelligence (AI) terms to be <button class="vocab-word" type="button" data-word="given" data-pos="" data-def="a. 赠予的, 沉溺的, 约定的
+give的过去分词">given</button> <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> dedicated signs in British <button class="vocab-word" type="button" data-word="Sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">Sign</button> <button class="vocab-word" type="button" data-word="Language" data-pos="" data-def="n. 语言, 文字, 措辞
+ 语言">Language</button> (BSL).
+<button class="vocab-word" type="button" data-word="Until" data-pos="" data-def="prep. 直到, 在...以前
+conj. 直到...时, 在...以前">Until</button> <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> <button class="vocab-word" type="button" data-word="Deaf" data-pos="" data-def="a. 聋的
+ 聋的">Deaf</button> students and computer scientists have had to fingerspell <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> <button class="vocab-word" type="button" data-word="each" data-pos="" data-def="a. 每个, 每一
+adv. 每个
+pron. 每个, 个人, 各自">each</button> <button class="vocab-word" type="button" data-word="word" data-pos="" data-def="n. 话, 消息, 词, 诺言, 命令
+vt. 用言辞表达
+ 字">word</button>, of a <button class="vocab-word" type="button" data-word="sometimes" data-pos="" data-def="adv. 有时, 时常, 往往">sometimes</button> <button class="vocab-word" type="button" data-word="complex" data-pos="" data-def="n. 综合体, 情结, 络合物
+a. 复杂的, 组合的">complex</button> <button class="vocab-word" type="button" data-word="technical" data-pos="" data-def="a. 技术上的, 专门的, 工业的, 严格根据法律的
+ 技巧">technical</button> <button class="vocab-word" type="button" data-word="language" data-pos="" data-def="n. 语言, 文字, 措辞
+ 语言">language</button>, <button class="vocab-word" type="button" data-word="letter" data-pos="" data-def="n. 信, 字母, 证书, 字面意义, 铅字, 学问, 出租人
+vt. 写字母于, 在...上刻字母, 用字母标明
+vi. 写印刷体字
+ 字母">letter</button> by <button class="vocab-word" type="button" data-word="letter" data-pos="" data-def="n. 信, 字母, 证书, 字面意义, 铅字, 学问, 出租人
+vt. 写字母于, 在...上刻字母, 用字母标明
+vi. 写印刷体字
+ 字母">letter</button>.
+A <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> of <button class="vocab-word" type="button" data-word="Deaf" data-pos="" data-def="a. 聋的
+ 聋的">Deaf</button> teachers, <button class="vocab-word" type="button" data-word="sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">sign</button> linguists and computer experts, supported by the <button class="vocab-word" type="button" data-word="Royal" data-pos="" data-def="n. 王室, 皇族
+a. 王室的, 皇家的, 盛大的, 庄严的">Royal</button> <button class="vocab-word" type="button" data-word="Society" data-pos="" data-def="n. 社会；社交界；交往；社团">Society</button> and the <button class="vocab-word" type="button" data-word="University" data-pos="" data-def="n. 大学">University</button> of Edinburgh, have developed the signs to <button class="vocab-word" type="button" data-word="give" data-pos="" data-def="n. 弹性, 适应性
+vt. 给, 授予, 供给, 产生, 发表, 付出, 献出, 让出
+vi. 捐赠, 支持不住, 让步">give</button> BSL users a greater <button class="vocab-word" type="button" data-word="voice" data-pos="" data-def="n. 声音, 嗓音, 嗓子, 愿望, 发言权, 表达, 喉舌, 语态
+vt. 表达, 吐露, 调音">voice</button> in debates <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> AI&#x27;s risks, regulation and <button class="vocab-word" type="button" data-word="future" data-pos="" data-def="n. 未来, 将来
+a. 将来的, 未来的">future</button> development.
+The <button class="vocab-word" type="button" data-word="team" data-pos="" data-def="n. 队, 组
+vt. 把马(牛)套在同一辆车上, 把...编成一组
+vi. 驾驶卡车, 协作">team</button> have said it is <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> <button class="vocab-word" type="button" data-word="crucial" data-pos="" data-def="a. 决定性的, 重要的, 严厉的
+ 十字形的; 决断的, 定局的">crucial</button> for AI developers <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> <button class="vocab-word" type="button" data-word="rely" data-pos="" data-def="vi. 信赖, 依赖, 信任">rely</button> on <button class="vocab-word" type="button" data-word="accurate" data-pos="" data-def="a. 正确的, 精确的
+ 准确的, 精确的">accurate</button> and agreed signs for translation tools.
+<button class="vocab-word" type="button" data-word="How" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">How</button> is <button class="vocab-word" type="button" data-word="sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">sign</button> <button class="vocab-word" type="button" data-word="language" data-pos="" data-def="n. 语言, 文字, 措辞
+ 语言">language</button> adapting to <button class="vocab-word" type="button" data-word="climate" data-pos="" data-def="n. 气候, 社会趋势, 气候区
+ 气候">climate</button> <button class="vocab-word" type="button" data-word="change" data-pos="" data-def="n. 变化, 找回的零钱, 找头, 更换
+vt. 改变, 更换, 兑换">change</button>?
+&quot;At a <button class="vocab-word" type="button" data-word="time" data-pos="" data-def="n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间
+vt. 测定...的时间, 记录...的时间, 计时, 定时
+a. 时间的, 记时的, 定时的, 定期的, 分期的
+ DOS内部命令:用于显示或设定系统的时间">time</button> <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button> <button class="vocab-word" type="button" data-word="find" data-pos="" data-def="vt. 发现, 感到, 找到, 认为, 得到
+vi. 裁决
+n. 发现
+ 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中
+寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上">find</button> AI <button class="vocab-word" type="button" data-word="hard" data-pos="" data-def="a. 坚硬的, 硬的, 难的, 艰苦的, 困难的, 坚固的, 猛烈的, 艰难的, 结实的, 确实的
+adv. 坚硬地, 努力地, 辛苦地, 接近地, 猛烈地, 牢固地">hard</button> to <button class="vocab-word" type="button" data-word="understand" data-pos="" data-def="vt. 理解, 了解, 领会, 听说, 懂
+vi. 懂得, 认为">understand</button>, a <button class="vocab-word" type="button" data-word="visual" data-pos="" data-def="a. 视觉的
+ 视觉的, 视力的, 视觉性记忆优势者">visual</button> <button class="vocab-word" type="button" data-word="sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">sign</button> for &#x27;AI <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button>&#x27; or &#x27;training <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button>&#x27; can <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> an <button class="vocab-word" type="button" data-word="abstract" data-pos="" data-def="a. 抽象的, 深奥的
+n. 摘要, 抽象概念
+vt. 摘要, 提炼, 使抽象化
+ 摘录; 摘要; 抽象">abstract</button> <button class="vocab-word" type="button" data-word="idea" data-pos="" data-def="n. 主意, 办法, 理想, 思想, 概念, 意见
+ 观念, 思想">idea</button> clearer to <button class="vocab-word" type="button" data-word="anyone" data-pos="" data-def="pron. 任何人">anyone</button> hearing,&quot; explained Dr Audrey Cameron, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> leads the BSL <button class="vocab-word" type="button" data-word="Glossary" data-pos="" data-def="n. 专业词典, 术语集, 词表
+ 图文集">Glossary</button> <button class="vocab-word" type="button" data-word="project" data-pos="" data-def="n. 计划, 设计, 事业
+vt. 计划, 设计, 投掷, 发射, 使凸出, 放映
+vi. 凸出">project</button> at Edinburgh <button class="vocab-word" type="button" data-word="University" data-pos="" data-def="n. 大学">University</button>.
+Cameron, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> is profoundly <button class="vocab-word" type="button" data-word="deaf" data-pos="" data-def="a. 聋的
+ 聋的">deaf</button>, said without these signs, <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button> <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> her are &quot;<button class="vocab-word" type="button" data-word="shut" data-pos="" data-def="n. 关闭
+vt. 关上, 闭起, 幽禁, 合拢, 轧住
+vi. 关上, 停止营业">shut</button> <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> of conversations <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> AI regulation, ethics and jobs.&quot;
+The <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="glossary" data-pos="" data-def="n. 专业词典, 术语集, 词表
+ 图文集">glossary</button> has terms related to these issues as <button class="vocab-word" type="button" data-word="well" data-pos="" data-def="n. 井, 泉水, 源泉, 好
+v. 涌出
+a. 健康的, 良好的, 适宜的, 恰当的
+adv. 很好地, 适当地, 好意地, 很, 完全
+interj. 好啦">well</button> as risks associated with AI, including:
+Prof Maria Fitzgerald, <button class="vocab-word" type="button" data-word="chair" data-pos="" data-def="n. 椅子, 显要的席位, 主席
+vt. 使入座, 使就任要职">chair</button> of the <button class="vocab-word" type="button" data-word="Royal" data-pos="" data-def="n. 王室, 皇族
+a. 王室的, 皇家的, 盛大的, 庄严的">Royal</button> <button class="vocab-word" type="button" data-word="Society" data-pos="" data-def="n. 社会；社交界；交往；社团">Society</button> Diversity and Inclusion <button class="vocab-word" type="button" data-word="Committee" data-pos="" data-def="n. 委员会
+ 委员会">Committee</button>, said having a <button class="vocab-word" type="button" data-word="solid" data-pos="" data-def="n. 固体
+a. 坚硬的, 稳固的, 固体的, 实心的, 纯质的, 立体的, 立方的
+ 原色">solid</button> <button class="vocab-word" type="button" data-word="grasp" data-pos="" data-def="n. 把握, 抓紧, 理解, 抓, 柄, 控制
+vt. 抓住, 紧握, 领会
+vi. 抓">grasp</button> of these words &quot;can <button class="vocab-word" type="button" data-word="equip" data-pos="" data-def="vt. 装备, 配备
+ 设备, 装置">equip</button> us <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> with the tools to recognise AI risks and confidently <button class="vocab-word" type="button" data-word="challenge" data-pos="" data-def="n. 挑战, 盘问
+vt. 向...挑战, 要求, 怀疑
+vi. 挑战, 对(证据等)表示异议">challenge</button> <button class="vocab-word" type="button" data-word="content" data-pos="" data-def="n. 内容, 满足, 意义, 要旨
+a. 满足的, 满意的
+vt. 使...满足, 使...安心
+ 内容">content</button> we <button class="vocab-word" type="button" data-word="see" data-pos="" data-def="vt. 看见, 查看, 参观, 游览, 理解, 知道, 同意
+vi. 看, 观看, 注意, 知道, 考虑
+n. 主教的职位">see</button> <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button>.&quot;
+For those working or studying in the <button class="vocab-word" type="button" data-word="field" data-pos="" data-def="n. 领域, 田地, 场地, 战场, 场, 域
+vt. 使...晒在场上, 使上场
+a. 田间的, 野生的, 野外的, 田赛的
+ 域, 字段">field</button> of computer <button class="vocab-word" type="button" data-word="science" data-pos="" data-def="n. 科学, 学科, 学问, 自然科学
+ 科学">science</button>, it <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> includes <button class="vocab-word" type="button" data-word="technical" data-pos="" data-def="a. 技术上的, 专门的, 工业的, 严格根据法律的
+ 技巧">technical</button> terms <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> AI models <button class="vocab-word" type="button" data-word="work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">work</button>, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> should <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> communication <button class="vocab-word" type="button" data-word="much" data-pos="" data-def="n. 大量, 许多, 重要的事
+a. 很多的, 重要的
+adv. 多, 甚, 几乎">much</button> simpler and quicker for engineers and their interpreters.
+&quot;Discussing AI in BSL <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> feels <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> natural,&quot; said Ben Fletcher-Harris, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> works as a <button class="vocab-word" type="button" data-word="senior" data-pos="" data-def="n. 年长者, 资深者, 毕业班学生
+a. 年长的, 高级的, 资深的">senior</button> <button class="vocab-word" type="button" data-word="machine" data-pos="" data-def="n. 机器, 机械装置, 机构, 自动售货机, 机械般工作的人
+vt. 以机器制造">machine</button> learning <button class="vocab-word" type="button" data-word="engineer" data-pos="" data-def="n. 工程师, 工兵
+vt. 设计, 监造, 精明地处理, 策划">engineer</button> for the Financial Times and took <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> in the workshops.
+&quot;Having a shared <button class="vocab-word" type="button" data-word="vocabulary" data-pos="" data-def="n. 词汇(量), 词汇表
+ 词表">vocabulary</button> <button class="vocab-word" type="button" data-word="means" data-pos="" data-def="n. 方法, 手段, 工具, 财产, 收入
+ 方法, 手段, 工具; 意谓">means</button> my interpreters and I can <button class="vocab-word" type="button" data-word="start" data-pos="" data-def="n. 惊起, 出发, 开端, 起点, 吃惊, 有利条件
+vi. 开始, 出发, 启动, 跳起, 吃惊, 出现, 松动, 脱落, 起价, 参赛
+vt. 使惊起, 开动, 发动, 启动, 开始, 创办, 提议, 使松动, 使脱落, 起用
+ 起始">start</button> to <button class="vocab-word" type="button" data-word="focus" data-pos="" data-def="n. 焦点, 焦距
+vi. 聚焦, 注视
+vt. 使聚焦, 调焦, 集中
+ 焦点">focus</button> on discussing AI <button class="vocab-word" type="button" data-word="rather" data-pos="" data-def="adv. 宁可, 稍微, 相当">rather</button> than working <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> to <button class="vocab-word" type="button" data-word="translate" data-pos="" data-def="vt. 翻译, 解释, 转化, 转变为, 调动
+vi. 翻译, 被译
+ 转换">translate</button> it.&quot;
+This <button class="vocab-word" type="button" data-word="sentiment" data-pos="" data-def="n. 感情, 感伤, 情操, 情绪, 感想, 意见
+ 情感, 情操">sentiment</button> was echoed by Ixone Sáenz Paraíso, a <button class="vocab-word" type="button" data-word="business" data-pos="" data-def="n. 生意, 事情, 业务, 商业, 商行, 职责
+ 企业, 商业, 营业">business</button> intelligence analyst at SignVideo: &quot;It&#x27;s <button class="vocab-word" type="button" data-word="brilliant" data-pos="" data-def="a. 光辉的, 灿烂的, 有才气的
+ 亮的">brilliant</button> to <button class="vocab-word" type="button" data-word="see" data-pos="" data-def="vt. 看见, 查看, 参观, 游览, 理解, 知道, 同意
+vi. 看, 观看, 注意, 知道, 考虑
+n. 主教的职位">see</button> an AI <button class="vocab-word" type="button" data-word="glossary" data-pos="" data-def="n. 专业词典, 术语集, 词表
+ 图文集">glossary</button>... and <button class="vocab-word" type="button" data-word="demonstrate" data-pos="" data-def="vt. 示范, 证明
+vi. 示威">demonstrate</button> that BSL can be at the forefront of technological advancement.&quot;
+She is hopeful that the <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> <button class="vocab-word" type="button" data-word="glossary" data-pos="" data-def="n. 专业词典, 术语集, 词表
+ 图文集">glossary</button> will <button class="vocab-word" type="button" data-word="encourage" data-pos="" data-def="vt. 鼓励, 支持, 激励
+ 怂恿, 煽动, 助长">encourage</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> <button class="vocab-word" type="button" data-word="deaf" data-pos="" data-def="a. 聋的
+ 聋的">deaf</button> <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button> to <button class="vocab-word" type="button" data-word="enter" data-pos="" data-def="vt. 进入, 参加, 开始, 输入, 回车
+vi. 进去, 参加
+ 输入, 回车">enter</button> careers in <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> and &quot;be <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> of the AI <button class="vocab-word" type="button" data-word="revolution" data-pos="" data-def="n. 革命, 大变革, 旋转, 转数, 循环
+ 回转">revolution</button>.&quot;
+A <button class="vocab-word" type="button" data-word="video" data-pos="" data-def="n. 影像, 电视
+a. 图像的, 电视的">video</button> <button class="vocab-word" type="button" data-word="glossary" data-pos="" data-def="n. 专业词典, 术语集, 词表
+ 图文集">glossary</button> has been created demonstrating and explaining <button class="vocab-word" type="button" data-word="each" data-pos="" data-def="a. 每个, 每一
+adv. 每个
+pron. 每个, 个人, 各自">each</button> <button class="vocab-word" type="button" data-word="sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">sign</button> and its meaning, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> can be <button class="vocab-word" type="button" data-word="found" data-pos="" data-def="vt. 建立, 创立, 铸造
+find的过去式和过去分词">found</button> on the Scottish Sensory Centre <button class="vocab-word" type="button" data-word="website" data-pos="" data-def="n. 网站（全球资讯网的主机站）">website</button> , <button class="vocab-word" type="button" data-word="external" data-pos="" data-def="n. 外部, 外面
+a. 外部的, 客观的, 表面的">external</button> .
+<button class="vocab-word" type="button" data-word="Video" data-pos="" data-def="n. 影像, 电视
+a. 图像的, 电视的">Video</button> production by Maddie Molloy
+Scottish Sensory Centre
+I <button class="vocab-word" type="button" data-word="thought" data-pos="" data-def="n. 想法, 思想, 思维, 关心, 挂念
+think的过去式和过去分词">thought</button> being <button class="vocab-word" type="button" data-word="deaf" data-pos="" data-def="a. 聋的
+ 聋的">deaf</button> would <button class="vocab-word" type="button" data-word="mean" data-pos="" data-def="a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的, 中间的, 普通的
+vt. 意谓, 想要, 意欲, 预定
+vi. 用意, 有意义
+n. 平均数, 中间, 中庸">mean</button> I couldn&#x27;t be a dating <button class="vocab-word" type="button" data-word="show" data-pos="" data-def="n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相
+vt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领
+vi. 露面, 显现, 演出
+ 显示">show</button> contestant - <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> I&#x27;m starring in <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button></div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+<h3 class="article-title-zh">Deepfake 入选专为 BSL 用户新增</h3>
+<div class="article-content-zh">此视频无法播放
+现已制作了一个展示每一个新手语表达的视频词汇表
+“AI垃圾内容”（AI slop）、“深度伪造”（deepfakes）和“机器学习”（machine learning）等100个人工智能（AI）术语，在英国手语（BSL）中获得了全新的专属手势。
+在此之前，失聪学生和计算机科学家不得不将这些有时十分复杂的技术用语逐个字母用指拼手语拼出来。
+在英国皇家学会和爱丁堡大学的支持下，一组由失聪教师、手语语言学家和计算机专家组成的团队开发了这些手势，旨在让英国手语使用者在有关人工智能风险、监管和未来发展的讨论中拥有更大的发言权。
+该团队表示，这对于依赖准确且公认的手势来研发翻译工具的人工智能开发者来说，也同样至关重要。
+手语如何适应气候变化？
+“在许多人觉得人工智能难以理解的当下，一个代表‘AI模型’或‘训练数据’的直观手势，甚至能让任何听力健全的人更清晰地理解抽象概念，”在爱丁堡大学主持英国手语词汇表项目的奥黛丽·卡梅伦博士（Dr Audrey Cameron）解释道。
+患有极重度耳聋的卡梅伦表示，如果没有这些手语手势，像她这样的人就会“被排斥在关于人工智能监管、伦理和就业的讨论之外”。
+新的词汇表涵盖了与这些议题以及与人工智能相关的风险相对应的术语，包括：
+英国皇家学会多元与包容委员会主席玛丽亚·菲茨杰拉德教授表示，牢固掌握这些词汇“能为我们所有人提供工具，以识别各类人工智能风险，并充满信心地对我们在网上看到的内容提出质疑”。
+对于在计算机科学领域工作或学习的人来说，该词汇表还包含了关于人工智能模型如何运作的技术术语，这应会使工程师及其手语翻译员之间的沟通变得更加简单快捷。
+“现在用英国手语（BSL）讨论人工智能感觉更自然了，”在《金融时报》担任高级机器学习工程师并参与了研讨会的本·弗莱彻-哈里斯说。
+“拥有共同的词汇，意味着我和我的手语翻译员可以开始专注于讨论人工智能本身，而不是费尽心思去琢磨该如何翻译它。”
+SignVideo 公司的商业智能分析师伊克索尼·萨恩斯·帕拉伊索也表达了同样的看法：“看到人工智能词汇表的出现真是太棒了……这证明了英国手语也可以走在技术进步的最前沿。”
+她希望这份新词汇表能鼓励更多聋人投身数据领域的职业，“成为人工智能革命的一部分”。
+目前已制作完成一份视频词汇表，用于演示和解释每一个手势及其含义，可在苏格兰感官中心网站上查阅，外部链接。
+视频制作：麦迪·莫洛伊
+苏格兰感官中心
+我曾以为聋人的身份意味着我无法成为相亲节目的选手——如今我正在其中担任主角</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">：</span>
+<span class="vocab-item">`crucial` — adj. 至关重要的；关键的</span></div></div>
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+<h3 class="article-title-zh">Deepfake 入选专为 BSL 用户新增</h3>
+<div class="article-content-zh">此视频无法播放
+现已制作了一个展示每一个新手语表达的视频词汇表
+“AI垃圾内容”（AI slop）、“深度伪造”（deepfakes）和“机器学习”（machine learning）等100个人工智能（AI）术语，在英国手语（BSL）中获得了全新的专属手势。
+在此之前，失聪学生和计算机科学家不得不将这些有时十分复杂的技术用语逐个字母用指拼手语拼出来。
+在英国皇家学会和爱丁堡大学的支持下，一组由失聪教师、手语语言学家和计算机专家组成的团队开发了这些手势，旨在让英国手语使用者在有关人工智能风险、监管和未来发展的讨论中拥有更大的发言权。
+该团队表示，这对于依赖准确且公认的手势来研发翻译工具的人工智能开发者来说，也同样至关重要。
+手语如何适应气候变化？
+“在许多人觉得人工智能难以理解的当下，一个代表‘AI模型’或‘训练数据’的直观手势，甚至能让任何听力健全的人更清晰地理解抽象概念，”在爱丁堡大学主持英国手语词汇表项目的奥黛丽·卡梅伦博士（Dr Audrey Cameron）解释道。
+患有极重度耳聋的卡梅伦表示，如果没有这些手语手势，像她这样的人就会“被排斥在关于人工智能监管、伦理和就业的讨论之外”。
+新的词汇表涵盖了与这些议题以及与人工智能相关的风险相对应的术语，包括：
+英国皇家学会多元与包容委员会主席玛丽亚·菲茨杰拉德教授表示，牢固掌握这些词汇“能为我们所有人提供工具，以识别各类人工智能风险，并充满信心地对我们在网上看到的内容提出质疑”。
+对于在计算机科学领域工作或学习的人来说，该词汇表还包含了关于人工智能模型如何运作的技术术语，这应会使工程师及其手语翻译员之间的沟通变得更加简单快捷。
+“现在用英国手语（BSL）讨论人工智能感觉更自然了，”在《金融时报》担任高级机器学习工程师并参与了研讨会的本·弗莱彻-哈里斯说。
+“拥有共同的词汇，意味着我和我的手语翻译员可以开始专注于讨论人工智能本身，而不是费尽心思去琢磨该如何翻译它。”
+SignVideo 公司的商业智能分析师伊克索尼·萨恩斯·帕拉伊索也表达了同样的看法：“看到人工智能词汇表的出现真是太棒了……这证明了英国手语也可以走在技术进步的最前沿。”
+她希望这份新词汇表能鼓励更多聋人投身数据领域的职业，“成为人工智能革命的一部分”。
+目前已制作完成一份视频词汇表，用于演示和解释每一个手势及其含义，可在苏格兰感官中心网站上查阅，外部链接。
+视频制作：麦迪·莫洛伊
+苏格兰感官中心
+我曾以为聋人的身份意味着我无法成为相亲节目的选手——如今我正在其中担任主角</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">：</span>
+<span class="vocab-item">`crucial` — adj. 至关重要的；关键的</span></div></div>
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-16 17:43</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>

@@ -1,26 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-11",
-      "cat": "guardian-business",
-      "title": "US stocks tumble amid fears over AI overspending and higher interest rates"
-    },
-    {
-      "date": "2026-12-11",
-      "cat": "bbc-world",
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef"
-    },
-    {
-      "date": "2026-12-12",
-      "cat": "guardian",
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister"
-    },
-    {
-      "date": "2026-12-12",
-      "cat": "bbc-tech",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers"
-    },
-    {
       "date": "2026-12-13",
       "cat": "guardian-tech",
       "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers"
@@ -39,6 +19,16 @@
       "date": "2026-12-14",
       "cat": "bbc-tech",
       "title": "Anthropic boss says 'we don't know how' AI models work"
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "guardian-env",
+      "title": "US environment agency shutting down key tool to fight climate crisis and pollution"
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "bbc-science",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users"
     }
   ]
 }
