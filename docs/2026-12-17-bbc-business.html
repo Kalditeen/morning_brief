@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月17日 周四 · BBC News (商业)">
+<meta property="og:description" content="Google to pay record $1bn over &#x27;pushing&#x27; AI tools on children and schools">
+<meta property="og:type" content="article">
+<title>BBC News (商业) | 2026年12月17日 周四</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月17日 周四 · BBC News (商业)</p>
+<a class="back-link" href="2026-12-17.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">BBC News (商业)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">Google to <button class="vocab-word" type="button" data-word="pay" data-pos="" data-def="n. 薪资, 付款, 补偿
+vt. 支付, 付清, 补偿, 偿还, 对...有利, 为...涂防水物
+vi. 付款, 付出代价, 偿还, 得到报应, 获得好处">pay</button> <button class="vocab-word" type="button" data-word="record" data-pos="" data-def="n. 记录, 履历, 档案, 审判记录, 最高纪录, 唱片
+vt. 记录, 记载, 标明, 将...录音
+vi. 记录, 录音, 可被录音
+a. 创纪录的
+ 录制, 记录">record</button> $1bn over &#x27;pushing&#x27; AI tools on children and schools</h2>
+<img class="article-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">Google will <button class="vocab-word" type="button" data-word="pay" data-pos="" data-def="n. 薪资, 付款, 补偿
+vt. 支付, 付清, 补偿, 偿还, 对...有利, 为...涂防水物
+vi. 付款, 付出代价, 偿还, 得到报应, 获得好处">pay</button> a <button class="vocab-word" type="button" data-word="record" data-pos="" data-def="n. 记录, 履历, 档案, 审判记录, 最高纪录, 唱片
+vt. 记录, 记载, 标明, 将...录音
+vi. 记录, 录音, 可被录音
+a. 创纪录的
+ 录制, 记录">record</button> $1bn (£784m) to the US <button class="vocab-word" type="button" data-word="Federal" data-pos="" data-def="a. 联邦的, 联合的, 同盟的
+ 联邦的, 联邦制的, 联盟的">Federal</button> <button class="vocab-word" type="button" data-word="Trade" data-pos="" data-def="n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风
+vi. 进行交易, 做买卖, 经商, 对换, 购物
+vt. 用...进行交换">Trade</button> <button class="vocab-word" type="button" data-word="Commission" data-pos="" data-def="n. 委任状, 任官令, 所委职责, 佣金, 犯, 委托, 所托之事
+vt. 委任, 委托制作, 使服役">Commission</button> (FTC) to <button class="vocab-word" type="button" data-word="settle" data-pos="" data-def="n. 有背长椅
+vt. 决定, 整理, 安放, 使定居, 使平静, 支付, 安排, 解决, 结算
+vi. 停留, 下陷, 沉淀, 澄清, 安下心来, 结清, 定居, 安家">settle</button> a <button class="vocab-word" type="button" data-word="case" data-pos="" data-def="n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子
+vt. 装箱, 包盖">case</button> alleging it forced children to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> its <button class="vocab-word" type="button" data-word="artificial" data-pos="" data-def="a. 人造的, 假的, 非原地产的
+ 人工的, 人造的, 伟牟">artificial</button> intelligence tools without parental <button class="vocab-word" type="button" data-word="consent" data-pos="" data-def="n. 同意, 许可
+vi. 同意, 赞同">consent</button>.
+The <button class="vocab-word" type="button" data-word="penalty" data-pos="" data-def="n. 处罚, 刑罚, 罚款, 罚球, 报应, 不利结果, 妨碍
+ 罚金(款), 违约金">penalty</button> is the largest <button class="vocab-word" type="button" data-word="ever" data-pos="" data-def="adv. 曾经, 究竟, 永远">ever</button> imposed by the FTC under the Children&#x27;s <button class="vocab-word" type="button" data-word="Online" data-pos="" data-def="联机">Online</button> Privacy Protection <button class="vocab-word" type="button" data-word="Act" data-pos="" data-def="n. 行动, 行为, 幕, 法案
+vi. 行动, 表演, 假装, 见效, 表现, 担当
+vt. 扮演, 装作
+ 先进通信技术, 先进计算机工艺, 自动代码翻译技术">Act</button> (COPPA), enacted in 1998. The <button class="vocab-word" type="button" data-word="previous" data-pos="" data-def="a. 早先的, 前面的, 过急的
+ 以前的, 生前的, 前述的">previous</button> <button class="vocab-word" type="button" data-word="record" data-pos="" data-def="n. 记录, 履历, 档案, 审判记录, 最高纪录, 唱片
+vt. 记录, 记载, 标明, 将...录音
+vi. 记录, 录音, 可被录音
+a. 创纪录的
+ 录制, 记录">record</button> settlement came <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="summer" data-pos="" data-def="n. 夏季, 全盛时期
+vi. 避暑, 过夏天
+ 加法器">summer</button> against TikTok .
+Google <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> said it would <button class="vocab-word" type="button" data-word="allow" data-pos="" data-def="vt. 允许, 同意给予, 承认
+vi. 容许, 猜想
+ 允许命令">allow</button> schools to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> a <button class="vocab-word" type="button" data-word="version" data-pos="" data-def="n. 一种描述, 版本, 译文
+ 版本">version</button> of its <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> <button class="vocab-word" type="button" data-word="engine" data-pos="" data-def="n. 引擎, 发动机, 机车
+vt. 安装发动机于">engine</button> that does <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> have AI features and parents would be <button class="vocab-word" type="button" data-word="able" data-pos="" data-def="a. 能干的, 能够的">able</button> to <button class="vocab-word" type="button" data-word="turn" data-pos="" data-def="n. 转弯, 转动, 旋转, 翻转, 一圈, 顺次, 改动, 变化, 性格, 特色, 形状, 转折
+vt. 使旋转, 转弯, 转动, 使转向, 驱赶, 阻挡, 兑换, 改写, 使作对, 绕过, 使流通
+vi. 转动, 转弯, 转向, 翻转, 回转, 改变, 转身, 变成, 变质, 晕眩, 易脱手">turn</button> <button class="vocab-word" type="button" data-word="off" data-pos="" data-def="a. 关着的, 不再生效的, 处于...境况的, 休假的, 空闲的
+adv. 走开, ...掉, ...下, 休息, 出发, 隔断
+prep. 离开, 脱落, 不在从事......, 在...之外
+vi. 离开, 滚开
+vt. 杀死
+n. 关闭状态
+ 关闭, 清屏命令">off</button> those features in their children&#x27;s accounts at <button class="vocab-word" type="button" data-word="home" data-pos="" data-def="n. 家, 避难所, 故乡
+a. 家庭的, 国内的, 打中目标的
+adv. 在家, 在本国, 打中目标地
+ 返回始位">home</button>.
+Christopher Mufarrige, director of the FTC&#x27;s <button class="vocab-word" type="button" data-word="Bureau" data-pos="" data-def="n. 局, 办公处
+ 局, 司, 处">Bureau</button> of Consumer Protection, called the settlement historic.
+Mufarrige said Google &quot;had pushed&quot; its AI tools and features onto children. He accused the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> of embedding those tools so completely into its widely <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> <button class="vocab-word" type="button" data-word="engine" data-pos="" data-def="n. 引擎, 发动机, 机车
+vt. 安装发动机于">engine</button> that they became <button class="vocab-word" type="button" data-word="impossible" data-pos="" data-def="a. 不可能的, 难以置信的, 令人无法忍受的">impossible</button> for parents to <button class="vocab-word" type="button" data-word="disable" data-pos="" data-def="vt. 使失去能力, 使残废, (律)使无资格
+ 使无效, 禁止, 关闭">disable</button>.
+&quot;Parents, <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> companies, <button class="vocab-word" type="button" data-word="get" data-pos="" data-def="vt. 得到, 获得, 变成, 使得, 收获, 接通, 抓住, 染上
+vi. 到达, 成为, 变得
+n. (网球等)救球, 生殖, 幼兽
+ 取得指令, 获取文件">get</button> to <button class="vocab-word" type="button" data-word="decide" data-pos="" data-def="v. 决定, 判决">decide</button> <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> and <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> their children <button class="vocab-word" type="button" data-word="interact" data-pos="" data-def="vi. 互相影响, 交互作用
+n. 幕间剧, 幕间休息">interact</button> with powerful <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> technologies,&quot; he said.
+<button class="vocab-word" type="button" data-word="When" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">When</button> Google announced changes to its AI tools for schools <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="month" data-pos="" data-def="n. 月
+ 月">month</button>, it said schools that banned AI would <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> longer be <button class="vocab-word" type="button" data-word="able" data-pos="" data-def="a. 能干的, 能够的">able</button> to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> its <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> <button class="vocab-word" type="button" data-word="engine" data-pos="" data-def="n. 引擎, 发动机, 机车
+vt. 安装发动机于">engine</button>.
+The announcement prompted an outcry from <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> schools and parents, as <button class="vocab-word" type="button" data-word="well" data-pos="" data-def="n. 井, 泉水, 源泉, 好
+v. 涌出
+a. 健康的, 良好的, 适宜的, 恰当的
+adv. 很好地, 适当地, 好意地, 很, 完全
+interj. 好啦">well</button> as Google employees. The Los Angeles Unified <button class="vocab-word" type="button" data-word="School" data-pos="" data-def="n. 学校, 鱼群, 门派, 学派
+vt. 教育, 训练, 培养
+vi. 成群地游">School</button> <button class="vocab-word" type="button" data-word="District" data-pos="" data-def="n. 区域, 地方
+ 地区, 地段">District</button>, <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of the largest in the US, had <button class="vocab-word" type="button" data-word="already" data-pos="" data-def="adv. 已经, 早已">already</button> restricted the <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> of AI in its schools.
+<button class="vocab-word" type="button" data-word="Inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">Inside</button> Google, roughly 1,000 workers <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="month" data-pos="" data-def="n. 月
+ 月">month</button> signed a <button class="vocab-word" type="button" data-word="petition" data-pos="" data-def="n. 请愿, 诉状, 陈情书, 申请, 祈求, 祷文
+v. 正式请求, 恳求, 请愿">petition</button> urging the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> to <button class="vocab-word" type="button" data-word="give" data-pos="" data-def="n. 弹性, 适应性
+vt. 给, 授予, 供给, 产生, 发表, 付出, 献出, 让出
+vi. 捐赠, 支持不住, 让步">give</button> schools the ability to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> its <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> tools without having to <button class="vocab-word" type="button" data-word="accept" data-pos="" data-def="vt. 接受, 承认, 同意, 相信, 赞成, 承担, 承兑, 采纳, 接纳, 容忍
+vi. 同意">accept</button> AI features.
+&quot;We&#x27;ve heard clearly from educators, parents, and policymakers that schools and families <button class="vocab-word" type="button" data-word="want" data-pos="" data-def="n. 需要的东西, 缺乏, 贫困, 需要
+vt. 要, 希望, 应该, 缺少
+vi. 生活困苦, 需要, 缺少">want</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> <button class="vocab-word" type="button" data-word="control" data-pos="" data-def="n. 控制, 管理, 克制, 控制器, 操纵装置
+vt. 控制, 操纵, 抑制
+ 控制; 控制器">control</button> over AI products for students,&quot; Chris Phillips, Google&#x27;s vice-president and <button class="vocab-word" type="button" data-word="general" data-pos="" data-def="n. 一般, 将军, 大体
+a. 全面的, 大体的, 总的, 一般的, 普遍的
+n. 常规
+ 常规">general</button> manager for education, said on <button class="vocab-word" type="button" data-word="Wednesday" data-pos="" data-def="n. 星期三">Wednesday</button>.
+Schools and families <button class="vocab-word" type="button" data-word="around" data-pos="" data-def="prep. 包围, 在...周围, 四处
+adv. 兜着圈子, 在附近, 到处">around</button> the <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> will be <button class="vocab-word" type="button" data-word="able" data-pos="" data-def="a. 能干的, 能够的">able</button> to <button class="vocab-word" type="button" data-word="disable" data-pos="" data-def="vt. 使失去能力, 使残废, (律)使无资格
+ 使无效, 禁止, 关闭">disable</button> <button class="vocab-word" type="button" data-word="certain" data-pos="" data-def="a. 确定的, 某一个的, 必然的
+ 确凿的, 无疑的, 可靠的">certain</button> AI features in Google <button class="vocab-word" type="button" data-word="Search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">Search</button> &quot;in the coming months&quot;, the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> said.
+<button class="vocab-word" type="button" data-word="School" data-pos="" data-def="n. 学校, 鱼群, 门派, 学派
+vt. 教育, 训练, 培养
+vi. 成群地游">School</button> administrators and parents will have a <button class="vocab-word" type="button" data-word="choice" data-pos="" data-def="n. 选择, 精选品, 选择权
+a. 精选的, 挑三拣四的, 上等的
+ DOS内部命令:在批处理文件中
+该命令用于提示用户作出选择, 决定批处理文件的流程">choice</button> between the <button class="vocab-word" type="button" data-word="current" data-pos="" data-def="n. 涌流, 趋势, 流
+a. 流通的, 现在的, 当前的, 流行的
+ 当前的">current</button> <button class="vocab-word" type="button" data-word="default" data-pos="" data-def="n. 违约, 不履行责任, 缺席, 默认值
+v. 疏怠职责, 缺席, 拖欠, 默认
+ 默认; 默认值; 缺省值">default</button> <button class="vocab-word" type="button" data-word="version" data-pos="" data-def="n. 一种描述, 版本, 译文
+ 版本">version</button> of Google <button class="vocab-word" type="button" data-word="Search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">Search</button> and a <button class="vocab-word" type="button" data-word="version" data-pos="" data-def="n. 一种描述, 版本, 译文
+ 版本">version</button> that omits Google&#x27;s newer AI Overviews, AI <button class="vocab-word" type="button" data-word="Mode" data-pos="" data-def="n. 模态, 调式, 样式, 文体, 状态, 方式, 风尚
+ 方式; DOS外部命令:设定各种设备命令">Mode</button> and <button class="vocab-word" type="button" data-word="Lens" data-pos="" data-def="n. 透镜, 镜头, 镜片, 晶状体
+vt. 给...摄影">Lens</button> features.
+A mock-up <button class="vocab-word" type="button" data-word="provided" data-pos="" data-def="conj. 倘若, 以...为条件">provided</button> by the <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> shows that the <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> restricted <button class="vocab-word" type="button" data-word="version" data-pos="" data-def="n. 一种描述, 版本, 译文
+ 版本">version</button> will closely <button class="vocab-word" type="button" data-word="resemble" data-pos="" data-def="vt. 相似, 类似">resemble</button> Google&#x27;s <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> <button class="vocab-word" type="button" data-word="engine" data-pos="" data-def="n. 引擎, 发动机, 机车
+vt. 安装发动机于">engine</button> from <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> a <button class="vocab-word" type="button" data-word="few" data-pos="" data-def="a. 很少的, 不多的, 少数的
+n. 少数">few</button> years <button class="vocab-word" type="button" data-word="ago" data-pos="" data-def="adv. 以前">ago</button>.
+<button class="vocab-word" type="button" data-word="Since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">Since</button> OpenAI released its AI chatbot ChatGPT at the <button class="vocab-word" type="button" data-word="end" data-pos="" data-def="n. 结束, 终点, 目标, 末端, 梢, 死亡, 残余
+v. 结束, 终结, 终止
+ 端; 结束">end</button> of 2022, <button class="vocab-word" type="button" data-word="major" data-pos="" data-def="n. 主修课, 成年人, 陆军少校
+a. 主要的, 较多的, 大部分的, 成年的, 严重的
+vi. 主修
+ 主要, 主要刻度">major</button> tech companies have been in an industry-wide <button class="vocab-word" type="button" data-word="race" data-pos="" data-def="n. 种族, 人种, 赛跑, 比赛, 急流, 人类, 同道, 姜根
+vi. 赛跑, 竞赛, 疾走
+vt. 与...赛跑, 使疾走, 使猛转
+ 竞争; 追赶; 欧州高级通信研究开发计划">race</button> to <button class="vocab-word" type="button" data-word="develop" data-pos="" data-def="vt. 发展, 使发达, 进步, 洗印, 显影
+vi. 发展, 生长">develop</button> <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> AI tools and models.
+At Google, that <button class="vocab-word" type="button" data-word="means" data-pos="" data-def="n. 方法, 手段, 工具, 财产, 收入
+ 方法, 手段, 工具; 意谓">means</button> users are <button class="vocab-word" type="button" data-word="given" data-pos="" data-def="a. 赠予的, 沉溺的, 约定的
+give的过去分词">given</button> AI-generated summaries at the <button class="vocab-word" type="button" data-word="top" data-pos="" data-def="n. 顶部, 顶端, 极点, 上面, 上部, 顶篷, 最高地位, 首位, 陀螺
+a. 最高的, 顶上的, 头等的
+vt. 盖, 加以顶, 高达, 超越
+vi. 结束, 达到顶点, 高出
+ TOP协议">top</button> of <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> results, or they can <button class="vocab-word" type="button" data-word="choose" data-pos="" data-def="vt. 选择, 宁愿, 欲
+vi. 作出选择, 愿意
+ 选取">choose</button> AI <button class="vocab-word" type="button" data-word="Mode" data-pos="" data-def="n. 模态, 调式, 样式, 文体, 状态, 方式, 风尚
+ 方式; DOS外部命令:设定各种设备命令">Mode</button>, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> provides conversational answers to their queries. <button class="vocab-word" type="button" data-word="Lens" data-pos="" data-def="n. 透镜, 镜头, 镜片, 晶状体
+vt. 给...摄影">Lens</button> is Google&#x27;s AI-powered <button class="vocab-word" type="button" data-word="visual" data-pos="" data-def="a. 视觉的
+ 视觉的, 视力的, 视觉性记忆优势者">visual</button> <button class="vocab-word" type="button" data-word="search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">search</button> <button class="vocab-word" type="button" data-word="tool" data-pos="" data-def="n. 工具, 机床, 傀儡
+vt. 用工具加工
+vi. 使用工具">tool</button>.
+Google&#x27;s AI chatbot, Gemini, is <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> widely <button class="vocab-word" type="button" data-word="available" data-pos="" data-def="a. 可利用的, 可获得的, 有效的
+ 有效的, 可得的">available</button> and a <button class="vocab-word" type="button" data-word="standard" data-pos="" data-def="n. 标准, 规格, 旗, 军旗, 本位
+a. 标准的, 合规格的
+ 标准">standard</button> <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> of its <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> devices, including its smartphones and tablets.
+&quot;As <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> of our agreement with the FTC, we will <button class="vocab-word" type="button" data-word="continue" data-pos="" data-def="vi. 继续, 延续, 延长
+vt. 使继续, 使延长">continue</button> to <button class="vocab-word" type="button" data-word="provide" data-pos="" data-def="vt. 提供, 供应, 规定, 预备
+vi. 作准备, 抚养, 规定">provide</button> controls and notices for parents and schools <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> students <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> Gemini and <button class="vocab-word" type="button" data-word="Search" data-pos="" data-def="n. 搜寻, 查究
+v. 搜寻, 搜查, 探求, 调查, 搜索
+ 搜索, 路径检索程序">Search</button> <button class="vocab-word" type="button" data-word="inside" data-pos="" data-def="n. 内部, 内脏, 内幕
+a. 内部的, 秘密的, 户内的
+adv. 在里面
+prep. 在...之内">inside</button> and <button class="vocab-word" type="button" data-word="outside" data-pos="" data-def="n. 外面, 外表, 外界
+a. 外面的, 外表的, 外界的
+adv. 外面, 外表, 外界">outside</button> of the <button class="vocab-word" type="button" data-word="classroom" data-pos="" data-def="n. 教室">classroom</button>,&quot; Phillips added.
+As AI <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> becomes increasingly <button class="vocab-word" type="button" data-word="capable" data-pos="" data-def="a. 有能力的, 能的, 能干的">capable</button> of processing <button class="vocab-word" type="button" data-word="vast" data-pos="" data-def="a. 巨大的, 广大的, 非常的, 大量的">vast</button> amounts of information and interacting with <button class="vocab-word" type="button" data-word="people" data-pos="" data-def="n. 人, 人民, 民族, 平民
+vt. 使住满人, 居住于">people</button> in human-like ways, users, companies and policymakers have had to <button class="vocab-word" type="button" data-word="confront" data-pos="" data-def="vt. 使面对, 对抗, 遭遇, 使对质, 比较
+ 对证, 使对质, 比较">confront</button> <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> risks and dangers.
+<button class="vocab-word" type="button" data-word="Young" data-pos="" data-def="a. 年轻的, 无经验的, 朝气蓬勃的
+n. 青年们, 幼小动物, 崽">Young</button> users have reportedly turned to AI chatbots <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> experiencing thoughts of harming themselves and others. AI tools are <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> increasingly <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> to <button class="vocab-word" type="button" data-word="complete" data-pos="" data-def="a. 完全的, 十足的, 完成的
+vt. 完成, 完工, 使圆满">complete</button> schoolwork, <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> as <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> <button class="vocab-word" type="button" data-word="express" data-pos="" data-def="n. 快车, 快递, 专使
+a. 明确的, 丝毫不差的, 专门的, 快的
+vt. 表达, 表示, 表露">express</button> concerns , <button class="vocab-word" type="button" data-word="external" data-pos="" data-def="n. 外部, 外面
+a. 外部的, 客观的, 表面的">external</button> <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> possibly hurting critical thinking skills.</div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+
+<div class="article-content-zh">谷歌将向美国联邦贸易委员会（FTC）支付创纪录的10亿美元（约合7.84亿英镑），以和解一项指控其在未经父母同意的情况下强迫儿童使用其人工智能工具的案件。
+该罚款是FTC根据1998年颁布的《儿童在线隐私保护法》（COPPA）所开出的史上最高罚单。此前创纪录的和解协议是在去年夏天针对TikTok达成的。
+谷歌还表示，将允许学校使用不带人工智能功能的搜索引擎版本，家长也将能够在家中关闭其子女账户中的相关功能。
+FTC消费者保护局局长克里斯托弗·穆法里格（Christopher Mufarrige）称该和解具有历史意义。
+穆法里格表示，谷歌曾向儿童“强推”其人工智能工具和功能。他指责该公司将这些工具彻底植入其广泛使用的搜索引擎中，以至于家长根本无法将其停用。
+“应该由家长、而不是科技公司，来决定他们的孩子何时以及如何与强大的新技术进行互动，”他说。
+谷歌上个月宣布针对学校的人工智能工具进行调整时曾表示，禁止人工智能的学校将无法再使用其搜索引擎。
+这一公告引发了部分学校和家长以及谷歌员工的强烈抗议。作为全美规模最大的学区之一，洛杉矶联合学区此前已限制了人工智能在其所属学校的使用。
+在谷歌内部，上个月约有1000名员工签署了一份请愿书，敦促公司允许学校使用其搜索工具而无需强制接受AI功能。
+“我们清楚地听到了来自教育工作者、家长和政策制定者的声音，学校和家庭希望对面向学生的AI产品拥有更多控制权，”谷歌教育副总裁兼总经理克里斯·菲利普斯（Chris Phillips）周三表示。
+该公司表示，全球的学校和家庭将能够在“未来几个月内”禁用谷歌搜索中的某些AI功能。
+学校管理者和家长将可以在当前默认版本的谷歌搜索与去除了谷歌较新的“AI概览”（AI Overviews）、“AI模式”（AI Mode）和“智慧镜头”（Lens）功能的版本之间进行选择。
+该公司提供的一份效果图显示，受到更多限制的版本将与几年前的谷歌搜索引擎非常相似。
+自OpenAI于2022年底发布其AI聊天机器人ChatGPT以来，各大科技公司便陷入了一场全行业范围内开发新AI工具和模型的竞赛。
+在谷歌，这意味着用户会在搜索结果顶部看到AI生成的摘要，或者他们可以选择“AI模式”，该模式能针对他们的查询提供对话式回答。Lens则是谷歌由AI驱动的视觉搜索工具。
+谷歌的AI聊天机器人Gemini现已广泛可用，并成为其包括智能手机和平板电脑在内的新设备的标配。</div>
+
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+
+<div class="article-content-zh">谷歌将向美国联邦贸易委员会（FTC）支付创纪录的10亿美元（约合7.84亿英镑），以和解一项指控其在未经父母同意的情况下强迫儿童使用其人工智能工具的案件。
+该罚款是FTC根据1998年颁布的《儿童在线隐私保护法》（COPPA）所开出的史上最高罚单。此前创纪录的和解协议是在去年夏天针对TikTok达成的。
+谷歌还表示，将允许学校使用不带人工智能功能的搜索引擎版本，家长也将能够在家中关闭其子女账户中的相关功能。
+FTC消费者保护局局长克里斯托弗·穆法里格（Christopher Mufarrige）称该和解具有历史意义。
+穆法里格表示，谷歌曾向儿童“强推”其人工智能工具和功能。他指责该公司将这些工具彻底植入其广泛使用的搜索引擎中，以至于家长根本无法将其停用。
+“应该由家长、而不是科技公司，来决定他们的孩子何时以及如何与强大的新技术进行互动，”他说。
+谷歌上个月宣布针对学校的人工智能工具进行调整时曾表示，禁止人工智能的学校将无法再使用其搜索引擎。
+这一公告引发了部分学校和家长以及谷歌员工的强烈抗议。作为全美规模最大的学区之一，洛杉矶联合学区此前已限制了人工智能在其所属学校的使用。
+在谷歌内部，上个月约有1000名员工签署了一份请愿书，敦促公司允许学校使用其搜索工具而无需强制接受AI功能。
+“我们清楚地听到了来自教育工作者、家长和政策制定者的声音，学校和家庭希望对面向学生的AI产品拥有更多控制权，”谷歌教育副总裁兼总经理克里斯·菲利普斯（Chris Phillips）周三表示。
+该公司表示，全球的学校和家庭将能够在“未来几个月内”禁用谷歌搜索中的某些AI功能。
+学校管理者和家长将可以在当前默认版本的谷歌搜索与去除了谷歌较新的“AI概览”（AI Overviews）、“AI模式”（AI Mode）和“智慧镜头”（Lens）功能的版本之间进行选择。
+该公司提供的一份效果图显示，受到更多限制的版本将与几年前的谷歌搜索引擎非常相似。
+自OpenAI于2022年底发布其AI聊天机器人ChatGPT以来，各大科技公司便陷入了一场全行业范围内开发新AI工具和模型的竞赛。
+在谷歌，这意味着用户会在搜索结果顶部看到AI生成的摘要，或者他们可以选择“AI模式”，该模式能针对他们的查询提供对话式回答。Lens则是谷歌由AI驱动的视觉搜索工具。
+谷歌的AI聊天机器人Gemini现已广泛可用，并成为其包括智能手机和平板电脑在内的新设备的标配。</div>
+
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-17 10:12</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>
