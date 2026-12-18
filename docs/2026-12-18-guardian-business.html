@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月18日 周五 · 卫报 The Guardian (商业)">
+<meta property="og:description" content="US commerce secretary faces furious bipartisan grilling over Nvidia chips in China">
+<meta property="og:type" content="article">
+<title>卫报 The Guardian (商业) | 2026年12月18日 周五</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月18日 周五 · 卫报 The Guardian (商业)</p>
+<a class="back-link" href="2026-12-18.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">卫报 The Guardian (商业)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">US <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button> faces furious bipartisan grilling over Nvidia chips in <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button></h2>
+<img class="article-img" src="https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=138be425c7ba5f67ba3556bdfbce3613" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">Howard Lutnick , the US <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button> and a <button class="vocab-word" type="button" data-word="key" data-pos="" data-def="n. 钥匙, 键, 解答, 关键, 要害, 基调, 线索, 答案, 暗礁
+vt. 调音, 锁上, 提供线索
+vi. 使用钥匙
+ 键, 密钥">key</button> <button class="vocab-word" type="button" data-word="ally" data-pos="" data-def="n. 同盟者, 同盟国, 助手
+vt. 使联盟, 使联合, 使有关系
+vi. 结盟">ally</button> of Donald Trump, faced a furious <button class="vocab-word" type="button" data-word="committee" data-pos="" data-def="n. 委员会
+ 委员会">committee</button> of senators on <button class="vocab-word" type="button" data-word="Thursday" data-pos="" data-def="n. 星期四">Thursday</button> <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> grilled him with questions <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> China’s <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button> to advanced <button class="vocab-word" type="button" data-word="artificial" data-pos="" data-def="a. 人造的, 假的, 非原地产的
+ 人工的, 人造的, 伟牟">artificial</button> intelligence chips from Nvidia and <button class="vocab-word" type="button" data-word="whether" data-pos="" data-def="conj. 是否, 不论
+pron. 两个中的哪一个">whether</button> he made <button class="vocab-word" type="button" data-word="policy" data-pos="" data-def="n. 政策, 方针, 策略, 保险单
+ 凭单, 保险单">policy</button> decisions that benefited his <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button> <button class="vocab-word" type="button" data-word="family" data-pos="" data-def="n. 家庭, 家人, 族
+a. 家庭的">family</button>.
+Senators from <button class="vocab-word" type="button" data-word="both" data-pos="" data-def="a. 两者的
+adv. 两者都
+pron. 两者">both</button> parties pressed Lutnick on <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> the Singaporean <button class="vocab-word" type="button" data-word="cloud" data-pos="" data-def="n. 云, 阴暗, 烟雾, 疑团
+vt. 以云遮敝, 笼罩, 使黯然
+vi. 乌云密布, 阴沉">cloud</button> computing <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> Megaspeed, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> is accused of diverting chips to <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button>, was <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="put" data-pos="" data-def="vt. 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, 使从事, 使受到, 驱使, 赋予
+vi. 出发, 航行, 发芽
+n. 掷, 股票出售权, 笨蛋
+a. 固定不动的
+ 发送文件">put</button> on a government <button class="vocab-word" type="button" data-word="trade" data-pos="" data-def="n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风
+vi. 进行交易, 做买卖, 经商, 对换, 购物
+vt. 用...进行交换">trade</button> blacklist sooner. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US <button class="vocab-word" type="button" data-word="trade" data-pos="" data-def="n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风
+vi. 进行交易, 做买卖, 经商, 对换, 购物
+vt. 用...进行交换">trade</button> representatives.
+Elizabeth Warren, a Massachusetts Democrat, accused Lutnick at the <button class="vocab-word" type="button" data-word="onset" data-pos="" data-def="n. 开始, 攻击, 进攻
+ 起始, 开始">onset</button> of boosting Nvidia for personal <button class="vocab-word" type="button" data-word="gain" data-pos="" data-def="n. 增益, 获得, 利润, 收获, 增加
+vt. 得到, 增进, 赚到
+vi. 获利, 增加
+ 增益">gain</button> and refusing to <button class="vocab-word" type="button" data-word="enforce" data-pos="" data-def="vt. 强迫, 执行, 坚持
+ 予以强制执行">enforce</button> <button class="vocab-word" type="button" data-word="export" data-pos="" data-def="n. 输出品, 输出
+vt. 输出, 出口
+vi. 输出物资
+ 导出">export</button> <button class="vocab-word" type="button" data-word="control" data-pos="" data-def="n. 控制, 管理, 克制, 控制器, 操纵装置
+vt. 控制, 操纵, 抑制
+ 控制; 控制器">control</button> laws.
+“Was it competence or was it corruption?” the Democratic senator said.
+The hearing quickly became <button class="vocab-word" type="button" data-word="tense" data-pos="" data-def="a. 紧张的, 拉紧的
+v. (使)紧张, (使)拉紧
+n. 时态">tense</button> as Lutnick, a 65-year-old billionaire, mirrored in <button class="vocab-word" type="button" data-word="person" data-pos="" data-def="n. 人, 人身, 人称
+ 人, 法人, 人身">person</button> the pugnacious posture he had taken on social media.
+<button class="vocab-word" type="button" data-word="Committee" data-pos="" data-def="n. 委员会
+ 委员会">Committee</button> members said the <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="department" data-pos="" data-def="n. 部门, 系, 机关
+ 部, 科">department</button> under Lutnick mishandled <button class="vocab-word" type="button" data-word="export" data-pos="" data-def="n. 输出品, 输出
+vt. 输出, 出口
+vi. 输出物资
+ 导出">export</button> controls on advanced Nvidia AI chips. Senators pressed Lutnick on his relationship with Nvidia CEO Jensen Huang, <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> the <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="department" data-pos="" data-def="n. 部门, 系, 机关
+ 部, 科">department</button> delayed tighter restrictions on the ability of <button class="vocab-word" type="button" data-word="overseas" data-pos="" data-def="a. 海外的, 国外的
+adv. 在海外, 在国外">overseas</button> datacenters to <button class="vocab-word" type="button" data-word="provide" data-pos="" data-def="vt. 提供, 供应, 规定, 预备
+vi. 作准备, 抚养, 规定">provide</button> computing <button class="vocab-word" type="button" data-word="power" data-pos="" data-def="n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率
+vt. 使...有力量, 供以动力, 激励
+ 乘幂; DOS外部命令:能控制许多电池电源计算机上的电源管理特性">power</button> to Chinese companies <button class="vocab-word" type="button" data-word="until" data-pos="" data-def="prep. 直到, 在...以前
+conj. 直到...时, 在...以前">until</button> <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="month" data-pos="" data-def="n. 月
+ 月">month</button>, and <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> it took <button class="vocab-word" type="button" data-word="until" data-pos="" data-def="prep. 直到, 在...以前
+conj. 直到...时, 在...以前">until</button> 23 <button class="vocab-word" type="button" data-word="November" data-pos="" data-def="n. 十一月">November</button> to <button class="vocab-word" type="button" data-word="add" data-pos="" data-def="vt. 增加, 添加, 附带说明, 计算...总和
+vi. 做加法, 积累而成, 增添
+ 加法">add</button> Megaspeed , <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> has been under investigation <button class="vocab-word" type="button" data-word="since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">since</button> 2024, to the US <button class="vocab-word" type="button" data-word="trade" data-pos="" data-def="n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风
+vi. 进行交易, 做买卖, 经商, 对换, 购物
+vt. 用...进行交换">trade</button> blacklist.
+Lutnick said that chips are <button class="vocab-word" type="button" data-word="always" data-pos="" data-def="adv. 总是, 始终">always</button> being smuggled to <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button>: “It is <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> saying drugs don’t <button class="vocab-word" type="button" data-word="come" data-pos="" data-def="vi. 过来, 来, 到达, 出现, 开始
+interj. 喂">come</button> into America. Smuggling happens.” He <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> said he believed Megaspeed to be a “smuggler”.
+John Kennedy, a Republican from Louisiana, told Lutnick that discrepancies in enforcement of limitations on exports of advanced AI chips to <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> was “really hurting the <button class="vocab-word" type="button" data-word="president" data-pos="" data-def="n. 总统, 总裁, 董事长, (学院)院长, (大学)校长, 主管人, 主持人
+ 总经理, 董事长, 总裁">president</button> of the United States” and “hurting your <button class="vocab-word" type="button" data-word="country" data-pos="" data-def="n. 国家, 乡村, 地区, 故乡
+a. 乡下的, 农村的
+ DOS外部命令:用于设定国家代码, 包括日期时间及货币格式">country</button>”.
+Taking <button class="vocab-word" type="button" data-word="issue" data-pos="" data-def="n. 发行, 问题, 后果, 流出, 出口, 争端
+vi. 发行, 流出, 造成...结果, 传下
+vt. 使流出, 放出, 发行, 发布, 发给">issue</button> with Kennedy’s statement, Lutnick shifted <button class="vocab-word" type="button" data-word="blame" data-pos="" data-def="n. 过失, 责备
+vt. 责备, 归咎于">blame</button> to Joe Biden and defended his <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button> “<button class="vocab-word" type="button" data-word="very" data-pos="" data-def="a. 真正的, 恰好的, 十足的, 特有的
+adv. 非常, 完全">very</button> effective” enforcement. “You <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> said <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> horrible things and it’s <button class="vocab-word" type="button" data-word="important" data-pos="" data-def="a. 重要的, 有地位的, 大量的, 显要的, 自负的
+ 要点">important</button> for me to <button class="vocab-word" type="button" data-word="respond" data-pos="" data-def="vt. 以...回答
+vi. 回答, 响应, 回报, 有反应, 承担责任">respond</button>,” Lutnick said, <button class="vocab-word" type="button" data-word="before" data-pos="" data-def="prep. 在...之前
+conj. 在...之前
+adv. 在前">before</button> being <button class="vocab-word" type="button" data-word="cut" data-pos="" data-def="n. 切口, 割伤, 降低, 切, 割, 砍, 削, 伤口, 削减, 缩短, 删节, 通路
+a. 经切割的, 缩减的
+vt. 切, 割, 减少, 刺痛, 开辟, 雕刻, 删节, 缩短, 停止, 排斥, 切断, 关, 显出
+vi. 切, 割, 砍, 刺痛, 相交, 抄近路, 剪辑
+ 剪切">cut</button> <button class="vocab-word" type="button" data-word="off" data-pos="" data-def="a. 关着的, 不再生效的, 处于...境况的, 休假的, 空闲的
+adv. 走开, ...掉, ...下, 休息, 出发, 隔断
+prep. 离开, 脱落, 不在从事......, 在...之外
+vi. 离开, 滚开
+vt. 杀死
+n. 关闭状态
+ 关闭, 清屏命令">off</button>. “It’s <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="fair" data-pos="" data-def="n. 展览会, 市集, 美好的事物
+a. 公平的, 按规则进行的, 不好不坏的, 晴朗的, 美丽的
+adv. 公平地, 正面地, 有教养地, 清楚地
+vi. 转晴">fair</button> and it’s <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="right" data-pos="" data-def="n. 权利, 右边, 正义, 右派, 公正
+a. 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的
+adv. 正确地, 以有利结果, 一直, 直接, 向右
+vt. 扶直, 整理, 纠正, 伸冤, 使昭雪
+vi. 恢复平衡
+ 右, 权利">right</button>.”
+Democrats and Republicans <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> sought answers on <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> Lutnick was briefed on a classified memo <button class="vocab-word" type="button" data-word="regarding" data-pos="" data-def="prep. 关于">regarding</button> Huang’s relationship with the <button class="vocab-word" type="button" data-word="former" data-pos="" data-def="a. 从前的, 前者的
+n. 起形成作用的人(或物), 模型, 样板">former</button> Megaspeed <button class="vocab-word" type="button" data-word="chief" data-pos="" data-def="n. 领袖, 酋长, 长官, 主要部分
+a. 主要的, 首位的">chief</button> executive Alice Huang, <button class="vocab-word" type="button" data-word="whom" data-pos="" data-def="pron. 谁">whom</button> <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> US officials <button class="vocab-word" type="button" data-word="suspect" data-pos="" data-def="n. 被怀疑者, 嫌疑犯
+a. 令人怀疑的, 不可信的, 可疑的
+v. 怀疑, 猜想">suspect</button> of ties to Chinese intelligence, an allegation that Beijing denies.
+Lutnick said he expected Alice Huang and Megaspeed to be indicted <button class="vocab-word" type="button" data-word="soon" data-pos="" data-def="adv. 不久, 早, 快, 宁可">soon</button>.
+“They diverted chips to <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> and we’re indicting them,” Lutnick said. He added that the <button class="vocab-word" type="button" data-word="justice" data-pos="" data-def="n. 正义, 公平, 公正, 正确, 司法, 审判">justice</button> <button class="vocab-word" type="button" data-word="department" data-pos="" data-def="n. 部门, 系, 机关
+ 部, 科">department</button> should similarly <button class="vocab-word" type="button" data-word="investigate" data-pos="" data-def="v. 调查, 审查">investigate</button> the diversion of Nvidia’s chips to <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button>. Todd Blanche, the US <button class="vocab-word" type="button" data-word="attorney" data-pos="" data-def="n. 代理人, 律师
+ 律师, 代理人">attorney</button> <button class="vocab-word" type="button" data-word="general" data-pos="" data-def="n. 一般, 将军, 大体
+a. 全面的, 大体的, 总的, 一般的, 普遍的
+n. 常规
+ 常规">general</button>, said <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> the hearing that he was <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="aware" data-pos="" data-def="a. 知道的, 有觉悟的">aware</button> of <button class="vocab-word" type="button" data-word="any" data-pos="" data-def="a. 任何的
+pron. 任何">any</button> impending charges.
+Lutnick said that he did <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="believe" data-pos="" data-def="v. 相信">believe</button> Jensen Huang was <button class="vocab-word" type="button" data-word="aware" data-pos="" data-def="a. 知道的, 有觉悟的">aware</button> Megaspeed was diverting chips and that the Nvidia CEO should <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="face" data-pos="" data-def="n. 脸, 面容, 正面, 外观
+vt. 面对, 朝, 正视, 面临
+vi. 朝, 向
+ 现场可改变的控制元件">face</button> criminal charges.
+The <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button> said that decisions <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> limits on exports to <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> arose from an interagency <button class="vocab-word" type="button" data-word="effort" data-pos="" data-def="n. 努力, 成就">effort</button> to <button class="vocab-word" type="button" data-word="protect" data-pos="" data-def="vt. 防卫, 保护, 警戒
+ 庇护, 保护, 警戒">protect</button> a <button class="vocab-word" type="button" data-word="stable" data-pos="" data-def="n. 马房, 牛棚
+a. 稳定的, 安定的, 坚固的, 坚定的
+vt. 赶入马房
+vi. 被关在马厩">stable</button> relationship with <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> and the US’s AI <button class="vocab-word" type="button" data-word="advantage" data-pos="" data-def="n. 优点, 便利, 好处, 优势
+vt. 有助于">advantage</button>.
+“We’ve got a <button class="vocab-word" type="button" data-word="great" data-pos="" data-def="a. 大的, 非常的, 主要的, 重大的, 崇高的, 伟大的
+adv. 顺利地, 得意地
+n. 全部, 大人物, 大师">great</button> relationship with <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button>,” Lutnick said. “And we’re building chips for America. We’re doing a <button class="vocab-word" type="button" data-word="great" data-pos="" data-def="a. 大的, 非常的, 主要的, 重大的, 崇高的, 伟大的
+adv. 顺利地, 得意地
+n. 全部, 大人物, 大师">great</button> <button class="vocab-word" type="button" data-word="job" data-pos="" data-def="n. 工作, 零活, 职业, 事情
+vi. 做零工, 打杂, 做股票经纪, 假公济私
+vt. 代客买卖, 批发, 承包, 欺骗
+ 作业">job</button> for America.”
+Thom Tillis, a Republican senator from <button class="vocab-word" type="button" data-word="North" data-pos="" data-def="n. 北方, 北
+a. 北的, 北方的
+adv. 向北方, 在北方">North</button> Carolina, asked Lutnick <button class="vocab-word" type="button" data-word="whose" data-pos="" data-def="pron. 谁的">whose</button> decision it was to <button class="vocab-word" type="button" data-word="suspend" data-pos="" data-def="vt. 悬, 吊, 使悬浮, 暂停, 中止, 推迟
+vi. 暂停, 中止, 悬浮, 停止偿付债务
+ 暂停">suspend</button> a prohibition on subsidiaries of Chinese firms from doing <button class="vocab-word" type="button" data-word="business" data-pos="" data-def="n. 生意, 事情, 业务, 商业, 商行, 职责
+ 企业, 商业, 营业">business</button> with US companies for a <button class="vocab-word" type="button" data-word="year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">year</button>.
+“<button class="vocab-word" type="button" data-word="Whose" data-pos="" data-def="pron. 谁的">Whose</button> <button class="vocab-word" type="button" data-word="throat" data-pos="" data-def="n. 咽喉, 喉咙, 嗓音
+vt. 用喉音说, 开沟于">throat</button> should I <button class="vocab-word" type="button" data-word="choke" data-pos="" data-def="vt. 窒息, 阻塞, 噎, 抑制
+vi. 窒息, 阻塞, 噎
+n. 窒息, 噎, 阻气门">choke</button> on this <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button>?” Tillis asked.
+Lutnick replied by naming <button class="vocab-word" type="button" data-word="treasury" data-pos="" data-def="n. 国库, 宝库, 财政部, 国库券
+ 库存, 国库, 金库">treasury</button> <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button> Scott Bessent and US <button class="vocab-word" type="button" data-word="trade" data-pos="" data-def="n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风
+vi. 进行交易, 做买卖, 经商, 对换, 购物
+vt. 用...进行交换">trade</button> representative Jamieson Greer.
+“<button class="vocab-word" type="button" data-word="Secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">Secretary</button> Bessent and <button class="vocab-word" type="button" data-word="Ambassador" data-pos="" data-def="n. 大使
+ 大使, 使节, 代理">Ambassador</button> Greer are the <button class="vocab-word" type="button" data-word="trade" data-pos="" data-def="n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风
+vi. 进行交易, 做买卖, 经商, 对换, 购物
+vt. 用...进行交换">trade</button> <button class="vocab-word" type="button" data-word="team" data-pos="" data-def="n. 队, 组
+vt. 把马(牛)套在同一辆车上, 把...编成一组
+vi. 驾驶卡车, 协作">team</button>. … And they made that <button class="vocab-word" type="button" data-word="deal" data-pos="" data-def="n. 交易, 协定, 数量, 买卖, 松木板
+vi. 处理, 应付, 做生意
+vt. 分配, 发牌, 给予
+ 发牌">deal</button>,” said the <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button>.
+<button class="vocab-word" type="button" data-word="Sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">Sign</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> to TechScape
+A weekly <button class="vocab-word" type="button" data-word="dive" data-pos="" data-def="n. 潜水, 跳水
+vi. 跳水, 俯冲, 猛冲
+vt. 把...突然伸入">dive</button> in to <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> is shaping our lives
+<button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> newsletter promotion
+Warren , <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> is <button class="vocab-word" type="button" data-word="set" data-pos="" data-def="n. 日落, 同伙, 组合, 集合, 装置
+vt. 放, 安置, 放置, 设定, 使凝结, 点燃, 确定, 点缀, 使就位, 树立, 分配, 调整
+vi. 日落, 凝固, 定型, 搁住, 结果, 适合
+a. 决心的, 规定的, 故意的, 持久的, 固定的, 老套的, 准备好的
+ 设置; DOS内部命令:改变或显示分配给环境变量的值">set</button> to <button class="vocab-word" type="button" data-word="chair" data-pos="" data-def="n. 椅子, 显要的席位, 主席
+vt. 使入座, 使就任要职">chair</button> the banking <button class="vocab-word" type="button" data-word="committee" data-pos="" data-def="n. 委员会
+ 委员会">committee</button> <button class="vocab-word" type="button" data-word="next" data-pos="" data-def="n. 下一个
+a. 下一个的, 其次的, 贴近的
+adv. 然后, 下次, 次于
+ 近邻干扰">next</button> <button class="vocab-word" type="button" data-word="month" data-pos="" data-def="n. 月
+ 月">month</button>, has demanded to <button class="vocab-word" type="button" data-word="know" data-pos="" data-def="v. 知道, 了解, 认识, 确信">know</button> <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> the government allowed Jensen Huang, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> had his <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button> rocky appearance <button class="vocab-word" type="button" data-word="before" data-pos="" data-def="prep. 在...之前
+conj. 在...之前
+adv. 在前">before</button> the <button class="vocab-word" type="button" data-word="panel" data-pos="" data-def="n. 嵌板, 仪表板, 专题讨论小组, 全体陪审员
+vt. 嵌镶板">panel</button>, to <button class="vocab-word" type="button" data-word="boost" data-pos="" data-def="n. 推进, 吹捧
+vt. 推进, 提高, 宣扬, 促进">boost</button> Nvidia’s profits <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> risking national security.
+“Commerce’s <button class="vocab-word" type="button" data-word="ongoing" data-pos="" data-def="a. 前进的, 进行的, 不间断的
+n. 前进, 发展">ongoing</button> delays in addressing documented national security risks <button class="vocab-word" type="button" data-word="raise" data-pos="" data-def="n. 上升, 高地, 增高
+vt. 升起, 举起, 唤起, 提高, 使出现, 使复活, 提出, 筹集, 饲养">raise</button> <button class="vocab-word" type="button" data-word="serious" data-pos="" data-def="a. 严肃的, 认真的, 重要的, 严重的
+ 严重的">serious</button> concerns,” Warren and a bipartisan <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> of senators wrote in a <button class="vocab-word" type="button" data-word="letter" data-pos="" data-def="n. 信, 字母, 证书, 字面意义, 铅字, 学问, 出租人
+vt. 写字母于, 在...上刻字母, 用字母标明
+vi. 写印刷体字
+ 字母">letter</button> to Lutnick this <button class="vocab-word" type="button" data-word="week" data-pos="" data-def="n. 星期, 周">week</button>.
+Lutnick’s responses failed to <button class="vocab-word" type="button" data-word="alleviate" data-pos="" data-def="vt. 减轻, 使缓和">alleviate</button> the concerns of <button class="vocab-word" type="button" data-word="several" data-pos="" data-def="a. 几个的, 一些的, 各自的
+pron. 几个">several</button> <button class="vocab-word" type="button" data-word="committee" data-pos="" data-def="n. 委员会
+ 委员会">committee</button> members. Andy Kim, a Democrat from <button class="vocab-word" type="button" data-word="New" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">New</button> Jersey, called for his resignation.
+“This is <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> I heard <button class="vocab-word" type="button" data-word="today" data-pos="" data-def="n. 今天, 当今, 现在
+adv. 今天, 当今">today</button>. You and your administration has reversed national security policies, allowed <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> to <button class="vocab-word" type="button" data-word="gain" data-pos="" data-def="n. 增益, 获得, 利润, 收获, 增加
+vt. 得到, 增进, 赚到
+vi. 获利, 增加
+ 增益">gain</button> <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button> to Nvidia chips as <button class="vocab-word" type="button" data-word="long" data-pos="" data-def="a. 长的, 长久的, 冗长的, 做多头的
+vi. 渴望, 热望, 极想
+adv. 长久, 始终
+n. 长时间, 长信号, 长整型
+ 长, 长整型">long</button> as Nvidia is cutting us <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of the profits,” Kim said. “You’ve refused to <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> the <button class="vocab-word" type="button" data-word="entity" data-pos="" data-def="n. 实体, 实存物, 存在
+ 实体">entity</button> <button class="vocab-word" type="button" data-word="list" data-pos="" data-def="n. 目录, 名单, 明细表, 布条, 条纹, 列表, 序列, 数据清单
+vt. 列出, 列于表上, 记入名单内, 装布条
+vi. 列于表上
+ 列表, 序列, 数据清单">list</button> <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> for <button class="vocab-word" type="button" data-word="China" data-pos="" data-def="n. 中国, 瓷器
+a. 中国的">China</button> but for Russia … that <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> the government was investigating Megaspeed you refused to <button class="vocab-word" type="button" data-word="put" data-pos="" data-def="vt. 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, 使从事, 使受到, 驱使, 赋予
+vi. 出发, 航行, 发芽
+n. 掷, 股票出售权, 笨蛋
+a. 固定不动的
+ 发送文件">put</button> them on the <button class="vocab-word" type="button" data-word="entity" data-pos="" data-def="n. 实体, 实存物, 存在
+ 实体">entity</button> <button class="vocab-word" type="button" data-word="list" data-pos="" data-def="n. 目录, 名单, 明细表, 布条, 条纹, 列表, 序列, 数据清单
+vt. 列出, 列于表上, 记入名单内, 装布条
+vi. 列于表上
+ 列表, 序列, 数据清单">list</button>. ”
+“This is a <button class="vocab-word" type="button" data-word="disaster" data-pos="" data-def="n. 灾祸, 不幸, 彻底失败">disaster</button> and <button class="vocab-word" type="button" data-word="absolute" data-pos="" data-def="a. 绝对的, 专制的, 完全的, 独立的
+n. 绝对事物">absolute</button> failure, and I absolutely <button class="vocab-word" type="button" data-word="come" data-pos="" data-def="vi. 过来, 来, 到达, 出现, 开始
+interj. 喂">come</button> <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> of this with <button class="vocab-word" type="button" data-word="zero" data-pos="" data-def="n. 零, 零点, 零度, 无, 乌有, 最低点
+a. 零的, 没有的
+vt. 调零, 对(炮火等)作协调校正
+ 零">zero</button> <button class="vocab-word" type="button" data-word="confidence" data-pos="" data-def="n. 信心
+ 可靠">confidence</button> in your actions, and I <button class="vocab-word" type="button" data-word="call" data-pos="" data-def="n. 呼叫, 访问, 打电话, 号召, 召集, 要求
+vt. 呼叫, 召集, 打电话
+vi. 叫喊, 访问, 叫牌
+ 调用; 呼叫; DOS内部命令:在批处理文件中调用另一个批处理文件">call</button> for your resignation,” Kim said.
+A <button class="vocab-word" type="button" data-word="White" data-pos="" data-def="n. 白色, 洁白, 眼白, 白种人, 蛋白
+a. 白色的, 纯洁的, 白种的, 苍白的, 空白的, 幸运的">White</button> <button class="vocab-word" type="button" data-word="House" data-pos="" data-def="n. 房子, 住宅, 机构, 议院, 家族, 家庭
+vt. 给...房子住, 收藏
+vi. 住, 躲藏">House</button> <button class="vocab-word" type="button" data-word="official" data-pos="" data-def="n. 官员, 公务员, 职员
+a. 公务的, 官方的, 正式的">official</button> told the Reuters <button class="vocab-word" type="button" data-word="news" data-pos="" data-def="n. 新闻, 消息, 报导
+ 新闻, 消息, 新闻报导">news</button> agency: “<button class="vocab-word" type="button" data-word="President" data-pos="" data-def="n. 总统, 总裁, 董事长, (学院)院长, (大学)校长, 主管人, 主持人
+ 总经理, 董事长, 总裁">President</button> Trump maintains <button class="vocab-word" type="button" data-word="complete" data-pos="" data-def="a. 完全的, 十足的, 完成的
+vt. 完成, 完工, 使圆满">complete</button> <button class="vocab-word" type="button" data-word="confidence" data-pos="" data-def="n. 信心
+ 可靠">confidence</button> in the <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button> and his ability to <button class="vocab-word" type="button" data-word="carry" data-pos="" data-def="n. 进位, 射程, 运载
+vt. 携带, 运送, 支持, 传送, 包含
+vi. 被携带, 能达到
+ 进位; 进位数">carry</button> <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> the <button class="vocab-word" type="button" data-word="position" data-pos="" data-def="n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地
+vt. 安置, 决定...的位置
+ 位置">position</button> as the <button class="vocab-word" type="button" data-word="most" data-pos="" data-def="n. 最多, 最大
+a. 大多数的, 几乎全部的, 最多的
+adv. 最, 最多, 极其">most</button> transformative <button class="vocab-word" type="button" data-word="commerce" data-pos="" data-def="n. 商业, 商务, 贸易
+ 商业, 贸易, 商务">commerce</button> <button class="vocab-word" type="button" data-word="secretary" data-pos="" data-def="n. 秘书, 书记, 大臣
+ 秘书">secretary</button> in <button class="vocab-word" type="button" data-word="modern" data-pos="" data-def="n. 现代人, 有思想的人
+a. 现代的, 时髦的">modern</button> <button class="vocab-word" type="button" data-word="history" data-pos="" data-def="n. 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录
+ 历史记录">history</button>.”
+<button class="vocab-word" type="button" data-word="Committee" data-pos="" data-def="n. 委员会
+ 委员会">Committee</button> members had <button class="vocab-word" type="button" data-word="numerous" data-pos="" data-def="a. 很多的, 数目众多的, 多数的
+ 多数的, 甚多的">numerous</button> questions <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> <button class="vocab-word" type="button" data-word="potential" data-pos="" data-def="n. 潜在性, 可能性, 潜力, 潜能, 势, 位
+a. 有潜力的, 可能的, 潜在的">potential</button> conflicts of interests. Trump bought Nvidia shares <button class="vocab-word" type="button" data-word="worth" data-pos="" data-def="n. 价值, 财产
+a. 值...的, 值得的">worth</button> between $23m and $86m over the <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="two" data-pos="" data-def="num. 二, 二个">two</button> years, according to a BBC <button class="vocab-word" type="button" data-word="review" data-pos="" data-def="n. 检讨, 复习, 回顾, 检阅, 评论
+vt. 温习, 检讨, 评论, 再检察, 复审
+vi. 复习功课, 写评论">review</button> of government financial disclosures. Lutnick said he was <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> previously <button class="vocab-word" type="button" data-word="aware" data-pos="" data-def="a. 知道的, 有觉悟的">aware</button> that Trump held Nvidia <button class="vocab-word" type="button" data-word="stock" data-pos="" data-def="n. 树干, 祖先, 血统, 原料, 备料, 库存, 牲畜, 股票, 股份, 保留剧目
+a. 存货的, 常备的, 平凡的, 普通的, 股票的, 保留剧目的, 繁殖用的
+vt. 装把手于, 进货, 备有, 放牧
+vi. 出新芽, 备货, 囤积">stock</button>.
+Cantor Fitzgerald, the financial services <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> Lutnick <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> to be <button class="vocab-word" type="button" data-word="chair" data-pos="" data-def="n. 椅子, 显要的席位, 主席
+vt. 使入座, 使就任要职">chair</button> and CEO, holds roughly $1bn in Nvidia <button class="vocab-word" type="button" data-word="stock" data-pos="" data-def="n. 树干, 祖先, 血统, 原料, 备料, 库存, 牲畜, 股票, 股份, 保留剧目
+a. 存货的, 常备的, 平凡的, 普通的, 股票的, 保留剧目的, 繁殖用的
+vt. 装把手于, 进货, 备有, 放牧
+vi. 出新芽, 备货, 囤积">stock</button>. The <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> has stated that it has <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> <button class="vocab-word" type="button" data-word="material" data-pos="" data-def="n. 材料, 物资, 素材, 布料, 资料
+a. 物质的, 肉体的, 重要的">material</button> proprietary <button class="vocab-word" type="button" data-word="position" data-pos="" data-def="n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地
+vt. 安置, 决定...的位置
+ 位置">position</button> in Nvidia and that the majority of its Nvidia holdings are hedges for <button class="vocab-word" type="button" data-word="equity" data-pos="" data-def="n. 公平, 公正
+ 权益, 产权">equity</button> swaps executed for clients. But <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of those clients have <button class="vocab-word" type="button" data-word="significant" data-pos="" data-def="a. 重要的, 有效的, 有含义的, 暗示的, 值得注意的">significant</button> financial relationships with the chipmaker.
+Under his <button class="vocab-word" type="button" data-word="federal" data-pos="" data-def="a. 联邦的, 联合的, 同盟的
+ 联邦的, 联邦制的, 联盟的">federal</button> ethics agreement, Lutnick, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> held interests in <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> than 800 corporate entities <button class="vocab-word" type="button" data-word="worth" data-pos="" data-def="n. 价值, 财产
+a. 值...的, 值得的">worth</button> nearly $1bn, was required to divest from Cantor Fitzgerald and its affiliates by May 2025, but he did <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="complete" data-pos="" data-def="a. 完全的, 十足的, 完成的
+vt. 完成, 完工, 使圆满">complete</button> the <button class="vocab-word" type="button" data-word="process" data-pos="" data-def="n. 程序, 进行, 过程
+vt. 加工, 使...接受处理, 对...处置, 对...起诉
+a. 经加工的, 有特殊光效的
+ 进程">process</button> <button class="vocab-word" type="button" data-word="until" data-pos="" data-def="prep. 直到, 在...以前
+conj. 直到...时, 在...以前">until</button> 6 <button class="vocab-word" type="button" data-word="October" data-pos="" data-def="n. 十月">October</button> 2025, <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> he transferred his holdings to trusts benefiting his children.
+<button class="vocab-word" type="button" data-word="One" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">One</button> <button class="vocab-word" type="button" data-word="day" data-pos="" data-def="n. 天, 日子, 白天, 工作日
+ 日(一昼夜), 昼, 白天">day</button> later, a <button class="vocab-word" type="button" data-word="credit" data-pos="" data-def="n. 信用, 信任, 荣誉, 贷款, 学分
+vt. 归功于, 赞颂, 信任, 相信
+ 信用量">credit</button> filing in <button class="vocab-word" type="button" data-word="New" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">New</button> York disclosed that a <button class="vocab-word" type="button" data-word="trust" data-pos="" data-def="n. 信任, 信赖, 相信, 受托, 职责, 信心, 托拉斯
+a. 信托的, 托拉斯的
+vt. 信赖, 信任, 相信, 盼望, 赊卖给
+vi. 相信, 信赖, 依靠
+ 委托, 信任">trust</button> benefiting his children had taken <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> a <button class="vocab-word" type="button" data-word="loan" data-pos="" data-def="n. 贷款, 借出
+v. 借, 供应货款, 借给">loan</button> of an undisclosed <button class="vocab-word" type="button" data-word="amount" data-pos="" data-def="n. 总数, 总额
+vi. 总计, 等同">amount</button> from the stablecoin issuer Tether, a <button class="vocab-word" type="button" data-word="major" data-pos="" data-def="n. 主修课, 成年人, 陆军少校
+a. 主要的, 较多的, 大部分的, 成年的, 严重的
+vi. 主修
+ 主要, 主要刻度">major</button> Cantor <button class="vocab-word" type="button" data-word="client" data-pos="" data-def="n. 客户, 顾客, 委托人
+ 客户, 客户机, 客户机程序">client</button> that had lobbied for a three-year <button class="vocab-word" type="button" data-word="grace" data-pos="" data-def="n. 优雅, 风度, 慈悲, 恩惠, 体面, 赦免, 恩典, 谢恩祷告
+vt. 使优美">grace</button> <button class="vocab-word" type="button" data-word="period" data-pos="" data-def="n. 时期, 节段, 节, 句点, 学时, 周期
+a. 当时特有的, 过去某段时期的
+interj. 就是这话, 就是这么回事">period</button> under the <button class="vocab-word" type="button" data-word="Genius" data-pos="" data-def="n. 天才, 天赋, 精神, 神魔
+ 特征">Genius</button> <button class="vocab-word" type="button" data-word="Act" data-pos="" data-def="n. 行动, 行为, 幕, 法案
+vi. 行动, 表演, 假装, 见效, 表现, 担当
+vt. 扮演, 装作
+ 先进通信技术, 先进计算机工艺, 自动代码翻译技术">Act</button> , <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> Lutnick reportedly helped <button class="vocab-word" type="button" data-word="negotiate" data-pos="" data-def="vi. 商议, 谈判, 交涉
+vt. 谈妥, 转让, 处理">negotiate</button> <button class="vocab-word" type="button" data-word="before" data-pos="" data-def="prep. 在...之前
+conj. 在...之前
+adv. 在前">before</button> receiving a limited ethics waiver on 8 <button class="vocab-word" type="button" data-word="July" data-pos="" data-def="n. 七月">July</button> 2025.
+Lutnick has blamed the Biden administration for leaving “a massive <button class="vocab-word" type="button" data-word="gap" data-pos="" data-def="n. 缝隙, 缺口, 间断, 间距, 通用汇编程序
+vt. 打开缺口, 造成缝隙
+vi. 豁开
+ 通用汇编程序, 图形应用程序, 间距">gap</button>” in <button class="vocab-word" type="button" data-word="chip" data-pos="" data-def="n. 屑片, 薄片, 碎片
+vt. 削, 切, 削成碎片, 使摔倒, 凿
+vi. 削下屑片
+ 孔屑; 组件; 晶片; 芯片">chip</button> rules <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> touting a 20-<button class="vocab-word" type="button" data-word="fold" data-pos="" data-def="n. 折层, 折, 羊栏, 折痕, 信徒
+vt. 折叠, 包, 合拢, 交迭
+vi. 折叠起来, 彻底失败
+ 折叠; 合并">fold</button> <button class="vocab-word" type="button" data-word="increase" data-pos="" data-def="n. 增加, 增进, 利益
+vt. 增加, 加大
+vi. 增加, 繁殖">increase</button> in enforcement penalties, to $324m in 2025. But a <button class="vocab-word" type="button" data-word="single" data-pos="" data-def="a. 单身的, 单程的, 单一的, 个别的, 孤独的, 专一的
+n. 一个, 单打, 单程票
+vt. 选出
+vi. 击出一垒打
+ 单精度型">single</button> $300m <button class="vocab-word" type="button" data-word="civil" data-pos="" data-def="a. 市民的, 公民的, 有礼貌的
+ 公民的, 国民的, 民用的">civil</button> <button class="vocab-word" type="button" data-word="penalty" data-pos="" data-def="n. 处罚, 刑罚, 罚款, 罚球, 报应, 不利结果, 妨碍
+ 罚金(款), 违约金">penalty</button> imposed under Biden in 2023 nearly matched that <button class="vocab-word" type="button" data-word="total" data-pos="" data-def="a. 全体的, 总的, 全然的
+vt. 计算...的总和, 共计为
+vi. 合计
+n. 总数, 全体, 合计
+adv. 统统">total</button>, <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> <button class="vocab-word" type="button" data-word="two" data-pos="" data-def="num. 二, 二个">two</button> <button class="vocab-word" type="button" data-word="major" data-pos="" data-def="n. 主修课, 成年人, 陆军少校
+a. 主要的, 较多的, 大部分的, 成年的, 严重的
+vi. 主修
+ 主要, 主要刻度">major</button> cases contributing to the 2025 and 2026 figures stemmed from investigations begun under his <button class="vocab-word" type="button" data-word="predecessor" data-pos="" data-def="n. 前任, 先辈, 前身
+ 初牙, 前辈, 祖先">predecessor</button>.
+Trump <button class="vocab-word" type="button" data-word="ally" data-pos="" data-def="n. 同盟者, 同盟国, 助手
+vt. 使联盟, 使联合, 使有关系
+vi. 结盟">ally</button> Howard Lutnick <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> faced questions at <button class="vocab-word" type="button" data-word="Senate" data-pos="" data-def="n. 参议院, 立法机构, 评议会">Senate</button> hearing over personal conflicts of <button class="vocab-word" type="button" data-word="interest" data-pos="" data-def="n. 兴趣, 嗜好, 利息, 利益, 爱好, 趣味, 势力
+vt. 使感兴趣, 与...有关系">interest</button> with his <button class="vocab-word" type="button" data-word="firm" data-pos="" data-def="n. 公司, 商号
+a. 坚定的, 坚强的, 牢固的, 结实的, 坚硬的, 坚挺的, 严格的, 确定的
+vt. 使牢固, 使坚定
+vi. 变稳固, 变坚实
+adv. 稳固地">firm</button>
+Lutnick testifies to <button class="vocab-word" type="button" data-word="Senate" data-pos="" data-def="n. 参议院, 立法机构, 评议会">Senate</button> <button class="vocab-word" type="button" data-word="committee" data-pos="" data-def="n. 委员会
+ 委员会">committee</button> – <button class="vocab-word" type="button" data-word="follow" data-pos="" data-def="vt. 跟随, 沿行, 遵循, 追求
+vi. 跟随, 接着
+n. 跟随, 追随">follow</button> <button class="vocab-word" type="button" data-word="live" data-pos="" data-def="a. 活的, 生动的, 精力充沛的, 实况转播的
+vi. 活, 生存, 居住
+vt. 过着, 度过, 经历
+adv. 实况地">live</button></div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+<h3 class="article-title-zh">US商务部长因Nvidia芯片在China问题面临两</h3>
+<div class="article-content-zh">周四，美国商务部长、唐纳德·特朗普的关键盟友霍华德·卢特尼克面临一个愤怒的参议员委员会，议员们就中国获取英伟达先进人工智能芯片的途径，以及他是否做出了有利于自己家族的政策决定，对他进行了严厉质询。
+两党参议员逼问卢特尼克，为何被控向中国转运芯片的新加坡云计算公司Megaspeed没有更早被列入政府贸易黑名单。卢特尼克在听证会的大部分时间里都将该决定的责任推给了美国贸易代表。
+马萨诸塞州民主党人伊丽莎白·沃伦在开场时就指责卢特尼克出于个人利益力挺英伟达，并拒绝执行出口管制法。
+“这究竟是能力问题，还是腐败问题？”这位民主党参议员说道。
+随着65岁的亿万富翁卢特尼克在现场展现出与他在社交媒体上如出一辙的好斗姿态，听证会迅速变得紧张起来。
+委员会成员表示，卢特尼克领导下的商务部对英伟达先进AI芯片的出口管制处理不当。参议员们追问卢特尼克与英伟达首席执行官黄仁勋的关系、商务部为何直到上个月才收紧针对海外数据中心向中国企业提供算力的限制，以及为何直到11月23日才将自2024年以来一直在接受调查的Megaspeed列入美国贸易黑名单。
+卢特尼克表示，芯片一直在被走私到中国：“这就好比说毒品进不来美国一样。走私确实存在。”他还表示，他认为Megaspeed是一个“走私者”。
+来自路易斯安那州的共和党人约翰·肯尼迪对卢特尼克表示，在对华先进人工智能芯片出口限制执法上的差异“着实伤害了美国总统”，“也伤害了你的国家”。
+卢特尼克对肯尼迪的言论表示异议，将责任推给乔·拜登，并捍卫自己“非常有效”的执法。“你刚才说了一些非常过分的话，我必须对此作出回应，”卢特尼克在被叫停前说道，“这不公平，也不对。”
+民主党人和共和党人还试图弄清楚卢特尼克是何时听取关于一份机密备忘录简报的，该备忘录涉及黄与Megaspeed前首席执行官爱丽丝·黄之间的关系，一些美国官员怀疑后者与中国情报部门有联系，北京方面对这一指控予以否认。
+卢特尼克表示，他预计爱丽丝·黄和Megaspeed很快就会受到起诉。
+“他们把芯片转运到了中国，我们正在起诉他们，”卢特尼克说。他补充道，司法部也应对英伟达芯片被转运到中国的情况展开类似调查。美国司法部长托德·布兰奇在听证会后表示，他并不知道有任何即将提起的指控。
+卢特尼克表示，他不认为黄仁勋知晓Megaspeed转运芯片一事，这位英伟达首席执行官不应面临刑事指控。
+商务部长表示，有关限制对华出口的决定源于跨部门的共同努力，旨在维护与中国的稳定关系以及美国在人工智能领域的优势。
+“我们与中国有着极好的关系，”卢特尼克说。“而且我们正在为美国制造芯片。我们正在为美国出色地开展工作。”
+来自北卡罗来纳州的共和党参议员汤姆·蒂利斯询问卢特尼克，将“禁止中国企业子公司与美国公司开展业务”的禁令暂停一年的决定究竟是谁做出的。
+“在这件事上我该掐谁的脖子？”蒂利斯问道。
+卢特尼克在回答中点出了财政部长斯科特·贝森特和美国贸易代表贾米森·格里尔的名字。
+“贝森特部长和格里尔大使是贸易团队。……是他们达成了那项协议，”商务部长说。
+注册订阅 TechScape
+每周深入探讨科技如何塑造我们的生活
+简报推广之后
+定于下个月出任银行业委员会主席的沃伦要求知道，政府为何允许黄仁勋——他此前在该委员会面前的作证也遭遇了艰难局面——在危及国家安全的同时提升英伟达的利润。
+“商务部在应对有据可查的国家安全风险方面的持续拖延，引发了严重关切，”沃伦和跨党派参议员小组在本周致卢特尼克的一封信中写道。
+卢特尼克的回答未能缓解几位委员会成员的担忧。来自新泽西州的民主党人安迪·金呼吁他辞职。
+“这就是我今天听到的内容。你和你的政府逆转了国家安全政策，允许中国获取英伟达芯片，只要英伟达把一部分利润分给我们，”金说。“你不仅拒绝针对中国，也拒绝针对俄罗斯使用实体清单……甚至在政府调查 Megaspeed 时，你也拒绝将他们列入实体清单。”
+
+“这是一场灾难和彻底的失败，经过这件事，我对你的所作所为完全丧失了信心，我要求你辞职，”金说。
+
+一名白宫官员告诉路透社：“特朗普总统对这位部长及其履职能力保持完全的信心，相信他能作为现代历史上最具变革性的商务部长履行职责。”
+
+委员会成员对潜在的利益冲突提出了诸多疑问。根据英国广播公司（BBC）对政府财务披露信息的审查，特朗普在过去两年中购买了价值在 2300 万至 8600 万美元之间的英伟达股票。卢特尼克表示，他此前并不知道特朗普持有英伟达股票。
+
+卢特尼克曾担任董事长兼首席执行官的金融服务公司坎托·菲茨杰拉德（Cantor Fitzgerald）持有约 10 亿美元的英伟达股票。该公司表示，其并未持有英伟达的实质性自营头寸，其持有的大部分英伟达股份是对为客户执行的股权互换进行的对冲。但其中一些客户与这家芯片制造商存在重大的财务关联。
+根据其签署的联邦道德协议，在800多家企业实体中持有价值近10亿美元权益的卢特尼克被要求在2025年5月前剥离建达公司（Cantor Fitzgerald）及其关联公司的资产，但他直到2025年10月6日将持股转入以其子女为受益人的信托后才完成这一程序。
+一天后，纽约的一份信贷申报文件披露，其子女名下的一个信托向稳定币发行商Tether借入了一笔金额未披露的贷款。Tether是建达公司的大客户，曾游说争取《天才法案》（Genius Act）规定的三年宽限期；据报道，卢特尼克在2025年7月8日获得有限道德豁免之前曾协助进行该法案的谈判。
+卢特尼克指责拜登政府在芯片规则上留下了“巨大漏洞”，同时宣扬执法罚款增加了20倍，在2025年达到3.24亿美元。但拜登执政期间于2023年开出的一笔3亿美元的单项民事罚款就几乎追平了这一总额，而且为2025年和2026年数据做出贡献的两起重大案件均源自其前任任内启动的调查。
+特朗普盟友霍华德·卢特尼克在参议院听证会上也面临关于其个人与旗下公司存在利益冲突的质询
+卢特尼克向参议院委员会作证——实时追踪报道</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">divert — v. 使转移，使转向</span>
+<span class="vocab-item">enforce — v. 执行，实施</span></div></div>
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+<h3 class="article-title-zh">US商务部长因Nvidia芯片在China问题面临两</h3>
+<div class="article-content-zh">周四，美国商务部长、唐纳德·特朗普的关键盟友霍华德·卢特尼克面临一个愤怒的参议员委员会，议员们就中国获取英伟达先进人工智能芯片的途径，以及他是否做出了有利于自己家族的政策决定，对他进行了严厉质询。
+两党参议员逼问卢特尼克，为何被控向中国转运芯片的新加坡云计算公司Megaspeed没有更早被列入政府贸易黑名单。卢特尼克在听证会的大部分时间里都将该决定的责任推给了美国贸易代表。
+马萨诸塞州民主党人伊丽莎白·沃伦在开场时就指责卢特尼克出于个人利益力挺英伟达，并拒绝执行出口管制法。
+“这究竟是能力问题，还是腐败问题？”这位民主党参议员说道。
+随着65岁的亿万富翁卢特尼克在现场展现出与他在社交媒体上如出一辙的好斗姿态，听证会迅速变得紧张起来。
+委员会成员表示，卢特尼克领导下的商务部对英伟达先进AI芯片的出口管制处理不当。参议员们追问卢特尼克与英伟达首席执行官黄仁勋的关系、商务部为何直到上个月才收紧针对海外数据中心向中国企业提供算力的限制，以及为何直到11月23日才将自2024年以来一直在接受调查的Megaspeed列入美国贸易黑名单。
+卢特尼克表示，芯片一直在被走私到中国：“这就好比说毒品进不来美国一样。走私确实存在。”他还表示，他认为Megaspeed是一个“走私者”。
+来自路易斯安那州的共和党人约翰·肯尼迪对卢特尼克表示，在对华先进人工智能芯片出口限制执法上的差异“着实伤害了美国总统”，“也伤害了你的国家”。
+卢特尼克对肯尼迪的言论表示异议，将责任推给乔·拜登，并捍卫自己“非常有效”的执法。“你刚才说了一些非常过分的话，我必须对此作出回应，”卢特尼克在被叫停前说道，“这不公平，也不对。”
+民主党人和共和党人还试图弄清楚卢特尼克是何时听取关于一份机密备忘录简报的，该备忘录涉及黄与Megaspeed前首席执行官爱丽丝·黄之间的关系，一些美国官员怀疑后者与中国情报部门有联系，北京方面对这一指控予以否认。
+卢特尼克表示，他预计爱丽丝·黄和Megaspeed很快就会受到起诉。
+“他们把芯片转运到了中国，我们正在起诉他们，”卢特尼克说。他补充道，司法部也应对英伟达芯片被转运到中国的情况展开类似调查。美国司法部长托德·布兰奇在听证会后表示，他并不知道有任何即将提起的指控。
+卢特尼克表示，他不认为黄仁勋知晓Megaspeed转运芯片一事，这位英伟达首席执行官不应面临刑事指控。
+商务部长表示，有关限制对华出口的决定源于跨部门的共同努力，旨在维护与中国的稳定关系以及美国在人工智能领域的优势。
+“我们与中国有着极好的关系，”卢特尼克说。“而且我们正在为美国制造芯片。我们正在为美国出色地开展工作。”
+来自北卡罗来纳州的共和党参议员汤姆·蒂利斯询问卢特尼克，将“禁止中国企业子公司与美国公司开展业务”的禁令暂停一年的决定究竟是谁做出的。
+“在这件事上我该掐谁的脖子？”蒂利斯问道。
+卢特尼克在回答中点出了财政部长斯科特·贝森特和美国贸易代表贾米森·格里尔的名字。
+“贝森特部长和格里尔大使是贸易团队。……是他们达成了那项协议，”商务部长说。
+注册订阅 TechScape
+每周深入探讨科技如何塑造我们的生活
+简报推广之后
+定于下个月出任银行业委员会主席的沃伦要求知道，政府为何允许黄仁勋——他此前在该委员会面前的作证也遭遇了艰难局面——在危及国家安全的同时提升英伟达的利润。
+“商务部在应对有据可查的国家安全风险方面的持续拖延，引发了严重关切，”沃伦和跨党派参议员小组在本周致卢特尼克的一封信中写道。
+卢特尼克的回答未能缓解几位委员会成员的担忧。来自新泽西州的民主党人安迪·金呼吁他辞职。
+“这就是我今天听到的内容。你和你的政府逆转了国家安全政策，允许中国获取英伟达芯片，只要英伟达把一部分利润分给我们，”金说。“你不仅拒绝针对中国，也拒绝针对俄罗斯使用实体清单……甚至在政府调查 Megaspeed 时，你也拒绝将他们列入实体清单。”
+
+“这是一场灾难和彻底的失败，经过这件事，我对你的所作所为完全丧失了信心，我要求你辞职，”金说。
+
+一名白宫官员告诉路透社：“特朗普总统对这位部长及其履职能力保持完全的信心，相信他能作为现代历史上最具变革性的商务部长履行职责。”
+
+委员会成员对潜在的利益冲突提出了诸多疑问。根据英国广播公司（BBC）对政府财务披露信息的审查，特朗普在过去两年中购买了价值在 2300 万至 8600 万美元之间的英伟达股票。卢特尼克表示，他此前并不知道特朗普持有英伟达股票。
+
+卢特尼克曾担任董事长兼首席执行官的金融服务公司坎托·菲茨杰拉德（Cantor Fitzgerald）持有约 10 亿美元的英伟达股票。该公司表示，其并未持有英伟达的实质性自营头寸，其持有的大部分英伟达股份是对为客户执行的股权互换进行的对冲。但其中一些客户与这家芯片制造商存在重大的财务关联。
+根据其签署的联邦道德协议，在800多家企业实体中持有价值近10亿美元权益的卢特尼克被要求在2025年5月前剥离建达公司（Cantor Fitzgerald）及其关联公司的资产，但他直到2025年10月6日将持股转入以其子女为受益人的信托后才完成这一程序。
+一天后，纽约的一份信贷申报文件披露，其子女名下的一个信托向稳定币发行商Tether借入了一笔金额未披露的贷款。Tether是建达公司的大客户，曾游说争取《天才法案》（Genius Act）规定的三年宽限期；据报道，卢特尼克在2025年7月8日获得有限道德豁免之前曾协助进行该法案的谈判。
+卢特尼克指责拜登政府在芯片规则上留下了“巨大漏洞”，同时宣扬执法罚款增加了20倍，在2025年达到3.24亿美元。但拜登执政期间于2023年开出的一笔3亿美元的单项民事罚款就几乎追平了这一总额，而且为2025年和2026年数据做出贡献的两起重大案件均源自其前任任内启动的调查。
+特朗普盟友霍华德·卢特尼克在参议院听证会上也面临关于其个人与旗下公司存在利益冲突的质询
+卢特尼克向参议院委员会作证——实时追踪报道</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">divert — v. 使转移，使转向</span>
+<span class="vocab-item">enforce — v. 执行，实施</span></div></div>
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-18 09:20</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>
