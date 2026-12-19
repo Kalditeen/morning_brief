@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月19日 周六 · BBC News (科技)">
+<meta property="og:description" content="We have never seen this many cyber-attacks. This is why they&#x27;re happening">
+<meta property="og:type" content="article">
+<title>BBC News (科技) | 2026年12月19日 周六</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月19日 周六 · BBC News (科技)</p>
+<a class="back-link" href="2026-12-19.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">BBC News (科技)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">We have <button class="vocab-word" type="button" data-word="never" data-pos="" data-def="adv. 从不, 决不, 不曾
+ 永不, 决不, 从来没有">never</button> seen this <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> cyber-attacks. This is <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> they&#x27;re happening</h2>
+<img class="article-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">A <button class="vocab-word" type="button" data-word="sample" data-pos="" data-def="n. 样品, 范例, 样本
+vt. 抽样, 尝试
+ 示例, 字样">sample</button> of <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of the organisations that have been affected by confirmed cyber-attacks <button class="vocab-word" type="button" data-word="since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">since</button> 1 <button class="vocab-word" type="button" data-word="November" data-pos="" data-def="n. 十一月">November</button>
+<button class="vocab-word" type="button" data-word="Take" data-pos="" data-def="vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费
+vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产
+n. 拿, 取, 收成, 奏效">Take</button> a <button class="vocab-word" type="button" data-word="look" data-pos="" data-def="n. 一看, 神色, 样子, 面容
+vi. 看, 注意, 朝着, 显得
+vt. 打量, 看上去与...一样, 以眼色(或脸色)显示, 期待">look</button> at the <button class="vocab-word" type="button" data-word="image" data-pos="" data-def="n. 影像, 肖像, 想象, 图像, 形象, 翻版
+vt. 作...的像, 反映, 想象, 象征
+n. 图像
+ 图象">image</button> <button class="vocab-word" type="button" data-word="above" data-pos="" data-def="prep. 在上方, 超出
+adv. 在上面
+a. 上述的, 上面的">above</button>. <button class="vocab-word" type="button" data-word="Each" data-pos="" data-def="a. 每个, 每一
+adv. 每个
+pron. 每个, 个人, 各自">Each</button> <button class="vocab-word" type="button" data-word="logo" data-pos="" data-def="n. 连合活字, 商标, 徽标
+ 徽标">logo</button> is from an organisation that&#x27;s been affected by a cyber-attack <button class="vocab-word" type="button" data-word="since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">since</button> the <button class="vocab-word" type="button" data-word="start" data-pos="" data-def="n. 惊起, 出发, 开端, 起点, 吃惊, 有利条件
+vi. 开始, 出发, 启动, 跳起, 吃惊, 出现, 松动, 脱落, 起价, 参赛
+vt. 使惊起, 开动, 发动, 启动, 开始, 创办, 提议, 使松动, 使脱落, 起用
+ 起始">start</button> of <button class="vocab-word" type="button" data-word="November" data-pos="" data-def="n. 十一月">November</button>.
+It seems <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> <button class="vocab-word" type="button" data-word="sector" data-pos="" data-def="n. 扇形, 部门, 部分, 函数尺, 象限仪, 段, 区段
+vt. 把...分成扇形
+ 扇面; 扇区; 段; 区段">sector</button> is <button class="vocab-word" type="button" data-word="safe" data-pos="" data-def="n. 保险箱, 冷藏室
+a. 安全的, 可靠的, 平安的, 稳健的, 有把握的">safe</button> in <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> is an <button class="vocab-word" type="button" data-word="unprecedented" data-pos="" data-def="a. 空前的
+ 空前的, 无前例的">unprecedented</button> global <button class="vocab-word" type="button" data-word="surge" data-pos="" data-def="n. 巨涌, 汹涌, 澎湃
+vi. 汹涌, 澎湃, 颠簸, 猛冲, 突然放松
+vt. 使汹涌奔腾, 急放
+ 电压尖峰">surge</button> in hacks.
+<button class="vocab-word" type="button" data-word="Crucial" data-pos="" data-def="a. 决定性的, 重要的, 严厉的
+ 十字形的; 决断的, 定局的">Crucial</button> government services, including the UK&#x27;s <button class="vocab-word" type="button" data-word="Department" data-pos="" data-def="n. 部门, 系, 机关
+ 部, 科">Department</button> for <button class="vocab-word" type="button" data-word="Work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">Work</button> and Pensions (DWP), have been <button class="vocab-word" type="button" data-word="hit" data-pos="" data-def="n. 打击, 打, 冲撞, 讽刺
+vt. 打, 打击, 碰撞, 打中, 袭击, 偶然碰上
+vi. 打, 打中, 打击, 碰撞, 偶然碰上
+ 击中; 找到; 瞬时打扰">hit</button>.
+So have <button class="vocab-word" type="button" data-word="big" data-pos="" data-def="a. 大的, 重要的
+adv. 大量地">big</button> brands , <button class="vocab-word" type="button" data-word="travel" data-pos="" data-def="n. 旅行, 游历, 行进
+vi. 旅行, 行进, 移动, 被传播
+vt. 旅行, 通过, 使移动">travel</button> and <button class="vocab-word" type="button" data-word="transport" data-pos="" data-def="n. 运输, 运输工具, 激动, 狂喜, 流放犯
+vt. 传送, 运输, 流放
+ 传送">transport</button> firms, financial and <button class="vocab-word" type="button" data-word="medical" data-pos="" data-def="n. 医生, 体格检查
+a. 医学的, 内科的, 药的">medical</button> organisations and <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> cyber-security companies, with varying amounts of <button class="vocab-word" type="button" data-word="damage" data-pos="" data-def="n. 损害, 伤害
+v. 损害">damage</button>, disruption or <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> stolen from them or their suppliers.
+The Information Commission&#x27;s <button class="vocab-word" type="button" data-word="Office" data-pos="" data-def="n. 办公室, 部, 公职, 职责
+ 办公室">Office</button> (ICO) says it is <button class="vocab-word" type="button" data-word="set" data-pos="" data-def="n. 日落, 同伙, 组合, 集合, 装置
+vt. 放, 安置, 放置, 设定, 使凝结, 点燃, 确定, 点缀, 使就位, 树立, 分配, 调整
+vi. 日落, 凝固, 定型, 搁住, 结果, 适合
+a. 决心的, 规定的, 故意的, 持久的, 固定的, 老套的, 准备好的
+ 设置; DOS内部命令:改变或显示分配给环境变量的值">set</button> to <button class="vocab-word" type="button" data-word="receive" data-pos="" data-def="vt. 收到, 接到, 得到, 接待, 迎接, 承受
+vi. 收到, 会客
+ 接收">receive</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> reports of cyber incidents in 2026 than <button class="vocab-word" type="button" data-word="ever" data-pos="" data-def="adv. 曾经, 究竟, 永远">ever</button> <button class="vocab-word" type="button" data-word="before" data-pos="" data-def="prep. 在...之前
+conj. 在...之前
+adv. 在前">before</button>.
+It said in the months leading <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> to <button class="vocab-word" type="button" data-word="September" data-pos="" data-def="n. 九月">September</button>, it received 3,270 reports - <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> 49 <button class="vocab-word" type="button" data-word="less" data-pos="" data-def="n. 较少, 较小
+a. 少的, 小的
+adv. 较少, 较小, 较差
+ 最低成本估算与调度法">less</button> than the <button class="vocab-word" type="button" data-word="record" data-pos="" data-def="n. 记录, 履历, 档案, 审判记录, 最高纪录, 唱片
+vt. 记录, 记载, 标明, 将...录音
+vi. 记录, 录音, 可被录音
+a. 创纪录的
+ 录制, 记录">record</button> <button class="vocab-word" type="button" data-word="high" data-pos="" data-def="n. 高度, 高处
+a. 高的, 高级的, 主要的, 高尚的, 高原的, 高音的, 昂贵的, 傲慢的
+adv. 高度地, 奢侈地">high</button> for a <button class="vocab-word" type="button" data-word="full" data-pos="" data-def="n. 全部, 完整
+a. 充满的, 完全的, 丰富的, 完美的, 丰满的, 详尽的
+adv. 完全地, 整整, 十分
+vt. 把(衣服等)缝得宽松, 漂洗
+ 完整">full</button> <button class="vocab-word" type="button" data-word="year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">year</button>, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> was recorded in 2023.
+Ian Hulme, <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> director of cyber at the ICO, told BBC <button class="vocab-word" type="button" data-word="Radio" data-pos="" data-def="n. 无线电, 收音机, 无线电报, 无线电广播, 无线电台
+v. 用无线电发送">Radio</button> 4&#x27;s PM <button class="vocab-word" type="button" data-word="programme" data-pos="" data-def="n. 节目, 节目单, 程序, 纲要, 大纲, 计划
+vt. 规划, 拟...计划
+vi. 安排节目, 编程序">programme</button> the figures were &quot;a wake-up <button class="vocab-word" type="button" data-word="call" data-pos="" data-def="n. 呼叫, 访问, 打电话, 号召, 召集, 要求
+vt. 呼叫, 召集, 打电话
+vi. 叫喊, 访问, 叫牌
+ 调用; 呼叫; DOS内部命令:在批处理文件中调用另一个批处理文件">call</button> for organisations&quot;.
+&quot;It&#x27;s showing businesses that cyber resilience is <button class="vocab-word" type="button" data-word="key" data-pos="" data-def="n. 钥匙, 键, 解答, 关键, 要害, 基调, 线索, 答案, 暗礁
+vt. 调音, 锁上, 提供线索
+vi. 使用钥匙
+ 键, 密钥">key</button>, cyber attacks are escalating in <button class="vocab-word" type="button" data-word="scale" data-pos="" data-def="n. 刻度, 衡量, 比例, 比例尺, 数值范围, 等级, 规模, 天平, 秤, 鳞, 积垢
+vt. 依比例决定, 攀登, 测量, 绘制, 刮鳞, 使生垢, 过秤
+vi. 剥落, 生水垢, 重量为, 攀登, 衡量
+ 刻度">scale</button> and frequency,&quot; he said.
+He added that it <button class="vocab-word" type="button" data-word="means" data-pos="" data-def="n. 方法, 手段, 工具, 财产, 收入
+ 方法, 手段, 工具; 意谓">means</button> &quot;<button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> organisation can <button class="vocab-word" type="button" data-word="assume" data-pos="" data-def="vt. 假定, 承担, 呈现
+vi. 装腔作势, 僭越">assume</button> it won&#x27;t <button class="vocab-word" type="button" data-word="fall" data-pos="" data-def="n. 落下, 瀑布, 采伐量, 下降, 落差, 降低, 堕落, 秋天
+vi. 倒下, 落下, 来临, 失守, 阵亡, 下跌, 减弱, 倾斜, 垮台, 轮到, 变成, 降低
+a. 秋天的">fall</button> <button class="vocab-word" type="button" data-word="victim" data-pos="" data-def="n. 受害人, 牺牲者, 牺牲品
+ 受害人, 被害人, 遭难者">victim</button> to an <button class="vocab-word" type="button" data-word="attack" data-pos="" data-def="n. 攻击, 抨击
+vt. 攻击, 抨击, 动手干
+vi. 攻击">attack</button>&quot;.
+<button class="vocab-word" type="button" data-word="Meanwhile" data-pos="" data-def="n. 其时, 其间
+adv. 同时, 于此时">Meanwhile</button>, podcaster Patrick <button class="vocab-word" type="button" data-word="Gray" data-pos="" data-def="n. 灰色, 暗淡
+a. 灰色的, 灰白的, 面色苍白的, 年老的, 老练的, 阴沉的
+v. (使)变灰色">Gray</button> said on his latest Risky <button class="vocab-word" type="button" data-word="Business" data-pos="" data-def="n. 生意, 事情, 业务, 商业, 商行, 职责
+ 企业, 商业, 营业">Business</button> <button class="vocab-word" type="button" data-word="show" data-pos="" data-def="n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相
+vt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领
+vi. 露面, 显现, 演出
+ 显示">show</button> he had &quot;<button class="vocab-word" type="button" data-word="never" data-pos="" data-def="adv. 从不, 决不, 不曾
+ 永不, 决不, 从来没有">never</button> seen <button class="vocab-word" type="button" data-word="anything" data-pos="" data-def="pron. 任何事">anything</button> <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> this in my 25 years of reporting on cyber-security&quot;.
+&quot;I <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> <button class="vocab-word" type="button" data-word="keep" data-pos="" data-def="n. 生计, 维持, 保持
+vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐
+vi. 保持, 继续不断">keep</button> rubbing my eyes. It&#x27;s <button class="vocab-word" type="button" data-word="never" data-pos="" data-def="adv. 从不, 决不, 不曾
+ 永不, 决不, 从来没有">never</button> got to a <button class="vocab-word" type="button" data-word="point" data-pos="" data-def="n. 点, 小数点, 标点, 地点, 要点, 特点, 尖端, 分数, 得分, 穴位
+vt. 弄尖, 强调, 指出, 加标点于, 瞄准
+vi. 指, 指向, 表明">point</button> <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> I can&#x27;t <button class="vocab-word" type="button" data-word="keep" data-pos="" data-def="n. 生计, 维持, 保持
+vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐
+vi. 保持, 继续不断">keep</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> with what&#x27;s going on <button class="vocab-word" type="button" data-word="until" data-pos="" data-def="prep. 直到, 在...以前
+conj. 直到...时, 在...以前">until</button> <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button>,&quot; he said.
+So <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> has happened to <button class="vocab-word" type="button" data-word="explain" data-pos="" data-def="v. 解释, 说明">explain</button> this <button class="vocab-word" type="button" data-word="surge" data-pos="" data-def="n. 巨涌, 汹涌, 澎湃
+vi. 汹涌, 澎湃, 颠簸, 猛冲, 突然放松
+vt. 使汹涌奔腾, 急放
+ 电压尖峰">surge</button>?
+The <button class="vocab-word" type="button" data-word="main" data-pos="" data-def="n. 主要部分, 干线, 体力, 力量, 主群组
+a. 主要的, 重要的, 全力的
+ 主群组">main</button> <button class="vocab-word" type="button" data-word="reason" data-pos="" data-def="n. 理由, 原因, 理智, 道理, 前提, 理性
+vt. 说服, 推论, 辩论
+vi. 推论, 劝说, 思考">reason</button> appears to be the arrival of a <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> powerful AI hacking <button class="vocab-word" type="button" data-word="tool" data-pos="" data-def="n. 工具, 机床, 傀儡
+vt. 用工具加工
+vi. 使用工具">tool</button>: Artex.
+<button class="vocab-word" type="button" data-word="There" data-pos="" data-def="adv. 在那里">There</button> have been growing fears this <button class="vocab-word" type="button" data-word="year" data-pos="" data-def="n. 年, 年度, 年龄
+ 年度">year</button> that ever-more powerful AI systems will supercharge hacking.
+Artex appears to be the <button class="vocab-word" type="button" data-word="first" data-pos="" data-def="adv. 首先, 第一, 优先
+a. 第一的
+num. 第一
+n. 开始, 第一">first</button> <button class="vocab-word" type="button" data-word="tool" data-pos="" data-def="n. 工具, 机床, 傀儡
+vt. 用工具加工
+vi. 使用工具">tool</button> <button class="vocab-word" type="button" data-word="where" data-pos="" data-def="adv. 在哪里
+pron. 哪里
+n. 地点">where</button> that hypothetical <button class="vocab-word" type="button" data-word="risk" data-pos="" data-def="n. 冒险, 危险, 保险额
+vt. 冒...的危险, 冒险干">risk</button> has <button class="vocab-word" type="button" data-word="become" data-pos="" data-def="vi. 变成, 变得
+vt. 适合">become</button> <button class="vocab-word" type="button" data-word="real" data-pos="" data-def="a. 真的, 真实的, 实际的, 实在的, 不动(产)的, 实数的
+n. 实数, 现实
+adv. 真正地">real</button>.
+It allows low-skilled users to <button class="vocab-word" type="button" data-word="turn" data-pos="" data-def="n. 转弯, 转动, 旋转, 翻转, 一圈, 顺次, 改动, 变化, 性格, 特色, 形状, 转折
+vt. 使旋转, 转弯, 转动, 使转向, 驱赶, 阻挡, 兑换, 改写, 使作对, 绕过, 使流通
+vi. 转动, 转弯, 转向, 翻转, 回转, 改变, 转身, 变成, 变质, 晕眩, 易脱手">turn</button> a chatbot into a persistent hacker <button class="vocab-word" type="button" data-word="capable" data-pos="" data-def="a. 有能力的, 能的, 能干的">capable</button> of carrying <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> automated cyber-attacks with <button class="vocab-word" type="button" data-word="little" data-pos="" data-def="n. 一点点, 少许, 一会儿, 短时间
+a. 小的, 很少的, 幼小的, 琐碎的, 短暂的, 矮小的
+adv. 很少, 稍微, 完全不">little</button> <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> <button class="vocab-word" type="button" data-word="oversight" data-pos="" data-def="n. 勘漏, 失察, 失败, 照料
+ 监督权">oversight</button>.
+The <button class="vocab-word" type="button" data-word="software" data-pos="" data-def="n. 软件
+ 软设备">software</button> was <button class="vocab-word" type="button" data-word="first" data-pos="" data-def="adv. 首先, 第一, 优先
+a. 第一的
+num. 第一
+n. 开始, 第一">first</button> shared <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button> in <button class="vocab-word" type="button" data-word="July" data-pos="" data-def="n. 七月">July</button> 2026 by a developer using the username <button class="vocab-word" type="button" data-word="Autumn" data-pos="" data-def="n. 秋天, 成熟期">Autumn</button>-27.
+It was designed to <button class="vocab-word" type="button" data-word="help" data-pos="" data-def="n. 帮忙, 帮助者, 补救办法, 有益的东西
+vt. 帮助, 帮忙, 接济, 治疗, 款待
+vi. 有用, 救命, 招待
+ 帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序">help</button> security experts <button class="vocab-word" type="button" data-word="bolster" data-pos="" data-def="n. 支持, 长枕
+vt. 支持, 支撑">bolster</button> their <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button> systems, but criminals quickly downloaded it in their thousands to <button class="vocab-word" type="button" data-word="launch" data-pos="" data-def="n. 下水, 汽艇, 发射
+vt. 使下水, 发射, 发动
+vi. 起飞, 下水, 投入, 开始">launch</button> real-world attacks.
+A <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> has been hacked and my <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> has been stolen - <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> should I do?
+Hacks targeting <button class="vocab-word" type="button" data-word="South" data-pos="" data-def="n. 南方, 南
+a. 南的, 向南的
+adv. 在南方
+vi. 转向南方">South</button> Korean banks linked to the <button class="vocab-word" type="button" data-word="tool" data-pos="" data-def="n. 工具, 机床, 傀儡
+vt. 用工具加工
+vi. 使用工具">tool</button> prompted its creator to <button class="vocab-word" type="button" data-word="take" data-pos="" data-def="vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费
+vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产
+n. 拿, 取, 收成, 奏效">take</button> it offline in <button class="vocab-word" type="button" data-word="October" data-pos="" data-def="n. 十月">October</button>.
+The Chinese <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> that <button class="vocab-word" type="button" data-word="Autumn" data-pos="" data-def="n. 秋天, 成熟期">Autumn</button>-27 works for has <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> <button class="vocab-word" type="button" data-word="put" data-pos="" data-def="vt. 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, 使从事, 使受到, 驱使, 赋予
+vi. 出发, 航行, 发芽
+n. 掷, 股票出售权, 笨蛋
+a. 固定不动的
+ 发送文件">put</button> Artex <button class="vocab-word" type="button" data-word="behind" data-pos="" data-def="adv. 在后地
+prep. 在...背后">behind</button> a paywall with checks to <button class="vocab-word" type="button" data-word="prevent" data-pos="" data-def="v. 预防, 防止, 阻止, 妨碍">prevent</button> <button class="vocab-word" type="button" data-word="abuse" data-pos="" data-def="n. 滥用, 虐待, 恶习, 辱骂
+vt. 滥用, 辱骂, 虐待">abuse</button>.
+Working versions <button class="vocab-word" type="button" data-word="remain" data-pos="" data-def="vi. 保持, 逗留, 剩余
+ 停留, 居住, 继续">remain</button> freely <button class="vocab-word" type="button" data-word="available" data-pos="" data-def="a. 可利用的, 可获得的, 有效的
+ 有效的, 可得的">available</button> <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button> <button class="vocab-word" type="button" data-word="alongside" data-pos="" data-def="adv. 在旁边, 靠拢着
+prep. 在...旁边, 与...在一起">alongside</button> dozens of <button class="vocab-word" type="button" data-word="similar" data-pos="" data-def="a. 相似的, 类似的
+n. 相似的东西">similar</button> copycat programs <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> referred to as Agentic Offensive Frameworks (AOFs).
+&quot;We&#x27;ve seen a <button class="vocab-word" type="button" data-word="clear" data-pos="" data-def="a. 清楚的, 明确的, 澄清的
+adv. 清晰地
+vt. 澄清, 清除障碍
+vi. 放晴, 变清澈
+n. 空隙
+ 清除">clear</button> <button class="vocab-word" type="button" data-word="jump" data-pos="" data-def="n. 跳跃, 跳动, 暴涨, 惊跳
+vt. 跳跃, 跃过, 突升, 使跳跃
+vi. 跳跃, 跳, 跳动, 暴涨
+ 转移, 跳转">jump</button> in <button class="vocab-word" type="button" data-word="attack" data-pos="" data-def="n. 攻击, 抨击
+vt. 攻击, 抨击, 动手干
+vi. 攻击">attack</button> <button class="vocab-word" type="button" data-word="volume" data-pos="" data-def="n. 册, 卷, 体积, 容量, 大量, 许多, 份量, 音量
+vi. 成团卷起
+vt. 把...收集成卷
+a. 大量的
+ 卷">volume</button> and <button class="vocab-word" type="button" data-word="velocity" data-pos="" data-def="n. 速度, 迅速
+ 速度">velocity</button> over the <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> 30 days,&quot; says Snehal Antani, CEO of cyber-security <button class="vocab-word" type="button" data-word="firm" data-pos="" data-def="n. 公司, 商号
+a. 坚定的, 坚强的, 牢固的, 结实的, 坚硬的, 坚挺的, 严格的, 确定的
+vt. 使牢固, 使坚定
+vi. 变稳固, 变坚实
+adv. 稳固地">firm</button> <button class="vocab-word" type="button" data-word="Horizon" data-pos="" data-def="n. 地平线, 眼界, (天)视地平">Horizon</button>3.
+He said <button class="vocab-word" type="button" data-word="what" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">what</button> <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> to <button class="vocab-word" type="button" data-word="take" data-pos="" data-def="vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费
+vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产
+n. 拿, 取, 收成, 奏效">take</button> a skilled hacker days or weeks &quot;is <button class="vocab-word" type="button" data-word="now" data-pos="" data-def="adv. 现在, 刚才, 目前
+n. 现在
+a. 现在的
+conj. 由于">now</button> happening in hours&quot;.
+&quot;Frameworks <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> Artex <button class="vocab-word" type="button" data-word="let" data-pos="" data-def="vt. 让, 假设, 出租, 排放, 妨碍
+vi. 出租, 被承包
+n. 出租屋, 障碍">let</button> a <button class="vocab-word" type="button" data-word="single" data-pos="" data-def="a. 单身的, 单程的, 单一的, 个别的, 孤独的, 专一的
+n. 一个, 单打, 单程票
+vt. 选出
+vi. 击出一垒打
+ 单精度型">single</button> <button class="vocab-word" type="button" data-word="actor" data-pos="" data-def="n. 男演员, 行动者
+ 作用物, 反应物">actor</button> <button class="vocab-word" type="button" data-word="stand" data-pos="" data-def="n. 站立, 站住, 停顿, 讲台, 看台, 立场, 法院证人席
+vi. 站, 立, 坐落, 停滞, 位于, 坚持, 维持原状
+vt. 忍受, 使站立, 抵挡">stand</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> fleets of agents with <button class="vocab-word" type="button" data-word="almost" data-pos="" data-def="adv. 几乎, 差不多">almost</button> <button class="vocab-word" type="button" data-word="no" data-pos="" data-def="n. 不, 拒绝, 否决票
+a. 没有, 不是, 绝非
+adv. 不">no</button> <button class="vocab-word" type="button" data-word="further" data-pos="" data-def="a. 更远的, 此外的, 更多的
+vt. 促进, 增进, 助长
+adv. 更进一步地, 更远地, 此外">further</button> <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> <button class="vocab-word" type="button" data-word="input" data-pos="" data-def="n. 输入, 输入电路
+vt. 输入
+ 输入">input</button> <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> the <button class="vocab-word" type="button" data-word="initial" data-pos="" data-def="n. 字首, 首字母
+a. 开始的, 最初的, 字首的
+vt. 用姓名的首字母签名">initial</button> <button class="vocab-word" type="button" data-word="goal" data-pos="" data-def="n. 目标, 终点, 得分, 球门, 守门员
+vi. 攻门, 射门得分">goal</button> is <button class="vocab-word" type="button" data-word="set" data-pos="" data-def="n. 日落, 同伙, 组合, 集合, 装置
+vt. 放, 安置, 放置, 设定, 使凝结, 点燃, 确定, 点缀, 使就位, 树立, 分配, 调整
+vi. 日落, 凝固, 定型, 搁住, 结果, 适合
+a. 决心的, 规定的, 故意的, 持久的, 固定的, 老套的, 准备好的
+ 设置; DOS内部命令:改变或显示分配给环境变量的值">set</button>,&quot; he said.
+<button class="vocab-word" type="button" data-word="What" data-pos="" data-def="pron. 什么
+interj. 怎么, 多么
+a. 什么的
+adv. 到什么程度">What</button> makes AOFs so <button class="vocab-word" type="button" data-word="potent" data-pos="" data-def="a. 有力的, 有说服力的, 有效的
+ 有力的, 有性交能力的">potent</button> isn&#x27;t their hacking <button class="vocab-word" type="button" data-word="skill" data-pos="" data-def="n. 技术, 技巧, 技能, 熟练, 熟练工人
+ 技能">skill</button> - it&#x27;s their <button class="vocab-word" type="button" data-word="speed" data-pos="" data-def="n. 速率, 速度, 迅速
+vi. 加速, 超速, 快进
+vt. 快速传送, 促进, 使加速
+ 中央处理机速度设置程序">speed</button> and persistence.
+Acting independently, they can simultaneously <button class="vocab-word" type="button" data-word="test" data-pos="" data-def="n. 测试, 试验, 化验, 检验, 考验, 甲壳
+vt. 测试, 试验, 化验
+vi. 接受测验, 进行测试">test</button> <button class="vocab-word" type="button" data-word="multiple" data-pos="" data-def="n. 倍数, 并联
+a. 多样的, 许多的, 多功能的">multiple</button> <button class="vocab-word" type="button" data-word="potential" data-pos="" data-def="n. 潜在性, 可能性, 潜力, 潜能, 势, 位
+a. 有潜力的, 可能的, 潜在的">potential</button> vulnerabilities in <button class="vocab-word" type="button" data-word="case" data-pos="" data-def="n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子
+vt. 装箱, 包盖">case</button> <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> of them allows <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button> to a computer server.
+<button class="vocab-word" type="button" data-word="One" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">One</button> cyber-attack responder, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> sits in high-level UK meetings <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the cyber-threat, told me fending <button class="vocab-word" type="button" data-word="off" data-pos="" data-def="a. 关着的, 不再生效的, 处于...境况的, 休假的, 空闲的
+adv. 走开, ...掉, ...下, 休息, 出发, 隔断
+prep. 离开, 脱落, 不在从事......, 在...之外
+vi. 离开, 滚开
+vt. 杀死
+n. 关闭状态
+ 关闭, 清屏命令">off</button> an Artex <button class="vocab-word" type="button" data-word="attack" data-pos="" data-def="n. 攻击, 抨击
+vt. 攻击, 抨击, 动手干
+vi. 攻击">attack</button> is <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> &quot;having a <button class="vocab-word" type="button" data-word="punch" data-pos="" data-def="n. 打洞器, 钻孔机, 冲压机, 冲床, 潘趣酒
+vt. 以拳重击, 开洞, 冲压
+vi. 用拳猛击">punch</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> with an octopus&quot;.
+It&#x27;s allowing <button class="vocab-word" type="button" data-word="less" data-pos="" data-def="n. 较少, 较小
+a. 少的, 小的
+adv. 较少, 较小, 较差
+ 最低成本估算与调度法">less</button> skilled hackers to <button class="vocab-word" type="button" data-word="break" data-pos="" data-def="n. 休息, 中断, 破裂处, 绝交, 破晓, 突变
+vt. 打破, 弄破, 弄坏, 破坏, 违反, 打断, 削弱, 放弃
+vi. 破碎, 决裂, 破晓, 突变, 变弱, 暂停
+n. 分隔符
+ 分隔符; 中断; DOS内部命令:设定扫描中断按键的时机">break</button> into systems using <button class="vocab-word" type="button" data-word="simple" data-pos="" data-def="a. 简单的, 普通的, 朴素的, 单纯的, 绝对的, 初级的, 原始的, 迟钝的
+n. 出身低微者, 傻子">simple</button> prompts.
+We <button class="vocab-word" type="button" data-word="know" data-pos="" data-def="v. 知道, 了解, 认识, 确信">know</button> this <button class="vocab-word" type="button" data-word="because" data-pos="" data-def="conj. 因为">because</button> <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> careless Artex users have <button class="vocab-word" type="button" data-word="left" data-pos="" data-def="a. 左边的, 左倾的, 左侧的, 左派的
+adv. 在左面
+n. 左, 左面, 左派
+leave的过去式和过去分词">left</button> folders exposed <button class="vocab-word" type="button" data-word="online" data-pos="" data-def="联机">online</button> for researchers to analyse.
+Experts at cyber-security <button class="vocab-word" type="button" data-word="company" data-pos="" data-def="n. 公司, 友伴, 交往, 连队, 朋友, 一群
+vt. 陪伴
+vi. 交往">company</button> Have I Been Squatted <button class="vocab-word" type="button" data-word="found" data-pos="" data-def="vt. 建立, 创立, 铸造
+find的过去式和过去分词">found</button> <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> Chinese-speaking criminal&#x27;s <button class="vocab-word" type="button" data-word="chat" data-pos="" data-def="n. 闲谈
+vi. 闲谈, 聊天">chat</button> <button class="vocab-word" type="button" data-word="history" data-pos="" data-def="n. 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录
+ 历史记录">history</button> with Artex, powered by the chatbots DeepSeek and Claude.
+The hacker typed <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> 166 <button class="vocab-word" type="button" data-word="short" data-pos="" data-def="a. 短的, 近的, 矮的, 短期的, 简短的, 少量的
+adv. 简短地, 突然
+n. 扼要, 短片, 缺乏
+vt. 故意少给, 使短路">short</button> instructions and his AI agents carried <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> than 120,000 actions, <button class="vocab-word" type="button" data-word="day" data-pos="" data-def="n. 天, 日子, 白天, 工作日
+ 日(一昼夜), 昼, 白天">day</button> and <button class="vocab-word" type="button" data-word="night" data-pos="" data-def="n. 夜, 夜晚, 晚上, 黑暗, 夜晚的工作
+ 夜, 黑夜, 黑暗">night</button>.
+They asked it to <button class="vocab-word" type="button" data-word="target" data-pos="" data-def="n. 目标, 靶子, 指标
+vt. 对准, 订指标">target</button> &quot;<button class="vocab-word" type="button" data-word="high" data-pos="" data-def="n. 高度, 高处
+a. 高的, 高级的, 主要的, 高尚的, 高原的, 高音的, 昂贵的, 傲慢的
+adv. 高度地, 奢侈地">high</button> and critical vulnerabilities <button class="vocab-word" type="button" data-word="only" data-pos="" data-def="a. 唯一的, 仅有的, 最佳的
+adv. 只有, 仅仅, 只能
+conj. 但是, 不过">only</button>&quot;, and told it to &quot;be <button class="vocab-word" type="button" data-word="thorough" data-pos="" data-def="a. 十分的, 彻底的">thorough</button>, <button class="vocab-word" type="button" data-word="miss" data-pos="" data-def="n. 失误, 避免, 失败, 小姐
+vt. 未得到, 未达到, 未听到, 未觉察, 逃脱, 遗漏, 错过, 思念
+vi. 失败, 击不中">miss</button> <button class="vocab-word" type="button" data-word="nothing" data-pos="" data-def="n. 无, 不关紧要之事, 零
+adv. 毫不, 决不
+interj. 什么也没有, 无">nothing</button>&quot;.
+The logs <button class="vocab-word" type="button" data-word="show" data-pos="" data-def="n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相
+vt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领
+vi. 露面, 显现, 演出
+ 显示">show</button> the hacker targeting organisations in <button class="vocab-word" type="button" data-word="three" data-pos="" data-def="num. 三, 三个">three</button> countries, successfully stealing <button class="vocab-word" type="button" data-word="private" data-pos="" data-def="a. 私人的, 秘密的, 私立的, 隐蔽的
+n. 士兵, 隐士, 阴部
+ 私人的">private</button> <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button> and passwords from a Japanese <button class="vocab-word" type="button" data-word="university" data-pos="" data-def="n. 大学">university</button>.
+<button class="vocab-word" type="button" data-word="Many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">Many</button> <button class="vocab-word" type="button" data-word="victim" data-pos="" data-def="n. 受害人, 牺牲者, 牺牲品
+ 受害人, 被害人, 遭难者">victim</button> organisations, including the European <button class="vocab-word" type="button" data-word="Commission" data-pos="" data-def="n. 委任状, 任官令, 所委职责, 佣金, 犯, 委托, 所托之事
+vt. 委任, 委托制作, 使服役">Commission</button> and the UK&#x27;s <button class="vocab-word" type="button" data-word="Department" data-pos="" data-def="n. 部门, 系, 机关
+ 部, 科">Department</button> for <button class="vocab-word" type="button" data-word="Work" data-pos="" data-def="n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程
+vi. 工作, 劳动, 做, 运转, 起作用, 被加工
+vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成">Work</button> and Pensions (DWP), are describing attacks as &quot;AI-enabled&quot;.
+But that doesn&#x27;t necessarily <button class="vocab-word" type="button" data-word="mean" data-pos="" data-def="a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的, 中间的, 普通的
+vt. 意谓, 想要, 意欲, 预定
+vi. 用意, 有意义
+n. 平均数, 中间, 中庸">mean</button> criminals are using AOFs <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> Artex.
+<button class="vocab-word" type="button" data-word="Some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">Some</button> hackers might simply be using <button class="vocab-word" type="button" data-word="ordinary" data-pos="" data-def="a. 平常的, 普通的, 平凡的
+n. 平常的人(或事)">ordinary</button> AI chatbots for <button class="vocab-word" type="button" data-word="research" data-pos="" data-def="n. 研究, 调查, 考察
+vi. 研究, 调查">research</button> and translation, <button class="vocab-word" type="button" data-word="much" data-pos="" data-def="n. 大量, 许多, 重要的事
+a. 很多的, 重要的
+adv. 多, 甚, 几乎">much</button> <button class="vocab-word" type="button" data-word="like" data-pos="" data-def="a. 相似的, 同样的
+vt. 喜欢, 愿意, 想
+vi. 喜欢, 希望
+n. 爱好, 同样的人(或物)
+prep. 象, 如同
+adv. 可能">like</button> <button class="vocab-word" type="button" data-word="office" data-pos="" data-def="n. 办公室, 部, 公职, 职责
+ 办公室">office</button> workers.
+And <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> incidents don&#x27;t <button class="vocab-word" type="button" data-word="involve" data-pos="" data-def="vt. 包括, 使陷于, 潜心于, 包围
+ 累及, 牵涉, 包含">involve</button> AI at <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button>.
+The <button class="vocab-word" type="button" data-word="strange" data-pos="" data-def="a. 奇怪的, 陌生的, 生疏的, 不熟悉的, 不可思议的, 外行的, 外地的, 异乡的">strange</button> and disruptive <button class="vocab-word" type="button" data-word="fridge" data-pos="" data-def="n. 电冰箱">fridge</button> and freezer hacks in <button class="vocab-word" type="button" data-word="October" data-pos="" data-def="n. 十月">October</button> and <button class="vocab-word" type="button" data-word="November" data-pos="" data-def="n. 十一月">November</button> were blamed on poorly protected systems targeted by <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> hackers.
+And a <button class="vocab-word" type="button" data-word="portion" data-pos="" data-def="n. 部分, 一份, 命运, 嫁妆
+vt. 分配, 给...嫁妆">portion</button> of the <button class="vocab-word" type="button" data-word="ongoing" data-pos="" data-def="a. 前进的, 进行的, 不间断的
+n. 前进, 发展">ongoing</button> cyber-crime <button class="vocab-word" type="button" data-word="wave" data-pos="" data-def="n. 波, 波浪, 波动, 起伏, 高潮, 潮涌, 挥手致意, (气压)突变
+vi. 波动, 飘动, 挥手示意, 起伏
+vt. 使波动, 使飘扬, 挥舞, 使成波浪形">wave</button> is likely to <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> be a <button class="vocab-word" type="button" data-word="part" data-pos="" data-def="n. 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位
+vt. 分开, 分离, 断绝, 区别, 分配
+vi. 分开, 断裂, 分手
+a. 部分的, 局部的
+adv. 部分地, 有些">part</button> of the <button class="vocab-word" type="button" data-word="steady" data-pos="" data-def="a. 稳定的, 不动摇的, 沉着的, 稳固的, 坚定的, 经常的
+vt. 使稳定, 使坚定
+vi. 变为沉着, 稳固">steady</button> drumbeat of ransomware or extortion that we have got <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> to in the <button class="vocab-word" type="button" data-word="past" data-pos="" data-def="n. 过去, 昔时, 往事, 早年经历, 过去时
+a. 过去的, 结束的, 卸任的, 过去时的
+prep. 越过, 晚于, 超越, 超出...的可能性(能力、范围等)
+pass的过去分词">past</button> <button class="vocab-word" type="button" data-word="eight" data-pos="" data-def="num. 八, 八个">eight</button> years or so.
+But <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> is <button class="vocab-word" type="button" data-word="little" data-pos="" data-def="n. 一点点, 少许, 一会儿, 短时间
+a. 小的, 很少的, 幼小的, 琐碎的, 短暂的, 矮小的
+adv. 很少, 稍微, 完全不">little</button> <button class="vocab-word" type="button" data-word="doubt" data-pos="" data-def="n. 怀疑, 疑惑
+v. 怀疑, 不信">doubt</button> AI is pouring <button class="vocab-word" type="button" data-word="huge" data-pos="" data-def="a. 极大的, 巨大的, 无限的">huge</button> amounts of <button class="vocab-word" type="button" data-word="fuel" data-pos="" data-def="n. 燃料, 木炭
+vt. 加燃料, 供燃料
+vi. 得到燃料">fuel</button> on the <button class="vocab-word" type="button" data-word="fire" data-pos="" data-def="n. 火, 炉火, 电炉, 火灾, 闪光体, 炮火, 热情
+vt. 点燃, 烧制, 使发光, 激动, 放枪, 解雇
+vi. 着火, 烧火, 开枪, 射击, 激动">fire</button>, with security flaws being discovered in widely-used <button class="vocab-word" type="button" data-word="software" data-pos="" data-def="n. 软件
+ 软设备">software</button> at an alarming <button class="vocab-word" type="button" data-word="rate" data-pos="" data-def="n. 比率, 率, 速度, 价格, 费用, 等级
+vt. 估价, 认为, 鉴定等级, 责骂
+vi. 被评价, 责骂">rate</button>.
+It is making it <button class="vocab-word" type="button" data-word="difficult" data-pos="" data-def="a. 困难的">difficult</button> for defenders to <button class="vocab-word" type="button" data-word="keep" data-pos="" data-def="n. 生计, 维持, 保持
+vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐
+vi. 保持, 继续不断">keep</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button>.
+&quot;The <button class="vocab-word" type="button" data-word="chaos" data-pos="" data-def="n. 大混乱, 混沌
+ 混沌; 浑沌">chaos</button> <button class="vocab-word" type="button" data-word="phase" data-pos="" data-def="n. 时期, 局面, 方面, 位相, 相, 阶段
+vt. 使调整相位, 使定相, 使一致, 逐步执行, 实行
+ 阶段">phase</button> of cyber-security is <button class="vocab-word" type="button" data-word="here" data-pos="" data-def="adv. 在这里, 此时, 这里
+n. 这里">here</button>,&quot; says Oege de Moor, founder and CEO of Xbow, <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> recently <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> AI to <button class="vocab-word" type="button" data-word="discover" data-pos="" data-def="vt. 发现, 找到, 暴露
+vi. 发现">discover</button> a <button class="vocab-word" type="button" data-word="major" data-pos="" data-def="n. 主修课, 成年人, 陆军少校
+a. 主要的, 较多的, 大部分的, 成年的, 严重的
+vi. 主修
+ 主要, 主要刻度">major</button> <button class="vocab-word" type="button" data-word="flaw" data-pos="" data-def="n. 缺点, 裂纹, 瑕疵, 一阵狂风
+ 划痕; 裂缝; 裂纹">flaw</button> in Google Chrome and <button class="vocab-word" type="button" data-word="win" data-pos="" data-def="vt. 赢得, 打胜, 成功
+vi. 获胜, 达到, 影响
+n. 胜利, 赢, 收益">win</button> a $250,000 (£195,000) bounty.
+&quot;We cannot <button class="vocab-word" type="button" data-word="say" data-pos="" data-def="vt. 说, 讲, 念, 说明, 指明
+vi. 说, 讲
+n. 意见, 发言权">say</button> that AI is <button class="vocab-word" type="button" data-word="behind" data-pos="" data-def="adv. 在后地
+prep. 在...背后">behind</button> <button class="vocab-word" type="button" data-word="every" data-pos="" data-def="a. 每一, 所有的">every</button> <button class="vocab-word" type="button" data-word="breach" data-pos="" data-def="n. 裂口, 违背, 破坏, 违反, 突破, 破裂
+vt. 攻破, 突破
+vi. 跳出水面">breach</button> we&#x27;ve seen over the <button class="vocab-word" type="button" data-word="past" data-pos="" data-def="n. 过去, 昔时, 往事, 早年经历, 过去时
+a. 过去的, 结束的, 卸任的, 过去时的
+prep. 越过, 晚于, 超越, 超出...的可能性(能力、范围等)
+pass的过去分词">past</button> <button class="vocab-word" type="button" data-word="month" data-pos="" data-def="n. 月
+ 月">month</button>.
+&quot;But the conditions for a sustained <button class="vocab-word" type="button" data-word="increase" data-pos="" data-def="n. 增加, 增进, 利益
+vt. 增加, 加大
+vi. 增加, 繁殖">increase</button> in cyber-attacks are <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button>: a <button class="vocab-word" type="button" data-word="vast" data-pos="" data-def="a. 巨大的, 广大的, 非常的, 大量的">vast</button> <button class="vocab-word" type="button" data-word="amount" data-pos="" data-def="n. 总数, 总额
+vi. 总计, 等同">amount</button> of <button class="vocab-word" type="button" data-word="vulnerable" data-pos="" data-def="a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的
+ 易损的">vulnerable</button> <button class="vocab-word" type="button" data-word="software" data-pos="" data-def="n. 软件
+ 软设备">software</button>, increasingly accessible offensive capabilities and organisations that cannot <button class="vocab-word" type="button" data-word="fix" data-pos="" data-def="vt. 使固定, 修理, 准备, 安装, 凝视, 牢记, 确定, 整理
+vi. 固定, 注视, 确定
+n. 困境, 方位, 维修, 贿赂">fix</button> weaknesses as quickly as attackers can <button class="vocab-word" type="button" data-word="find" data-pos="" data-def="vt. 发现, 感到, 找到, 认为, 得到
+vi. 裁决
+n. 发现
+ 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中
+寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上">find</button> them.&quot;
+The <button class="vocab-word" type="button" data-word="good" data-pos="" data-def="n. 善行, 好处, 利益
+a. 好的, 优良的, 上等的, 愉快的, 有益的, 好心的, 慈善的, 虔诚的">good</button> <button class="vocab-word" type="button" data-word="news" data-pos="" data-def="n. 新闻, 消息, 报导
+ 新闻, 消息, 新闻报导">news</button> is cyber-experts <button class="vocab-word" type="button" data-word="say" data-pos="" data-def="vt. 说, 讲, 念, 说明, 指明
+vi. 说, 讲
+n. 意见, 发言权">say</button> AI tools are <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> delivering <button class="vocab-word" type="button" data-word="new" data-pos="" data-def="a. 新的, 陌生的, 最近的, 不熟悉的
+ 新发现的, 新的, 重新开始的">new</button> methods but <button class="vocab-word" type="button" data-word="only" data-pos="" data-def="a. 唯一的, 仅有的, 最佳的
+adv. 只有, 仅仅, 只能
+conj. 但是, 不过">only</button> making <button class="vocab-word" type="button" data-word="everything" data-pos="" data-def="pron. 每件事物, 所有事物">everything</button> faster - and adding <button class="vocab-word" type="button" data-word="scale" data-pos="" data-def="n. 刻度, 衡量, 比例, 比例尺, 数值范围, 等级, 规模, 天平, 秤, 鳞, 积垢
+vt. 依比例决定, 攀登, 测量, 绘制, 刮鳞, 使生垢, 过秤
+vi. 剥落, 生水垢, 重量为, 攀登, 衡量
+ 刻度">scale</button> to attacks.
+The <button class="vocab-word" type="button" data-word="advice" data-pos="" data-def="n. 忠告, 劝告, 意见, 报道, 通知
+ 通知书, 通知, 建议">advice</button> is largely the <button class="vocab-word" type="button" data-word="same" data-pos="" data-def="a. 相同的, 同样的
+pron. 相同的人(或事物)
+adv. 同样地">same</button> as it has been for the <button class="vocab-word" type="button" data-word="last" data-pos="" data-def="a. 最后的, 末尾的, 最近的
+vi. 持续, 支持, 维持
+vt. 使维持, 够...用
+adv. 最后, 后来
+n. 最后, 末尾, 鞋楦头">last</button> <button class="vocab-word" type="button" data-word="few" data-pos="" data-def="a. 很少的, 不多的, 少数的
+n. 少数">few</button> years: <button class="vocab-word" type="button" data-word="keep" data-pos="" data-def="n. 生计, 维持, 保持
+vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐
+vi. 保持, 继续不断">keep</button> systems patched, <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> multi-factor authentication, <button class="vocab-word" type="button" data-word="restrict" data-pos="" data-def="vt. 限制, 限定, 约束
+ 限制">restrict</button> <button class="vocab-word" type="button" data-word="access" data-pos="" data-def="n. 通路, 入口, 接近, 进入, 使用权, 发作
+vt. 访问, 存取, 接近, 使用
+ 访问, 存取">access</button> to <button class="vocab-word" type="button" data-word="sensitive" data-pos="" data-def="a. 敏感的, 易感的, 灵敏的, 感光的
+ 敏感的, 灵敏的, 感度高的">sensitive</button> systems and <button class="vocab-word" type="button" data-word="monitor" data-pos="" data-def="n. 监督器, 级长, 监听员, 班长, 监视器, 告诫物
+v. 监视, 监听, 监督
+ 监视器, 监视程序; 监视">monitor</button> for suspicious activity - particularly unusual behaviour by automated tools.
+<button class="vocab-word" type="button" data-word="Some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">Some</button> cyber-security companies are <button class="vocab-word" type="button" data-word="also" data-pos="" data-def="adv. 也, 并且, 同样地">also</button> boasting that their defensive AI tools are catching <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> and <button class="vocab-word" type="button" data-word="able" data-pos="" data-def="a. 能干的, 能够的">able</button> to recognise AOF intrusions to <button class="vocab-word" type="button" data-word="repel" data-pos="" data-def="vt. 逐退, 抵制, 使厌恶, 抗御
+vi. 使厌恶, 相互排斥">repel</button> them in minutes.
+The <button class="vocab-word" type="button" data-word="head" data-pos="" data-def="n. 头, 头脑, 领袖, 脑袋, 最前的部分
+vt. 为首, 朝向, 前进, 用头顶
+vi. 朝特定方向行进, (作物)结穗
+a. 头的, 在顶端的, 主要的
+ 磁头; 冲头">head</button> of the UK&#x27;s National Cyber Security Centre recently said he believes AI will ultimately be a <button class="vocab-word" type="button" data-word="net" data-pos="" data-def="n. 网, 网状物, 罗网, 净利, 净价
+a. 净的, 最终的
+vt. 用网捕, 撒网, 净赚, 得到
+vi. 编网
+ 网络, 网络分析程序">net</button> <button class="vocab-word" type="button" data-word="win" data-pos="" data-def="vt. 赢得, 打胜, 成功
+vi. 获胜, 达到, 影响
+n. 胜利, 赢, 收益">win</button> for cyber-defence, but the <button class="vocab-word" type="button" data-word="next" data-pos="" data-def="n. 下一个
+a. 下一个的, 其次的, 贴近的
+adv. 然后, 下次, 次于
+ 近邻干扰">next</button> <button class="vocab-word" type="button" data-word="period" data-pos="" data-def="n. 时期, 节段, 节, 句点, 学时, 周期
+a. 当时特有的, 过去某段时期的
+interj. 就是这话, 就是这么回事">period</button> will be a &quot;bumpy <button class="vocab-word" type="button" data-word="ride" data-pos="" data-def="n. 骑马, 乘坐, 乘车, 搭便车
+vt. 骑, 乘坐, 压迫, 控制
+vi. 骑马, 乘车, 漂游">ride</button>&quot;.</div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+<h3 class="article-title-zh">网络攻击数量前所未见：背后</h3>
+<div class="article-content-zh">自11月1日以来受到已确认的网络攻击影响的部分机构样本
+请看上图。每一个标识都代表着自11月初以来遭受网络攻击影响的一家机构。
+在这一轮前所未有的全球黑客攻击激增浪潮中，似乎没有任何行业是安全的。
+包括英国就业与养老金部（DWP）在内的关键政府服务部门已遭受冲击。
+知名品牌、旅游与运输企业、金融与医疗机构乃至网络安全公司同样受到波及，它们或其供应商遭受了不同程度的破坏、运营中断或数据被窃。
+英国信息专员办公室（ICO）表示，其在2026年收到的网络事件报告数量势必超过以往任何时候。
+该机构表示，在截至9月的数月里，已收到3270起报告——仅比2023年创下的全年最高纪录少49起。
+英国信息专员办公室网络事务集团总监伊恩·赫尔姆（Ian Hulme）在接受英国广播公司广播四台（BBC Radio 4）的《PM》节目采访时表示，这些数据“给各机构敲响了警钟”。
+“这向企业表明，网络韧性是关键，网络攻击的规模和频率都在不断升级，”他说。
+他补充说，这意味着“没有任何机构可以认为自己不会沦为攻击的受害者”。
+与此同时，播客主持人帕特里克·格雷（Patrick Gray）在最新一期《Risky Business》节目中表示，他在“报道网络安全的25年里，从未见过类似的情况”。
+“像 Artex 这样的框架能让单个操作者建立成群的智能体，而且在设定初始目标后，几乎不需要人类的进一步介入，”他说。
+让 AOF 如此强大的并不是它们的黑客技能——而是它们的速度和持久性。
+它们可以独立行动，同时测试多个潜在漏洞，以防其中某个漏洞能允许访问计算机服务器。
+一名出席过英国有关网络威胁高级别会议的网络攻击响应人员告诉我，抵御 Artex 的攻击就像“与一只章鱼打架”。
+它让技术水平较低的黑客能够使用简单的提示词侵入系统。
+我们之所以知道这一点，是因为一些粗心的 Artex 用户将文件夹暴露在网上，被研究人员发现并进行了分析。
+网络安全公司 Have I Been Squatted 的专家发现了一名讲中文的犯罪分子与 Artex 的聊天记录，该工具由聊天机器人 DeepSeek 和 Claude 提供支持。
+这名黑客仅仅输入了 166 条简短指令，他的 AI 智能体就日夜不停地执行了超过 12 万次操作。
+他们要求它“仅针对高危和严重漏洞”，并指示它“要彻底，不要遗漏任何东西”。
+日志显示，这名黑客将目标对准了三个国家的机构，并成功从一所日本大学窃取了私密数据和密码。
+包括欧盟委员会和英国工作与养老金部（DWP）在内的许多受害机构，都将这些攻击描述为“由AI支持的”。
+但这并不一定意味着犯罪分子正在使用像 Artex 这样的 AOF。
+一些黑客可能只是像普通上班族一样，使用日常的AI聊天机器人来进行研究和翻译。
+还有一些事件则根本没有涉及AI。
+10月和11月发生的那些离奇且具破坏性的冰箱和冰柜被黑事件，被归咎于人类黑客盯上了防护薄弱的系统。
+而当前这波网络犯罪浪潮中，有一部分可能只是过去八年左右我们已经司空见惯的接二连三的勒索软件或敲诈活动的一部分。
+但毫无疑问，AI正在大举火上浇油，被广泛使用的软件正以惊人的速度被发现安全漏洞。
+这让防御者难以跟上步伐。
+“网络安全的混乱阶段已经到来，”Xbow创始人兼首席执行官奥格·德·莫尔（Oege de Moor）表示。该公司最近利用AI在谷歌Chrome浏览器中发现了一个重大漏洞，并获得了25万美元（约合19.5万英镑）的赏金。
+“我们不能说过去一个月我们看到的所有入侵事件背后都有AI。
+“但网络攻击持续增加的条件已经具备：大量存在漏洞的软件、越来越容易获取的攻击手段，以及各机构修补漏洞的速度赶不上攻击者发现漏洞的速度。”
+好消息是，网络专家表示，AI工具并没有带来新的手段，而只是让一切变得更快——并扩大了攻击的规模。</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">unprecedented — adj. 史无前例的，空前的</span></div></div>
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+<h3 class="article-title-zh">网络攻击数量前所未见：背后</h3>
+<div class="article-content-zh">自11月1日以来受到已确认的网络攻击影响的部分机构样本
+请看上图。每一个标识都代表着自11月初以来遭受网络攻击影响的一家机构。
+在这一轮前所未有的全球黑客攻击激增浪潮中，似乎没有任何行业是安全的。
+包括英国就业与养老金部（DWP）在内的关键政府服务部门已遭受冲击。
+知名品牌、旅游与运输企业、金融与医疗机构乃至网络安全公司同样受到波及，它们或其供应商遭受了不同程度的破坏、运营中断或数据被窃。
+英国信息专员办公室（ICO）表示，其在2026年收到的网络事件报告数量势必超过以往任何时候。
+该机构表示，在截至9月的数月里，已收到3270起报告——仅比2023年创下的全年最高纪录少49起。
+英国信息专员办公室网络事务集团总监伊恩·赫尔姆（Ian Hulme）在接受英国广播公司广播四台（BBC Radio 4）的《PM》节目采访时表示，这些数据“给各机构敲响了警钟”。
+“这向企业表明，网络韧性是关键，网络攻击的规模和频率都在不断升级，”他说。
+他补充说，这意味着“没有任何机构可以认为自己不会沦为攻击的受害者”。
+与此同时，播客主持人帕特里克·格雷（Patrick Gray）在最新一期《Risky Business》节目中表示，他在“报道网络安全的25年里，从未见过类似的情况”。
+“像 Artex 这样的框架能让单个操作者建立成群的智能体，而且在设定初始目标后，几乎不需要人类的进一步介入，”他说。
+让 AOF 如此强大的并不是它们的黑客技能——而是它们的速度和持久性。
+它们可以独立行动，同时测试多个潜在漏洞，以防其中某个漏洞能允许访问计算机服务器。
+一名出席过英国有关网络威胁高级别会议的网络攻击响应人员告诉我，抵御 Artex 的攻击就像“与一只章鱼打架”。
+它让技术水平较低的黑客能够使用简单的提示词侵入系统。
+我们之所以知道这一点，是因为一些粗心的 Artex 用户将文件夹暴露在网上，被研究人员发现并进行了分析。
+网络安全公司 Have I Been Squatted 的专家发现了一名讲中文的犯罪分子与 Artex 的聊天记录，该工具由聊天机器人 DeepSeek 和 Claude 提供支持。
+这名黑客仅仅输入了 166 条简短指令，他的 AI 智能体就日夜不停地执行了超过 12 万次操作。
+他们要求它“仅针对高危和严重漏洞”，并指示它“要彻底，不要遗漏任何东西”。
+日志显示，这名黑客将目标对准了三个国家的机构，并成功从一所日本大学窃取了私密数据和密码。
+包括欧盟委员会和英国工作与养老金部（DWP）在内的许多受害机构，都将这些攻击描述为“由AI支持的”。
+但这并不一定意味着犯罪分子正在使用像 Artex 这样的 AOF。
+一些黑客可能只是像普通上班族一样，使用日常的AI聊天机器人来进行研究和翻译。
+还有一些事件则根本没有涉及AI。
+10月和11月发生的那些离奇且具破坏性的冰箱和冰柜被黑事件，被归咎于人类黑客盯上了防护薄弱的系统。
+而当前这波网络犯罪浪潮中，有一部分可能只是过去八年左右我们已经司空见惯的接二连三的勒索软件或敲诈活动的一部分。
+但毫无疑问，AI正在大举火上浇油，被广泛使用的软件正以惊人的速度被发现安全漏洞。
+这让防御者难以跟上步伐。
+“网络安全的混乱阶段已经到来，”Xbow创始人兼首席执行官奥格·德·莫尔（Oege de Moor）表示。该公司最近利用AI在谷歌Chrome浏览器中发现了一个重大漏洞，并获得了25万美元（约合19.5万英镑）的赏金。
+“我们不能说过去一个月我们看到的所有入侵事件背后都有AI。
+“但网络攻击持续增加的条件已经具备：大量存在漏洞的软件、越来越容易获取的攻击手段，以及各机构修补漏洞的速度赶不上攻击者发现漏洞的速度。”
+好消息是，网络专家表示，AI工具并没有带来新的手段，而只是让一切变得更快——并扩大了攻击的规模。</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">unprecedented — adj. 史无前例的，空前的</span></div></div>
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-19 09:28</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>
