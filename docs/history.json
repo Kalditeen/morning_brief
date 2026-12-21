@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-17",
-      "cat": "guardian-science",
-      "title": "Europe takes €260m step towards becoming independent space power"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "bbc-business",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools"
-    },
-    {
       "date": "2026-12-18",
       "cat": "guardian-business",
       "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
@@ -39,6 +29,16 @@
       "date": "2026-12-20",
       "cat": "bbc-env",
       "title": "Discovering birdsong's secret language during my painful year"
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "guardian",
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants"
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "bbc-tech",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened"
     }
   ]
 }
