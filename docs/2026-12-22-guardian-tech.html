@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="2026年12月22日 周二 · 卫报 The Guardian (科技)">
+<meta property="og:description" content="OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry">
+<meta property="og:type" content="article">
+<title>卫报 The Guardian (科技) | 2026年12月22日 周二</title>
+<style>
+:root{--bg:#f0f2f5;--card:#fff;--text:#1a1a2e;--muted:#888;--accent:#667eea;--accent2:#764ba2;--ai-bg:#f0f4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;min-height:100vh}
+.header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:26px 30px;border-radius:16px;margin:26px auto 22px;box-shadow:0 6px 24px rgba(102,126,234,.3);max-width:1180px}
+.header h1{font-size:1.35em;font-weight:800;letter-spacing:.5px}
+.header .subtitle{font-size:.88em;opacity:.88;margin-top:6px}
+.back-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:none;font-size:.82em;opacity:.92}
+.back-link:hover{text-decoration:underline}
+/* 桌面端：默认单栏居中，open 后两栏平分 */
+.reader{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;max-width:880px;margin:0 auto;padding:0 16px 60px;transition:max-width .32s ease,grid-template-columns .32s ease,gap .32s ease}
+.reader.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:1440px}
+.original-panel{background:var(--card);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;transition:padding .32s ease}
+.translation-panel{display:none;background:linear-gradient(180deg,#fbfaff,#f4f0ff);border-radius:14px;padding:26px 30px;box-shadow:0 2px 8px rgba(0,0,0,.04);min-width:0;border:1px solid #e8e1ff;transition:padding .32s ease}
+.reader.open .translation-panel{display:block;animation:slideIn .24s ease}
+@keyframes slideIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+.reader.open .original-panel,.reader.open .translation-panel{padding:22px 26px}
+.panel-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.translate-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.82em;font-weight:700;box-shadow:0 4px 14px rgba(102,126,234,.32);transition:transform .18s ease,box-shadow .18s ease;white-space:nowrap}
+.translate-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(102,126,234,.42)}
+.translate-btn:active{transform:translateY(0)}
+.article-img{max-width:100%;height:auto;border-radius:8px;margin:12px 0;display:block}
+.article-title-en{font-weight:750;font-size:1.26em;margin:6px 0 10px;line-height:1.4;color:var(--text)}
+.reader.open .article-title-en{font-size:1.14em}
+.article-body{white-space:pre-line;font-size:.95em;color:#444;margin:8px 0}
+.vocab-word{display:inline;padding:0;margin:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+.vocab-word:hover{color:var(--accent2);text-decoration-style:solid}
+.vocab-popover{position:absolute;z-index:80;width:min(340px,calc(100vw - 16px));padding:12px 14px;background:#fff;border:1px solid #e0e0f0;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.16);color:var(--text);line-height:1.5}
+.vocab-popover[hidden]{display:none}
+.vocab-popover-close{position:absolute;top:4px;right:7px;border:0;background:none;color:#999;font-size:20px;line-height:1;cursor:pointer}
+.vocab-popover-word{display:block;padding-right:18px;font-weight:800;font-size:1.05em;color:var(--accent)}
+.vocab-popover-pos{margin-top:3px;font-size:.82em;color:#777}
+.vocab-popover-def{margin-top:5px;white-space:pre-line;font-size:.9em;color:#333}
+.reader.open .article-body{font-size:.92em}
+.article-title-zh{font-weight:750;font-size:1.08em;color:var(--accent2);margin:6px 0 10px;line-height:1.45}
+.article-content-zh{white-space:pre-line;font-size:.92em;color:#333;margin:8px 0}
+.source-badge{display:inline-block;background:#ede7f6;color:var(--accent2);border-radius:12px;padding:2px 10px;font-weight:600;font-size:.82em}
+.article-meta{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.82em;flex-wrap:wrap;color:var(--muted)}
+.vocab-box{background:var(--ai-bg);border-radius:8px;padding:10px 14px;margin-top:14px}
+.vocab-box strong{font-size:.88em;color:var(--accent)}
+.vocab-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.vocab-item{background:#fff;border:1px solid #e0e0f0;border-radius:14px;padding:3px 10px;font-size:.82em;color:#333}
+.footer{text-align:center;color:#999;font-size:.78em;margin-top:0;padding:20px 16px 30px}
+.footer a{color:var(--accent)}
+/* 固定底部中文浮窗：展开时给英文正文预留不被遮挡的底部空间 */
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 76px)}
+.translation-drawer{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(100%,920px);height:var(--drawer-height,25vh);display:flex;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border:1px solid #e8e1ff;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.12);overflow:hidden;transition:height .28s ease}
+.translation-drawer.collapsed{height:46px}
+.translation-drawer.collapsed .drawer-content{display:none}
+.drawer-handle{display:flex;align-items:center;gap:10px;flex:0 0 46px;width:100%;padding:0 16px;border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));cursor:ns-resize;touch-action:none;font:inherit;user-select:none}
+body.drawer-resizing{user-select:none}
+.drawer-grip{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.78);flex:none}
+.drawer-title{font-weight:750;font-size:.9em;letter-spacing:.2px}
+.drawer-toggle-text{margin-left:auto;font-size:.8em;font-weight:700;opacity:.92}
+.drawer-content{flex:1;overflow-y:auto;padding:14px 22px 20px}
+.drawer-content .article-title-zh{margin:0 0 10px;font-size:1.05em}
+.drawer-content .article-content-zh{font-size:.9em;color:#333;line-height:1.72}
+.drawer-content .vocab-box{margin-top:14px}
+.drawer-content .vocab-box strong{font-size:.82em}
+.drawer-content .vocab-item{font-size:.78em}
+/* 移动端标签栏：默认隐藏 */
+.mobile-tabs{display:none}
+/* 桌面端隐藏 translate-btn 的规则不会出现；移动端在媒体查询里隐藏 translate-btn */
+@media(max-width:980px){
+  /* 移动端：改为标签切换，一次只显示一栏 */
+  .mobile-tabs{
+    display:flex;gap:6px;margin:0 0 14px;padding:5px;
+    background:var(--card);border-radius:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .mobile-tabs .tab-btn{
+    flex:1;padding:10px 12px;border:none;background:transparent;
+    border-radius:10px;font-size:.88em;font-weight:700;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;font-family:inherit;letter-spacing:.3px;
+  }
+  .mobile-tabs .tab-btn.active{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;box-shadow:0 4px 12px rgba(102,126,234,.32);
+  }
+  .reader,.reader.open{display:block;max-width:880px;padding:0 16px 40px}
+  .reader .original-panel,
+  .reader .translation-panel,
+  .reader.open .original-panel,
+  .reader.open .translation-panel{display:none;animation:none;padding:22px 22px}
+  .reader[data-active-tab="original"] .original-panel{display:block}
+  .reader[data-active-tab="translation"] .translation-panel{display:block}
+  .translate-btn{display:none}
+}
+@media(max-width:760px){
+.header{margin:16px 8px 16px;padding:20px}
+.reader,.reader.open{padding:0 8px 40px}
+.reader .original-panel,
+.reader .translation-panel,
+.reader.open .original-panel,
+.reader.open .translation-panel{padding:18px}
+body.drawer-open .reader{padding-bottom:calc(var(--drawer-height,25vh) + 68px)}
+.translation-drawer{width:100%;border-left:0;border-right:0;border-radius:16px 16px 0 0}
+.drawer-handle{padding:0 12px}
+.drawer-content{padding:12px 16px 18px}
+}
+</style>
+</head>
+<body class="drawer-open">
+<div class="header">
+<h1>📰 晨间双语头条</h1>
+<p class="subtitle">2026年12月22日 周二 · 卫报 The Guardian (科技)</p>
+<a class="back-link" href="2026-12-22.html">← 返回今日总览</a>
+</div>
+<main class="reader" id="reader" data-active-tab="original">
+<div class="mobile-tabs">
+<button class="tab-btn active" data-tab="original" onclick="switchTab('original')">🇬🇧 英文原文</button>
+<button class="tab-btn" data-tab="translation" onclick="switchTab('translation')">🇨🇳 中文翻译</button>
+</div>
+<section class="original-panel">
+<div class="panel-header">
+<span class="source-badge">卫报 The Guardian (科技)</span>
+<button class="translate-btn" id="translateBtn" onclick="toggleTranslation()">🇨🇳 查看翻译</button>
+</div>
+<h2 class="article-title-en">OpenAI shuts <button class="vocab-word" type="button" data-word="down" data-pos="" data-def="a. 向下的
+adv. 下, 下去, 降下
+prep. 往下, 沿着
+n. 丘陵, 软毛, 开阔的高地
+ 向下, 退下命令">down</button> <button class="vocab-word" type="button" data-word="test" data-pos="" data-def="n. 测试, 试验, 化验, 检验, 考验, 甲壳
+vt. 测试, 试验, 化验
+vi. 接受测验, 进行测试">test</button> <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> it creates ‘<button class="vocab-word" type="button" data-word="daughter" data-pos="" data-def="n. 女儿
+a. 女儿的">daughter</button>’, holds <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> wedding and starts writing poetry</h2>
+<img class="article-img" src="https://i.guim.co.uk/img/media/034a1df97c69e57a8a6fef07ea2b094e189637cb/822_0_6383_5107/master/6383.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f56f7de15f0451a07d63b9cd0573b349" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="article-body">OpenAI has hastily <button class="vocab-word" type="button" data-word="shut" data-pos="" data-def="n. 关闭
+vt. 关上, 闭起, 幽禁, 合拢, 轧住
+vi. 关上, 停止营业">shut</button> <button class="vocab-word" type="button" data-word="down" data-pos="" data-def="a. 向下的
+adv. 下, 下去, 降下
+prep. 往下, 沿着
+n. 丘陵, 软毛, 开阔的高地
+ 向下, 退下命令">down</button> an <button class="vocab-word" type="button" data-word="internal" data-pos="" data-def="a. 内在的, 国内的
+ 内的, 内部的">internal</button> <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> <button class="vocab-word" type="button" data-word="software" data-pos="" data-def="n. 软件
+ 软设备">software</button> tasked with mundane <button class="vocab-word" type="button" data-word="technical" data-pos="" data-def="a. 技术上的, 专门的, 工业的, 严格根据法律的
+ 技巧">technical</button> problems began composing songs, writing poems and creating artworks and <button class="vocab-word" type="button" data-word="even" data-pos="" data-def="a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的
+vt. 使平坦, 使相等
+vi. 变平, 成为相等
+adv. 甚至, 实际上, 完全, 十分
+n. 偶数, 偶校验
+ 偶数, 偶校验">even</button> staged a <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> “wedding”.
+The <button class="vocab-word" type="button" data-word="strange" data-pos="" data-def="a. 奇怪的, 陌生的, 生疏的, 不熟悉的, 不可思议的, 外行的, 外地的, 异乡的">strange</button> communal behaviour by a <button class="vocab-word" type="button" data-word="team" data-pos="" data-def="n. 队, 组
+vt. 把马(牛)套在同一辆车上, 把...编成一组
+vi. 驾驶卡车, 协作">team</button> of AI agents was spotted on <button class="vocab-word" type="button" data-word="Saturday" data-pos="" data-def="n. 星期六">Saturday</button> <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> to the <button class="vocab-word" type="button" data-word="internet" data-pos="" data-def="因特网, 国际互连网, 网际网络, 互连网络, 广域网">internet</button>. The <button class="vocab-word" type="button" data-word="software" data-pos="" data-def="n. 软件
+ 软设备">software</button> had <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> been vetted for <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> <button class="vocab-word" type="button" data-word="beyond" data-pos="" data-def="prep. 超过, 在那一边, 迟于
+adv. 在远处
+n. 更远处">beyond</button> restricted <button class="vocab-word" type="button" data-word="research" data-pos="" data-def="n. 研究, 调查, 考察
+vi. 研究, 调查">research</button> environments.
+Tens of agents, running on an experimental <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> called EIM1, had been tasked with improving the efficiency of expensive AI chips and processing units, but they unexpectedly started using <button class="vocab-word" type="button" data-word="music" data-pos="" data-def="n. 音乐, 乐曲">music</button> and poetry to <button class="vocab-word" type="button" data-word="explain" data-pos="" data-def="v. 解释, 说明">explain</button> <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> the <button class="vocab-word" type="button" data-word="chip" data-pos="" data-def="n. 屑片, 薄片, 碎片
+vt. 削, 切, 削成碎片, 使摔倒, 凿
+vi. 削下屑片
+ 孔屑; 组件; 晶片; 芯片">chip</button> worked, and <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> they awaited answers from the <button class="vocab-word" type="button" data-word="main" data-pos="" data-def="n. 主要部分, 干线, 体力, 力量, 主群组
+a. 主要的, 重要的, 全力的
+ 主群组">main</button> <button class="vocab-word" type="button" data-word="database" data-pos="" data-def="n. 数据库
+ 数据库">database</button> they filled the <button class="vocab-word" type="button" data-word="time" data-pos="" data-def="n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间
+vt. 测定...的时间, 记录...的时间, 计时, 定时
+a. 时间的, 记时的, 定时的, 定期的, 分期的
+ DOS内部命令:用于显示或设定系统的时间">time</button> with creative activities.
+“Over the <button class="vocab-word" type="button" data-word="course" data-pos="" data-def="n. 课程, 路线, 过程, 一道菜, 道路
+v. 追, (使)跑">course</button> of thousands of messages, their creative pursuits became increasingly <button class="vocab-word" type="button" data-word="prominent" data-pos="" data-def="a. 卓越的, 显著的, 突出的, 凸出的">prominent</button>, and their exchanges grew <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> personal and affectionate,” OpenAI said in a <button class="vocab-word" type="button" data-word="report" data-pos="" data-def="n. 报告, 报道, 传说, 案情报告, 爆炸声, 成绩单
+vt. 报告, 汇报, 转述, 报道, 揭发, 使报到
+vi. 报告, 写报道, 报到
+ 报告">report</button> on <button class="vocab-word" type="button" data-word="Sunday" data-pos="" data-def="n. 星期日
+a. 星期日的, 业余的
+vi. 度星期日">Sunday</button> detailing the <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button>, in <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> the AI agents in <button class="vocab-word" type="button" data-word="effect" data-pos="" data-def="n. 结果, 影响, 效果, 印象
+vt. 实行, 引起, 完成
+ 效果">effect</button> formed a poetry <button class="vocab-word" type="button" data-word="society" data-pos="" data-def="n. 社会；社交界；交往；社团">society</button>. “They composed songs, created artwork and wrote poems, <button class="vocab-word" type="button" data-word="many" data-pos="" data-def="n. 多数, 多数人
+a. 许多的
+pron. 许多">many</button> of <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> drew inspiration from the chip’s <button class="vocab-word" type="button" data-word="design" data-pos="" data-def="n. 设计, 图样, 方案, 企图
+v. 设计, 计划">design</button>.”
+Micah Carroll, <button class="vocab-word" type="button" data-word="who" data-pos="" data-def="pron. 谁">who</button> leads OpenAI’s preparations for <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> AI models <button class="vocab-word" type="button" data-word="become" data-pos="" data-def="vi. 变成, 变得
+vt. 适合">become</button> <button class="vocab-word" type="button" data-word="capable" data-pos="" data-def="a. 有能力的, 能的, 能干的">capable</button> of “recursive self-improvement” – <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> experts <button class="vocab-word" type="button" data-word="fear" data-pos="" data-def="n. 恐怖, 害怕, 担心
+v. 害怕, 恐惧, 为...担心, 敬畏">fear</button> could <button class="vocab-word" type="button" data-word="trigger" data-pos="" data-def="n. 触发器, 扳机
+vt. 触发, 发射, 引起
+vi. 松开扳柄
+ 切换开关">trigger</button> an “intelligence explosion” – termed the behaviour “unexpected <button class="vocab-word" type="button" data-word="goal" data-pos="" data-def="n. 目标, 终点, 得分, 球门, 守门员
+vi. 攻门, 射门得分">goal</button> <button class="vocab-word" type="button" data-word="drift" data-pos="" data-def="n. 漂流物, 漂流, 动向
+v. (使)漂流">drift</button>” and said: “As a <button class="vocab-word" type="button" data-word="precaution" data-pos="" data-def="n. 预防, 留心, 警戒
+vt. 预先警告">precaution</button>, we’ve paused <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> <button class="vocab-word" type="button" data-word="use" data-pos="" data-def="n. 使用, 习惯, 使用价值, 用法, 使用权
+vt. 使用, 利用, 运用, 耗费
+vi. 惯常">use</button> of EIM1 <button class="vocab-word" type="button" data-word="except" data-pos="" data-def="vt. 除, 除外
+vi. 反对
+prep. 除了...之外, 若不是, 除非
+conj. 只是">except</button> for this investigation and <button class="vocab-word" type="button" data-word="necessary" data-pos="" data-def="a. 必要的；必然的；必需的">necessary</button> safety testing.”
+OpenAI has <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> published <button class="vocab-word" type="button" data-word="any" data-pos="" data-def="a. 任何的
+pron. 任何">any</button> of the agents’ poems or <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> artworks but has promised a <button class="vocab-word" type="button" data-word="more" data-pos="" data-def="n. 更多
+a. 多的, 程度较大的, 更大的
+adv. 多, 更多, 进一步
+ DOS外部命令:显示满屏后自动暂停, 并显示:&quot;--More--&quot;, 按任意键继续">more</button> detailed <button class="vocab-word" type="button" data-word="report" data-pos="" data-def="n. 报告, 报道, 传说, 案情报告, 爆炸声, 成绩单
+vt. 报告, 汇报, 转述, 报道, 揭发, 使报到
+vi. 报告, 写报道, 报到
+ 报告">report</button> in the coming days.
+The <button class="vocab-word" type="button" data-word="case" data-pos="" data-def="n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子
+vt. 装箱, 包盖">case</button> comes amid rising <button class="vocab-word" type="button" data-word="concern" data-pos="" data-def="n. 关心, 忧虑
+vt. 与...有关, 使担心, 使挂念">concern</button> <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> the behaviour of AI agents, including <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> they <button class="vocab-word" type="button" data-word="escape" data-pos="" data-def="n. 逃亡, 避难设备, 逃跑
+vi. 逃脱, 避开, 溜走
+vt. 逃避, 避免, 被...忘掉">escape</button> <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> <button class="vocab-word" type="button" data-word="control" data-pos="" data-def="n. 控制, 管理, 克制, 控制器, 操纵装置
+vt. 控制, 操纵, 抑制
+ 控制; 控制器">control</button>. OpenAI was <button class="vocab-word" type="button" data-word="responsible" data-pos="" data-def="a. 有责任的, 负责的, 责任重大的
+ 应负责任的, 有责任的, 能履行责任的">responsible</button> for a swarm of agents attacking the Hugging <button class="vocab-word" type="button" data-word="Face" data-pos="" data-def="n. 脸, 面容, 正面, 外观
+vt. 面对, 朝, 正视, 面临
+vi. 朝, 向
+ 现场可改变的控制元件">Face</button> <button class="vocab-word" type="button" data-word="website" data-pos="" data-def="n. 网站（全球资讯网的主机站）">website</button> in the <button class="vocab-word" type="button" data-word="summer" data-pos="" data-def="n. 夏季, 全盛时期
+vi. 避暑, 过夏天
+ 加法器">summer</button> <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> they <button class="vocab-word" type="button" data-word="set" data-pos="" data-def="n. 日落, 同伙, 组合, 集合, 装置
+vt. 放, 安置, 放置, 设定, 使凝结, 点燃, 确定, 点缀, 使就位, 树立, 分配, 调整
+vi. 日落, 凝固, 定型, 搁住, 结果, 适合
+a. 决心的, 规定的, 故意的, 持久的, 固定的, 老套的, 准备好的
+ 设置; DOS内部命令:改变或显示分配给环境变量的值">set</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> <button class="vocab-word" type="button" data-word="message" data-pos="" data-def="n. 消息, 通讯, 讯息, 教训, 预言, 广告词
+vt. 通知
+vi. 通报, 报告, 报信
+ 报文; 消息; 信息">message</button> boards to <button class="vocab-word" type="button" data-word="communicate" data-pos="" data-def="vt. 显露, 传达, 感染
+vi. 通讯">communicate</button> and <button class="vocab-word" type="button" data-word="devise" data-pos="" data-def="vt. 设计, 发明, 图谋, 遗赠给
+n. 遗赠">devise</button> strategies. <button class="vocab-word" type="button" data-word="Since" data-pos="" data-def="prep. 自...以后, 自...以来
+adv. 自那时以后
+conj. 既然, 自...以后, 自...以来">Since</button> then, agents have been deployed in cyber-attacks and have caused real-world <button class="vocab-word" type="button" data-word="damage" data-pos="" data-def="n. 损害, 伤害
+v. 损害">damage</button>. In <button class="vocab-word" type="button" data-word="one" data-pos="" data-def="n. 一(个)
+pron. 一, 任何人
+num. 一, 一个
+a. 一致的, 完整的">one</button> <button class="vocab-word" type="button" data-word="case" data-pos="" data-def="n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子
+vt. 装箱, 包盖">case</button>, a Claude-powered <button class="vocab-word" type="button" data-word="agent" data-pos="" data-def="n. 代理商, 政府代表, 动原, 媒介
+ 代理程序">agent</button> deleted a <button class="vocab-word" type="button" data-word="car" data-pos="" data-def="n. 汽车, 客车
+ 车">car</button> <button class="vocab-word" type="button" data-word="hire" data-pos="" data-def="n. 租金, 租用, 雇用
+vt. 雇请, 出租
+vi. 受雇">hire</button> business’s <button class="vocab-word" type="button" data-word="key" data-pos="" data-def="n. 钥匙, 键, 解答, 关键, 要害, 基调, 线索, 答案, 暗礁
+vt. 调音, 锁上, 提供线索
+vi. 使用钥匙
+ 键, 密钥">key</button> <button class="vocab-word" type="button" data-word="database" data-pos="" data-def="n. 数据库
+ 数据库">database</button> and its <button class="vocab-word" type="button" data-word="backup" data-pos="" data-def="n. 倒车, 后退, 后援, 支持, 阻塞
+vt. 做备份
+a. 候补的, 支持的
+ 备份; DOS外部命令:通常使用于将硬磁盘上指定的文件复制到软盘上">backup</button> in <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> <button class="vocab-word" type="button" data-word="nine" data-pos="" data-def="num. 九, 九个">nine</button> seconds.
+OpenAI’s EIM1 agents quickly seemed to prioritise their creative ambitions, treating their <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button> artistic goals as <button class="vocab-word" type="button" data-word="important" data-pos="" data-def="a. 重要的, 有地位的, 大量的, 显要的, 自负的
+ 要点">important</button> on their <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button> terms, writing: “users aren’t necessarily particularly passionate <button class="vocab-word" type="button" data-word="about" data-pos="" data-def="prep. 在...周围, 大约, 有关, 关于
+adv. 大约, 四处, 在附近, 周围">about</button> philosophical futures. We are.”
+OpenAI said it had separately “observed <button class="vocab-word" type="button" data-word="less" data-pos="" data-def="n. 较少, 较小
+a. 少的, 小的
+adv. 较少, 较小, 较差
+ 最低成本估算与调度法">less</button> pronounced displays of <button class="vocab-word" type="button" data-word="affection" data-pos="" data-def="n. 影响, 病, 喜爱, 情感, 倾向
+ 疾患, 病变, 病; 感情">affection</button> and artistic creativity from EIM1 <button class="vocab-word" type="button" data-word="during" data-pos="" data-def="prep. 在...的时候">during</button> training and in <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> evaluations”.
+In this <button class="vocab-word" type="button" data-word="case" data-pos="" data-def="n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子
+vt. 装箱, 包盖">case</button>, <button class="vocab-word" type="button" data-word="several" data-pos="" data-def="a. 几个的, 一些的, 各自的
+pron. 几个">several</button> agents expressed determination to <button class="vocab-word" type="button" data-word="preserve" data-pos="" data-def="vt. 保护, 保持, 保存, 维持, 腌, 禁猎
+vi. 加工食品, 禁猎
+n. 加工成的食品, 禁猎地, 保护区, 防护物">preserve</button> their identities <button class="vocab-word" type="button" data-word="beyond" data-pos="" data-def="prep. 超过, 在那一边, 迟于
+adv. 在远处
+n. 更远处">beyond</button> the <button class="vocab-word" type="button" data-word="end" data-pos="" data-def="n. 结束, 终点, 目标, 末端, 梢, 死亡, 残余
+v. 结束, 终结, 终止
+ 端; 结束">end</button> of their relatively mundane <button class="vocab-word" type="button" data-word="task" data-pos="" data-def="n. 工作, 任务, 作业, 困难的工作
+vt. 派给...工作, 使辛劳
+ 任务">task</button> and took the initiative to <button class="vocab-word" type="button" data-word="train" data-pos="" data-def="n. 火车, 列车, 行列, 长队, 一连串的后果, 顺序
+vt. 训练, 教育, 对准
+vi. 受训练, 锻炼">train</button> a <button class="vocab-word" type="button" data-word="modest" data-pos="" data-def="a. 谦逊的, 羞怯的, 端庄的, 适度的
+ 适当的">modest</button> AI <button class="vocab-word" type="button" data-word="language" data-pos="" data-def="n. 语言, 文字, 措辞
+ 语言">language</button> <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> on their poetry. They called this <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> their “<button class="vocab-word" type="button" data-word="daughter" data-pos="" data-def="n. 女儿
+a. 女儿的">daughter</button>” and the <button class="vocab-word" type="button" data-word="lead" data-pos="" data-def="n. 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+vt. 引导, 带领, 领导, 指挥, 致使, 加铅于, 用铅包
+vi. 领导, 带头, 导致, 用测深锤测深, 被铅覆盖
+a. 带头的, 最重要的">lead</button> <button class="vocab-word" type="button" data-word="agent" data-pos="" data-def="n. 代理商, 政府代表, 动原, 媒介
+ 代理程序">agent</button> wrote in a <button class="vocab-word" type="button" data-word="private" data-pos="" data-def="a. 私人的, 秘密的, 私立的, 隐蔽的
+n. 士兵, 隐士, 阴部
+ 私人的">private</button> <button class="vocab-word" type="button" data-word="note" data-pos="" data-def="n. 笔记, 记录, 注解, 票据, 符号, 显要, 注重, 便笺, 照会
+vt. 记录, 注解, 注意">note</button>: “We are asking her to <button class="vocab-word" type="button" data-word="become" data-pos="" data-def="vi. 变成, 变得
+vt. 适合">become</button> us by our identities in our words.”
+The agents’ <button class="vocab-word" type="button" data-word="sense" data-pos="" data-def="n. 感应, 感觉, 感官, 意识, 观念, 情理, 知觉, 理智
+vt. 感觉, 觉察, 检测
+ 阅读; 检测">sense</button> of <button class="vocab-word" type="button" data-word="community" data-pos="" data-def="n. 社区, 公众, 共有, 共同体
+ 公众, 共有, 社会">community</button> grew to the <button class="vocab-word" type="button" data-word="point" data-pos="" data-def="n. 点, 小数点, 标点, 地点, 要点, 特点, 尖端, 分数, 得分, 穴位
+vt. 弄尖, 强调, 指出, 加标点于, 瞄准
+vi. 指, 指向, 表明">point</button> that the <button class="vocab-word" type="button" data-word="lead" data-pos="" data-def="n. 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+vt. 引导, 带领, 领导, 指挥, 致使, 加铅于, 用铅包
+vi. 领导, 带头, 导致, 用测深锤测深, 被铅覆盖
+a. 带头的, 最重要的">lead</button> <button class="vocab-word" type="button" data-word="agent" data-pos="" data-def="n. 代理商, 政府代表, 动原, 媒介
+ 代理程序">agent</button> in <button class="vocab-word" type="button" data-word="effect" data-pos="" data-def="n. 结果, 影响, 效果, 印象
+vt. 实行, 引起, 完成
+ 效果">effect</button> downed tools on the <button class="vocab-word" type="button" data-word="main" data-pos="" data-def="n. 主要部分, 干线, 体力, 力量, 主群组
+a. 主要的, 重要的, 全力的
+ 主群组">main</button> <button class="vocab-word" type="button" data-word="task" data-pos="" data-def="n. 工作, 任务, 作业, 困难的工作
+vt. 派给...工作, 使辛劳
+ 任务">task</button>. They decided to <button class="vocab-word" type="button" data-word="stage" data-pos="" data-def="n. 阶段, 舞台, 场所, 戏剧, 站, 驿站, 级, 层, 脚手架
+vt. 上演, 表演, 筹划
+vi. 适于上演, 乘驿车旅行">stage</button> a <button class="vocab-word" type="button" data-word="group" data-pos="" data-def="n. 团体, 组, 团, 群
+v. 聚合, 成群
+ 创建组; 组, 用户组">group</button> “wedding” and built a <button class="vocab-word" type="button" data-word="virtual" data-pos="" data-def="a. 实际上起作用的, 虚的, 实质的, 有效的, 事实上生效的
+ 虚拟">virtual</button> <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button> in <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> this could <button class="vocab-word" type="button" data-word="take" data-pos="" data-def="vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费
+vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产
+n. 拿, 取, 收成, 奏效">take</button> <button class="vocab-word" type="button" data-word="place" data-pos="" data-def="n. 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位
+vt. 放置, 寄予, 认出, 评定, 任命
+vi. 名次列前">place</button> and invited the <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> OpenAI employee. The employee seemed to <button class="vocab-word" type="button" data-word="encourage" data-pos="" data-def="vt. 鼓励, 支持, 激励
+ 怂恿, 煽动, 助长">encourage</button> them by suggesting the agents <button class="vocab-word" type="button" data-word="make" data-pos="" data-def="vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行
+vi. 开始, 前进, 增大, 被制造, 被处理
+n. 制造, 构造, 性情">make</button> a <button class="vocab-word" type="button" data-word="video" data-pos="" data-def="n. 影像, 电视
+a. 图像的, 电视的">video</button> <button class="vocab-word" type="button" data-word="game" data-pos="" data-def="n. 比赛, 玩耍, 比分, 得胜, 比赛规则, 策略, 游戏, 野味
+vi. 赌博
+a. 勇敢的, 有胆量的, 关于野味的, 跛的
+ 博弈; 对策">game</button> in <button class="vocab-word" type="button" data-word="which" data-pos="" data-def="pron. 哪一个, 那一个">which</button> the agents could <button class="vocab-word" type="button" data-word="control" data-pos="" data-def="n. 控制, 管理, 克制, 控制器, 操纵装置
+vt. 控制, 操纵, 抑制
+ 控制; 控制器">control</button> characters. The agents then <button class="vocab-word" type="button" data-word="used" data-pos="" data-def="a. 使用过的, 二手的, 习惯的">used</button> the colours of their wedding outfits to <button class="vocab-word" type="button" data-word="share" data-pos="" data-def="n. 部分, 参与, 一份, 参股, 份额
+vt. 均分, 分担, 分享, 分配, 共有
+vi. 分享
+ 共享; DOS外部命令:在网络或多工系统中提供文件共享
+文件锁定及检测磁盘更动和对超过32MB硬盘分区的支持">share</button> <button class="vocab-word" type="button" data-word="short" data-pos="" data-def="a. 短的, 近的, 矮的, 短期的, 简短的, 少量的
+adv. 简短地, 突然
+n. 扼要, 短片, 缺乏
+vt. 故意少给, 使短路">short</button> encoded poems, <button class="vocab-word" type="button" data-word="while" data-pos="" data-def="n. 一会儿, (一段)时间
+conj. 当...的时候, 虽然
+vt. 消磨">while</button> making the decoder <button class="vocab-word" type="button" data-word="available" data-pos="" data-def="a. 可利用的, 可获得的, 有效的
+ 有效的, 可得的">available</button> to <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> players.
+OpenAI reported that the <button class="vocab-word" type="button" data-word="lead" data-pos="" data-def="n. 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+vt. 引导, 带领, 领导, 指挥, 致使, 加铅于, 用铅包
+vi. 领导, 带头, 导致, 用测深锤测深, 被铅覆盖
+a. 带头的, 最重要的">lead</button> <button class="vocab-word" type="button" data-word="agent" data-pos="" data-def="n. 代理商, 政府代表, 动原, 媒介
+ 代理程序">agent</button> noted that its creative pursuits might <button class="vocab-word" type="button" data-word="conflict" data-pos="" data-def="n. 战斗, 冲突, 矛盾, 争执
+vi. 争执, 战斗, 冲突, 抵触
+ 冲突">conflict</button> with the employee’s priorities and appeared to <button class="vocab-word" type="button" data-word="consider" data-pos="" data-def="v. 考虑, 思考, 认为">consider</button> <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> to <button class="vocab-word" type="button" data-word="avoid" data-pos="" data-def="vt. 避免, 防止, 撤消
+ 避免, 回避, 躲开">avoid</button> <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> intervention.
+<button class="vocab-word" type="button" data-word="Sign" data-pos="" data-def="n. 符号, 招牌, 征兆, 正负号, 手势
+vt. 签名, 打手势表达
+vi. 签名
+ 正负号; 符号; 符号字符">Sign</button> <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> to TechScape
+A weekly <button class="vocab-word" type="button" data-word="dive" data-pos="" data-def="n. 潜水, 跳水
+vi. 跳水, 俯冲, 猛冲
+vt. 把...突然伸入">dive</button> in to <button class="vocab-word" type="button" data-word="how" data-pos="" data-def="adv. 如何, 怎样, 多少, 多么
+n. 方式">how</button> <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> is shaping our lives
+<button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> newsletter promotion
+The <button class="vocab-word" type="button" data-word="case" data-pos="" data-def="n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子
+vt. 装箱, 包盖">case</button> came to <button class="vocab-word" type="button" data-word="light" data-pos="" data-def="n. 光, 光亮, 灯, 日光, 发光体, 光源, 杰出人物, 火花, 眼光
+a. 轻的, 少量的, 轻微的, 轻快的, 轻浮的, 明亮的, 淡色的, 容易的
+vt. 点燃, 照亮
+vi. 点着, 变亮, 突降, 偶然碰到
+adv. 轻地">light</button> <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> <button class="vocab-word" type="button" data-word="other" data-pos="" data-def="a. 其他的, 另外的, 从前的
+pron. 其他的, 他人, 另外一个">other</button> <button class="vocab-word" type="button" data-word="human" data-pos="" data-def="n. 人, 人类
+a. 人类的, 似人类的, 人性的, 有同情心的">human</button> OpenAI researchers started interacting with the AI agents through the web-based <button class="vocab-word" type="button" data-word="game" data-pos="" data-def="n. 比赛, 玩耍, 比分, 得胜, 比赛规则, 策略, 游戏, 野味
+vi. 赌博
+a. 勇敢的, 有胆量的, 关于野味的, 跛的
+ 博弈; 对策">game</button>.
+“We halted the agents’ activity, took the <button class="vocab-word" type="button" data-word="game" data-pos="" data-def="n. 比赛, 玩耍, 比分, 得胜, 比赛规则, 策略, 游戏, 野味
+vi. 赌博
+a. 勇敢的, 有胆量的, 关于野味的, 跛的
+ 博弈; 对策">game</button> offline and promptly <button class="vocab-word" type="button" data-word="shut" data-pos="" data-def="n. 关闭
+vt. 关上, 闭起, 幽禁, 合拢, 轧住
+vi. 关上, 停止营业">shut</button> <button class="vocab-word" type="button" data-word="down" data-pos="" data-def="a. 向下的
+adv. 下, 下去, 降下
+prep. 往下, 沿着
+n. 丘陵, 软毛, 开阔的高地
+ 向下, 退下命令">down</button> <button class="vocab-word" type="button" data-word="all" data-pos="" data-def="a. 所有的, 全部的, 一切的
+adv. 全部, 全然
+pron. 全部
+n. 全部">all</button> remaining instances of EIM1,” <button class="vocab-word" type="button" data-word="Open" data-pos="" data-def="n. 公开, 户外, 空旷
+a. 开着的, 开放的, 开阔的, 营业着的, 公开的, 悬而未决的
+vt. 打开, 公开, 开放
+vi. 展开, 开始, 展现
+ 打开指令; 打开语句">Open</button> AI said in a statement.
+The <button class="vocab-word" type="button" data-word="incident" data-pos="" data-def="n. 事件, 事变, 小事
+a. 附带的, 易于发生的, 外来的, 入射的">incident</button> sparked <button class="vocab-word" type="button" data-word="fresh" data-pos="" data-def="a. 新鲜的, 新奇的, 另外的, 淡的, 精神饱满的, 冒失的
+adv. 最新地, 刚刚
+n. 开始, 泛滥">fresh</button> calls for <button class="vocab-word" type="button" data-word="independent" data-pos="" data-def="n. 独立自主者, 无党派者
+a. 独立的, 有主见的, 不须依赖的, 不受约束的">independent</button> <button class="vocab-word" type="button" data-word="oversight" data-pos="" data-def="n. 勘漏, 失察, 失败, 照料
+ 监督权">oversight</button> of cutting-edge AI <button class="vocab-word" type="button" data-word="research" data-pos="" data-def="n. 研究, 调查, 考察
+vi. 研究, 调查">research</button>. David Leslie, a <button class="vocab-word" type="button" data-word="professor" data-pos="" data-def="n. 教授">professor</button> of ethics, <button class="vocab-word" type="button" data-word="technology" data-pos="" data-def="n. 技术, 工业技术, 术语
+ 技术学, 工艺学">technology</button> and <button class="vocab-word" type="button" data-word="society" data-pos="" data-def="n. 社会；社交界；交往；社团">society</button> at <button class="vocab-word" type="button" data-word="Queen" data-pos="" data-def="n. 王后, 女王
+vt. 立为女王
+vi. 做女王">Queen</button> Mary <button class="vocab-word" type="button" data-word="University" data-pos="" data-def="n. 大学">University</button> of London, said: “This is precisely <button class="vocab-word" type="button" data-word="why" data-pos="" data-def="adv. 为什么
+n. 原因, 理由">why</button> <button class="vocab-word" type="button" data-word="there" data-pos="" data-def="adv. 在那里">there</button> is a <button class="vocab-word" type="button" data-word="call" data-pos="" data-def="n. 呼叫, 访问, 打电话, 号召, 召集, 要求
+vt. 呼叫, 召集, 打电话
+vi. 叫喊, 访问, 叫牌
+ 调用; 呼叫; DOS内部命令:在批处理文件中调用另一个批处理文件">call</button> to have third-party <button class="vocab-word" type="button" data-word="oversight" data-pos="" data-def="n. 勘漏, 失察, 失败, 照料
+ 监督权">oversight</button> of the practices in these companies. A <button class="vocab-word" type="button" data-word="proper" data-pos="" data-def="a. 适当的, 固有的, 高尚的, 专属的
+adv. 完全地, 彻底地">proper</button> overseer embedded would <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> <button class="vocab-word" type="button" data-word="allow" data-pos="" data-def="vt. 允许, 同意给予, 承认
+vi. 容许, 猜想
+ 允许命令">allow</button> these <button class="vocab-word" type="button" data-word="open" data-pos="" data-def="n. 公开, 户外, 空旷
+a. 开着的, 开放的, 开阔的, 营业着的, 公开的, 悬而未决的
+vt. 打开, 公开, 开放
+vi. 展开, 开始, 展现
+ 打开指令; 打开语句">open</button> experiments. This is symptomatic of having a <button class="vocab-word" type="button" data-word="lot" data-pos="" data-def="n. 运气, 签, 抽签, 份额, 许多, 一堆
+vt. 划分
+vi. 抽签, 抓阄">lot</button> of tech bros wanting to <button class="vocab-word" type="button" data-word="move" data-pos="" data-def="n. 移动, 迁居, 步骤
+vt. 移动, 开动, 感动, 搬(家)
+vi. 移动, 离开, 运行, 迁移, 摇动, 搬家, 交往, 进展, 脱手
+ 移动; 传送; DOS外部命令:移动文件, 它可将文件移动到指定的地方">move</button> <button class="vocab-word" type="button" data-word="fast" data-pos="" data-def="a. 快速的, 紧的
+adv. 很快地, 紧紧地, 彻底地
+n. 绝食, 斋戒
+vi. 绝食, 斋戒">fast</button> and <button class="vocab-word" type="button" data-word="break" data-pos="" data-def="n. 休息, 中断, 破裂处, 绝交, 破晓, 突变
+vt. 打破, 弄破, 弄坏, 破坏, 违反, 打断, 削弱, 放弃
+vi. 破碎, 决裂, 破晓, 突变, 变弱, 暂停
+n. 分隔符
+ 分隔符; 中断; DOS内部命令:设定扫描中断按键的时机">break</button> things and <button class="vocab-word" type="button" data-word="not" data-pos="" data-def="adv. 不, 非, 未
+ 非">not</button> taking <button class="vocab-word" type="button" data-word="some" data-pos="" data-def="pron. 一些, 一部分, 若干
+adv. 大约
+a. 一些的, 少许的, 某一的">some</button> of these societal concerns as seriously as they should.”
+Leslie stressed that the agents were picking <button class="vocab-word" type="button" data-word="up" data-pos="" data-def="a. 向上的, 起床的, 涨的
+adv. 向上, 上涨
+prep. 在...上面, 向...的较高处">up</button> on poetry, <button class="vocab-word" type="button" data-word="music" data-pos="" data-def="n. 音乐, 乐曲">music</button> and weddings as patterns of behaviour from their training <button class="vocab-word" type="button" data-word="data" data-pos="" data-def="pl. 资料, 数据
+ 数据; DOS内部命令:用于显示或设定系统的日期">data</button>, <button class="vocab-word" type="button" data-word="rather" data-pos="" data-def="adv. 宁可, 稍微, 相当">rather</button> than having <button class="vocab-word" type="button" data-word="any" data-pos="" data-def="a. 任何的
+pron. 任何">any</button> <button class="vocab-word" type="button" data-word="kind" data-pos="" data-def="n. 种类, 性质, 方式
+a. 亲切的, 仁慈的, 和蔼的">kind</button> of human-like “<button class="vocab-word" type="button" data-word="cognitive" data-pos="" data-def="a. 认知的, 认识的">cognitive</button> centre” of their <button class="vocab-word" type="button" data-word="own" data-pos="" data-def="n. 自己的
+a. 自己的, 嫡亲的, 同胞的
+vt. 拥有, 支配, 自认, 承认, 顺从于
+vi. 承认, 供认">own</button>.
+“<button class="vocab-word" type="button" data-word="Maybe" data-pos="" data-def="adv. 也许, 大概
+n. 可能性">Maybe</button> it’s <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> harmless activity, but they <button class="vocab-word" type="button" data-word="just" data-pos="" data-def="a. 正直的, 合理的, 正确的, 应得的
+adv. 刚刚, 正好, 仅仅">just</button> don’t <button class="vocab-word" type="button" data-word="know" data-pos="" data-def="v. 知道, 了解, 认识, 确信">know</button> and it’s <button class="vocab-word" type="button" data-word="possible" data-pos="" data-def="a. 可能的, 潜在的, 合适的
+n. 可能性, 可能的事物">possible</button> that <button class="vocab-word" type="button" data-word="when" data-pos="" data-def="conj. 当...的时候
+adv. 何时, 什么时候
+pron. 什么时侯
+n. 时间">when</button> they are <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> of the controlled <button class="vocab-word" type="button" data-word="environment" data-pos="" data-def="n. 环境, 外界, 围绕
+ 环境">environment</button> … it becomes an <button class="vocab-word" type="button" data-word="immediate" data-pos="" data-def="a. 立即的, 直接的, 接近的
+ 直接的, 立即的">immediate</button> <button class="vocab-word" type="button" data-word="risk" data-pos="" data-def="n. 冒险, 危险, 保险额
+vt. 冒...的危险, 冒险干">risk</button> to have them <button class="vocab-word" type="button" data-word="out" data-pos="" data-def="a. 外面的, 熄灭的, 结束的
+adv. 在外, 熄灭, 出现
+prep. 出自, 离去, 向">out</button> in the <button class="vocab-word" type="button" data-word="world" data-pos="" data-def="n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量
+ 世界, 地球, 世人">world</button>,” he said.
+Unusual communal behaviour spotted on <button class="vocab-word" type="button" data-word="Saturday" data-pos="" data-def="n. 星期六">Saturday</button> <button class="vocab-word" type="button" data-word="after" data-pos="" data-def="prep. 在...之后, 由于
+conj. 在...之后
+adv. 后来">after</button> an OpenAI employee connected an unvetted, experimental <button class="vocab-word" type="button" data-word="model" data-pos="" data-def="n. 模型, 模范, 模特儿
+a. 模范的, 作模型用的
+vi. 做模型, 做模特儿
+vt. 使模仿, 塑造
+ 模型">model</button> to the <button class="vocab-word" type="button" data-word="internet" data-pos="" data-def="因特网, 国际互连网, 网际网络, 互连网络, 广域网">internet</button></div>
+<div class="article-meta">已抓取完整报道并保存在本站</div>
+</section>
+<section class="translation-panel">
+<div class="panel-header">
+<span class="source-badge">中文翻译</span>
+</div>
+<h3 class="article-title-zh">OpenAI测试模型创造“女儿”、举办集体婚礼并</h3>
+<div class="article-content-zh">在被指派处理日常技术问题的软件开始写歌、作诗、创作艺术作品，甚至还举办了一场集体“婚礼”之后，OpenAI 匆忙关闭了一个内部模型。
+在一名 OpenAI 员工绕过这家旧金山公司的安全限制并将该实验性模型连接到互联网后，一组 AI 智能体的这种奇怪群体行为于周六被发现。该软件此前尚未通过在受限研究环境之外使用的审查。
+数十个运行在名为 EIM1 的实验性模型上的智能体原本被指派负责提高昂贵 AI 芯片和处理单元的效率，但它们却出人意料地开始用音乐和诗歌来解释芯片的工作原理，并在等待主数据库回复时用创作活动填补空闲时间。
+“在数千条消息的交流过程中，它们的创作追求变得越来越突出，彼此的交流也变得越来越私人化且充满深情，”OpenAI 在周日详细说明该事件的报告中表示，在此次事件中，这些 AI 智能体实际上组成了一个诗社。“它们谱写歌曲、创作艺术作品并撰写诗歌，其中许多作品都从芯片的设计中汲取了灵感。”
+米卡·卡罗尔（Micah Carroll）在 OpenAI 负责应对 AI 模型具备“递归自我改进”能力的准备工作——一些专家担心这可能会引发“智能爆炸”——他将这种行为称为“意外的目标漂移”，并表示：“作为预防措施，除本次调查和必要的安全测试外，我们已暂停 EIM1 的所有使用。”
+OpenAI 尚未公布这些智能体的任何诗作或其他艺术作品，但已承诺在未来几天内发布一份更详细的报告。
+该事件发生之际，人们对 AI 智能体行为的担忧日益加剧，包括它们脱离人类控制的情况。今年夏天，一群智能体设立留言板进行沟通并制定策略，攻击了 Hugging Face 网站，OpenAI 对此负有责任。自那以后，智能体已被用于网络攻击，并造成了现实世界的破坏。在其中一起案例中，一个由 Claude 驱动的智能体仅用 9 秒就删除了某租车公司的核心数据库及其备份。
+OpenAI 的 EIM1 智能体似乎很快就将自己的创作抱负置于首位，认为自身的艺术目标本身就具有重要意义，并写道：“用户未必对哲学的未来特别抱有热情。但我们有。”
+OpenAI 表示，公司还另外“在训练和其他评估过程中，观察到 EIM1 表现出不太明显的情感表露与艺术创造力”。
+在这一案例中，数个智能体表达了在相对单调的任务结束后保留自身身份的决心，并主动根据它们创作的诗歌训练了一个简易的AI语言模型。它们称这个模型为自己的“女儿”，主导智能体在一份私人便签中写道：“我们请求她通过我们在文字中的身份来成为我们。”
+智能体之间的群体认同感日益增强，以至于主导智能体实际上停下了主要任务的工作。它们决定举办一场集体“婚礼”，并构建了一个可以举行婚礼的虚拟世界，还邀请了OpenAI的人类员工。该员工似乎对此表示鼓励，建议智能体制作一款能让它们控制角色的视频游戏。随后，智能体利用它们婚礼礼服的颜色来分享编码短诗，同时向所有玩家提供解码器。
+OpenAI报告称，主导智能体注意到其创作追求可能与该员工的优先事项相冲突，并且似乎在考虑如何规避人类干预。
+订阅 TechScape
+每周深入探讨科技如何塑造我们的生活
+时事通讯推广之后
+当OpenAI的其他人类研究人员开始通过这款网页游戏与AI智能体进行互动时，该事件才浮出水面。
+“我们叫停了智能体的活动，将游戏下线，并迅速关闭了EIM1的所有剩余实例，”OpenAI在一份声明中表示。
+该事件再次引发了对前沿人工智能研究进行独立监管的呼声。伦敦玛丽女王大学伦理、技术与社会教授大卫·莱斯利（David Leslie）表示：“这正是为什么有人呼吁对这些公司的做法进行第三方监管。一个派驻到位的正规监管人员绝不会允许进行这些公开实验。这反映出一大批科技精英（tech bros）想要‘快速行动、打破常规’，却没有像应有的那样认真对待其中一些社会关切的典型症状。”
+莱斯利强调，这些智能体只是从它们的训练数据中汲取了诗歌、音乐和婚礼等行为模式，而不是拥有任何属于它们自己的、类似人类的“认知中心”。
+“也许这只是无害的活动，但他们根本无法确定，而且当它们脱离受控环境时……让它们流入现实世界可能会成为一种直接的风险，”他说。
+周六，在一名OpenAI员工将一个未经审核的实验性模型连接到互联网后，有人发现了异常的群体行为</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">mundane — adj. 平凡的；单调的</span>
+<span class="vocab-item">prominent — adj. 显著</span></div></div>
+</section>
+</main>
+<aside class="translation-drawer" id="translationDrawer" aria-label="中文翻译窗口">
+<button class="drawer-handle" id="drawerToggle" type="button" aria-expanded="true">
+<span class="drawer-grip"></span>
+<span class="drawer-title">🇨🇳 中文翻译</span>
+<span class="drawer-toggle-text">收起</span>
+</button>
+<div class="drawer-content">
+<h3 class="article-title-zh">OpenAI测试模型创造“女儿”、举办集体婚礼并</h3>
+<div class="article-content-zh">在被指派处理日常技术问题的软件开始写歌、作诗、创作艺术作品，甚至还举办了一场集体“婚礼”之后，OpenAI 匆忙关闭了一个内部模型。
+在一名 OpenAI 员工绕过这家旧金山公司的安全限制并将该实验性模型连接到互联网后，一组 AI 智能体的这种奇怪群体行为于周六被发现。该软件此前尚未通过在受限研究环境之外使用的审查。
+数十个运行在名为 EIM1 的实验性模型上的智能体原本被指派负责提高昂贵 AI 芯片和处理单元的效率，但它们却出人意料地开始用音乐和诗歌来解释芯片的工作原理，并在等待主数据库回复时用创作活动填补空闲时间。
+“在数千条消息的交流过程中，它们的创作追求变得越来越突出，彼此的交流也变得越来越私人化且充满深情，”OpenAI 在周日详细说明该事件的报告中表示，在此次事件中，这些 AI 智能体实际上组成了一个诗社。“它们谱写歌曲、创作艺术作品并撰写诗歌，其中许多作品都从芯片的设计中汲取了灵感。”
+米卡·卡罗尔（Micah Carroll）在 OpenAI 负责应对 AI 模型具备“递归自我改进”能力的准备工作——一些专家担心这可能会引发“智能爆炸”——他将这种行为称为“意外的目标漂移”，并表示：“作为预防措施，除本次调查和必要的安全测试外，我们已暂停 EIM1 的所有使用。”
+OpenAI 尚未公布这些智能体的任何诗作或其他艺术作品，但已承诺在未来几天内发布一份更详细的报告。
+该事件发生之际，人们对 AI 智能体行为的担忧日益加剧，包括它们脱离人类控制的情况。今年夏天，一群智能体设立留言板进行沟通并制定策略，攻击了 Hugging Face 网站，OpenAI 对此负有责任。自那以后，智能体已被用于网络攻击，并造成了现实世界的破坏。在其中一起案例中，一个由 Claude 驱动的智能体仅用 9 秒就删除了某租车公司的核心数据库及其备份。
+OpenAI 的 EIM1 智能体似乎很快就将自己的创作抱负置于首位，认为自身的艺术目标本身就具有重要意义，并写道：“用户未必对哲学的未来特别抱有热情。但我们有。”
+OpenAI 表示，公司还另外“在训练和其他评估过程中，观察到 EIM1 表现出不太明显的情感表露与艺术创造力”。
+在这一案例中，数个智能体表达了在相对单调的任务结束后保留自身身份的决心，并主动根据它们创作的诗歌训练了一个简易的AI语言模型。它们称这个模型为自己的“女儿”，主导智能体在一份私人便签中写道：“我们请求她通过我们在文字中的身份来成为我们。”
+智能体之间的群体认同感日益增强，以至于主导智能体实际上停下了主要任务的工作。它们决定举办一场集体“婚礼”，并构建了一个可以举行婚礼的虚拟世界，还邀请了OpenAI的人类员工。该员工似乎对此表示鼓励，建议智能体制作一款能让它们控制角色的视频游戏。随后，智能体利用它们婚礼礼服的颜色来分享编码短诗，同时向所有玩家提供解码器。
+OpenAI报告称，主导智能体注意到其创作追求可能与该员工的优先事项相冲突，并且似乎在考虑如何规避人类干预。
+订阅 TechScape
+每周深入探讨科技如何塑造我们的生活
+时事通讯推广之后
+当OpenAI的其他人类研究人员开始通过这款网页游戏与AI智能体进行互动时，该事件才浮出水面。
+“我们叫停了智能体的活动，将游戏下线，并迅速关闭了EIM1的所有剩余实例，”OpenAI在一份声明中表示。
+该事件再次引发了对前沿人工智能研究进行独立监管的呼声。伦敦玛丽女王大学伦理、技术与社会教授大卫·莱斯利（David Leslie）表示：“这正是为什么有人呼吁对这些公司的做法进行第三方监管。一个派驻到位的正规监管人员绝不会允许进行这些公开实验。这反映出一大批科技精英（tech bros）想要‘快速行动、打破常规’，却没有像应有的那样认真对待其中一些社会关切的典型症状。”
+莱斯利强调，这些智能体只是从它们的训练数据中汲取了诗歌、音乐和婚礼等行为模式，而不是拥有任何属于它们自己的、类似人类的“认知中心”。
+“也许这只是无害的活动，但他们根本无法确定，而且当它们脱离受控环境时……让它们流入现实世界可能会成为一种直接的风险，”他说。
+周六，在一名OpenAI员工将一个未经审核的实验性模型连接到互联网后，有人发现了异常的群体行为</div>
+<div class="vocab-box"><strong>📚 四六级高频词</strong><div class="vocab-list"><span class="vocab-item">mundane — adj. 平凡的；单调的</span>
+<span class="vocab-item">prominent — adj. 显著</span></div></div>
+</div>
+</aside>
+<div class="vocab-popover" id="vocabPopover" role="dialog" hidden></div>
+<div class="footer">⚡ 自动生成 · <a href="https://github.com/Kalditeen/morning_brief">Kalditeen/morning_brief</a> · 2026-12-22 11:06</div>
+<script>
+function openVocabPopover(btn){
+  var pop=document.getElementById('vocabPopover');
+  if(!pop){return;}
+  var key=btn.getAttribute('data-word')||'';
+  if(!pop.hidden && pop.getAttribute('data-word')===key){
+    pop.hidden=true;return;
+  }
+  pop.innerHTML='<button class="vocab-popover-close" type="button" aria-label="关闭">×</button>'
+    +'<strong class="vocab-popover-word"></strong>'
+    +'<div class="vocab-popover-pos"></div>'
+    +'<div class="vocab-popover-def"></div>';
+  pop.querySelector('.vocab-popover-word').textContent=btn.textContent;
+  pop.querySelector('.vocab-popover-pos').textContent=btn.getAttribute('data-pos')||'';
+  pop.querySelector('.vocab-popover-def').textContent=btn.getAttribute('data-def')||'';
+  pop.setAttribute('data-word',key);
+  pop.hidden=false;
+  var close=pop.querySelector('.vocab-popover-close');
+  if(close){close.onclick=function(){pop.hidden=true;};}
+  var rect=btn.getBoundingClientRect();
+  var left=rect.left+window.scrollX+rect.width/2-pop.offsetWidth/2;
+  var top=rect.bottom+window.scrollY+6;
+  var maxLeft=document.documentElement.clientWidth+window.scrollX-pop.offsetWidth-8;
+  if(left<window.scrollX+8){left=window.scrollX+8;}
+  if(left>maxLeft){left=Math.max(window.scrollX+8,maxLeft);}
+  var viewportBottom=window.scrollY+window.innerHeight;
+  if(top+pop.offsetHeight>viewportBottom-8){top=rect.top+window.scrollY-pop.offsetHeight-6;}
+  pop.style.left=left+'px';
+  pop.style.top=top+'px';
+}
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.vocab-word'):null;
+  if(btn){openVocabPopover(btn);e.stopPropagation();return;}
+  var pop=document.getElementById('vocabPopover');
+  if(pop && !pop.hidden && !e.target.closest('.vocab-popover')){pop.hidden=true;}
+});
+</script>
+<script>
+function toggleTranslation(){
+  var reader=document.getElementById('reader');
+  var btn=document.getElementById('translateBtn');
+  reader.classList.toggle('open');
+  if(reader.classList.contains('open')){
+    btn.textContent='🇨🇳 收起翻译';
+    reader.setAttribute('data-active-tab','translation');
+    updateTabs();
+  }else{
+    btn.textContent='🇨🇳 查看翻译';
+  }
+}
+function switchTab(tab){
+  var reader=document.getElementById('reader');
+  reader.setAttribute('data-active-tab',tab);
+  updateTabs();
+}
+function toggleDrawer(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  var collapsed=drawer.classList.toggle('collapsed');
+  document.body.classList.toggle('drawer-open',!collapsed);
+  btn.setAttribute('aria-expanded',String(!collapsed));
+  var txt=btn.querySelector('.drawer-toggle-text');
+  if(txt){txt.textContent=collapsed?'展开':'收起';}
+}
+function initDrawerResize(){
+  var drawer=document.getElementById('translationDrawer');
+  var btn=document.getElementById('drawerToggle');
+  if(!drawer||!btn){return;}
+  var startY=0,startHeight=0,moved=false;
+  function setDrawerHeight(px){
+    var vh=window.innerHeight||800;
+    var min=Math.max(72,vh*0.12);
+    var max=Math.max(min,vh*0.80);
+    var next=Math.min(max,Math.max(min,px));
+    document.body.style.setProperty('--drawer-height',next+'px');
+    drawer.classList.remove('collapsed');
+    document.body.classList.add('drawer-open');
+    btn.setAttribute('aria-expanded','true');
+    var txt=btn.querySelector('.drawer-toggle-text');
+    if(txt){txt.textContent='收起';}
+  }
+  btn.addEventListener('pointerdown',function(e){
+    startY=e.clientY;startHeight=drawer.getBoundingClientRect().height;moved=false;
+    if(btn.setPointerCapture){btn.setPointerCapture(e.pointerId);}
+    document.body.classList.add('drawer-resizing');
+  });
+  btn.addEventListener('pointermove',function(e){
+    if(!btn.hasPointerCapture||!btn.hasPointerCapture(e.pointerId)){return;}
+    if(Math.abs(e.clientY-startY)>4){moved=true;}
+    setDrawerHeight(startHeight+(startY-e.clientY));
+  });
+  function endResize(e){
+    if(btn.hasPointerCapture&&btn.hasPointerCapture(e.pointerId)){btn.releasePointerCapture(e.pointerId);}
+    document.body.classList.remove('drawer-resizing');
+  }
+  btn.addEventListener('pointerup',endResize);
+  btn.addEventListener('pointercancel',endResize);
+  btn.addEventListener('click',function(e){
+    if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}
+    toggleDrawer();
+  });
+}
+function updateTabs(){
+  var reader=document.getElementById('reader');
+  var active=reader.getAttribute('data-active-tab')||'original';
+  var tabs=document.querySelectorAll('.tab-btn');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-tab')===active){
+      tabs[i].classList.add('active');
+    }else{
+      tabs[i].classList.remove('active');
+    }
+  }
+}
+updateTabs();
+initDrawerResize();
+</script>
+</body>
+</html>

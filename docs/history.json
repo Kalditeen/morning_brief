@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-18",
-      "cat": "guardian-business",
-      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "bbc-world",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto"
-    },
-    {
       "date": "2026-12-19",
       "cat": "guardian",
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
@@ -39,6 +29,16 @@
       "date": "2026-12-21",
       "cat": "bbc-tech",
       "title": "I asked an AI bot to make my phone calls. Here's what happened"
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "guardian-tech",
+      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry"
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "bbc-env",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots"
     }
   ]
 }
