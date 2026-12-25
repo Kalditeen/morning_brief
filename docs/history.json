@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "date": "2026-12-19",
-      "cat": "guardian",
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
-    },
-    {
-      "date": "2026-12-19",
-      "cat": "bbc-tech",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening"
-    },
-    {
-      "date": "2026-12-20",
-      "cat": "guardian-tech",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says"
-    },
-    {
-      "date": "2026-12-20",
-      "cat": "bbc-env",
-      "title": "Discovering birdsong's secret language during my painful year"
-    },
-    {
-      "date": "2026-12-21",
-      "cat": "guardian",
-      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants"
-    },
-    {
-      "date": "2026-12-21",
-      "cat": "bbc-tech",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened"
-    },
-    {
       "date": "2026-12-22",
       "cat": "guardian-tech",
       "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry"
@@ -39,6 +9,16 @@
       "date": "2026-12-22",
       "cat": "bbc-env",
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots"
+    },
+    {
+      "date": "2026-12-25",
+      "cat": "guardian-business",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war"
+    },
+    {
+      "date": "2026-12-25",
+      "cat": "bbc-world",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension"
     }
   ]
 }
